@@ -23,7 +23,7 @@ ISO3_TO_1 = {
     "hye": "hy", "lat": "la", "cat": "ca", "glg": "gl", "eus": "eu", "cym": "cy", "gle": "ga",
     "isl": "is", "mkd": "mk", "sqi": "sq", "als": "sq", "bel": "be", "nob": "no", "nno": "nn",
     "kmr": "ku", "ckb": "ckb", "tgl": "tl", "amh": "am", "som": "so", "hau": "ha", "yor": "yo",
-    "ibo": "ig", "khm": "km", "lao": "lo", "mya": "my", "sin": "si", "npi": "ne", "mon": "mn",
+    "ibo": "ig", "que": "qu", "quz": "qu", "quy": "qu", "khm": "km", "lao": "lo", "mya": "my", "sin": "si", "npi": "ne", "mon": "mn",
 }
 
 
@@ -41,6 +41,13 @@ def _glotlid():
         return fasttext.load_model(path)
     except Exception:  # offline, blocked, corrupt download...
         return None
+
+
+def detect_strict(text: str) -> Optional[str]:
+    """Like ``detect`` but only with the GlotLID card (no rough fallback), else None."""
+    if _glotlid() is None:
+        return None
+    return detect(text)
 
 
 def detect(text: str) -> Optional[str]:

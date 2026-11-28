@@ -1637,3 +1637,24 @@ def test_voice_choice_prefers_piper_then_mms(monkeypatch, tmp_path):
     catalog = {"tr_TR-dfki-medium": {"language": {"family": "tr"}, "quality": "medium", "files": {}}}
     assert speech.install_voice("tr", catalog=catalog) == "tr_TR-dfki-medium"
     assert speech.install_voice("yo", catalog=catalog) == "facebook/mms-tts-yor" and tried == ["yo"]
+
+
+def test_decoding_loops_are_undone_but_real_repeats_kept():
+    from glyphbridge.checker import drop_repeats as d
+    assert d("Hello, and welcome.", "Saludos, y bienvenidos. Saludos y bienvenidos. Saludos y bienvenidos.") \
+        == "Saludos, y bienvenidos."
+    assert d("Hello, and welcome.", "سڵاو، سڵاو، سڵاو، سڵاو") == "سڵاو"
+    assert d("Hello.", "你好。你好。欢迎。") == "你好。欢迎。"
+    assert d("The breeze is nice.", "ፀሐይ ትበራለች እናም ጥሩ ነፋስ አለ። ጥሩ ነፋስ አለ።") == "ፀሐይ ትበራለች እናም ጥሩ ነፋስ አለ።"
+    assert d("I said: go home. Go home.", "Dedim ki: eve git. Eve git.") == "Dedim ki: eve git. Eve git."
+    assert d("Very, very, very good.", "Çok, çok, çok iyi.") == "Çok, çok, çok iyi."
+
+
+def test_wrong_output_language_is_flagged(monkeypatch):
+    from glyphbridge import lid
+    monkeypatch.setattr(lid, "detect_strict", lambda text: "ckb")
+    assert engine_mod.wrong_language("ئەمشەو نانی ئێوارە لەگەڵ خێزانەکەماندا دەخۆین", "ku") == \
+        "wrong language: ckb instead of ku"
+    monkeypatch.setattr(lid, "detect_strict", lambda text: "qu")
+    assert engine_mod.wrong_language("Hoyqa allin tiempo kachkan kunan punchaw", "qu") == ""
+    assert engine_mod.wrong_language("short", "ku") == ""
