@@ -56,8 +56,10 @@ size, GPU model, OS name) — no user name, host name, path or account.
 
 Check each; install what is missing with the OS package manager:
 
-- Python 3.10, 3.11 or 3.12 (`python --version`; Windows: `winget install -e --id Python.Python.3.12`).
-  If only a newer Python exists, install 3.12 next to it and use that one.
+- **Python 3.12 exactly** (`py -3.12 --version`; Windows: `winget install -e --id Python.Python.3.12`).
+  Install it next to any newer Python and create the venv with it (`py -3.12 -m venv .venv`).
+  Newer Pythons (3.13, 3.14) have no prebuilt llama-cpp-python or CUDA wheels: the GGUF cards
+  (hymt2-q4, gemma-q4) and the graphics card then silently drop out of the measurement.
 - git (`git --version`; Windows: `winget install -e --id Git.Git`).
 - GitHub CLI (`gh --version`; Windows: `winget install -e --id GitHub.cli`).
 - `gh auth status` must show a logged-in account. If not, ask the person to run
@@ -71,7 +73,7 @@ Check each; install what is missing with the OS package manager:
 ```bash
 gh repo clone CooLSavaSs/glyphbridge glyphbridge-sweep
 cd glyphbridge-sweep
-python -m venv .venv
+py -3.12 -m venv .venv      # Linux/macOS: python3.12 -m venv .venv
 ```
 
 From now on use the venv's Python for every command: `.venv\Scripts\python` on Windows,
@@ -91,7 +93,9 @@ PY -m glyphbridge.cli cards install hymt2-q4 gemma-q4 madlad-int8
 PY -m glyphbridge.cli translate "The weather is nice today." --to es
 ```
 
-The second command must print a Spanish sentence. If it crashes with `0xc000001d` (an old CPU),
+The second command must print a Spanish sentence. Then check that the GGUF cards really run:
+`PY -c "from llama_cpp import Llama; print('llama ok')"` must print `llama ok`; if it fails, fix
+the installation before step 4 (results without hymt2-q4 / gemma-q4 are incomplete). If it crashes with `0xc000001d` (an old CPU),
 follow the README section "Older CPUs" (it explains `GLYPHBRIDGE_LLAMA_LIB`), set that variable
 for all later commands and note it in the pull request.
 
@@ -116,8 +120,9 @@ reason, run the same command again: finished settings are kept and skipped. Rows
 
 ## Step 5 — the sweep with the graphics card (only if `nvidia-smi` works)
 
-Skip this step if `nvidia-smi` is not found or the machine has no NVIDIA card; write
-"no NVIDIA GPU" in the pull request.
+**If `nvidia-smi` works, this step is required**: a result without the `ram-gpu` and `gpu`
+rows is incomplete. Skip it only if `nvidia-smi` is not found; write "no NVIDIA GPU" in the
+pull request.
 
 Replace the CPU builds with CUDA builds (CUDA 12.4 wheels; they work with any recent driver):
 
@@ -170,5 +175,16 @@ The pull request text (write it in English) lists: which phases ran, how long it
 the GPU worked (and the error if not), any `GLYPHBRIDGE_LLAMA_LIB` or other workaround, and
 anything unusual. Then paste the table from `benchmarks/hardware/<machine>/README.md`.
 
-Do not merge the pull request; the maintainers do that. Tell the person it is finished and give
+Never push to `main` directly, only to the `bench/...` branch. Do not merge the pull request;
+the maintainers do that. Tell the person it is finished and give
 them the link.
+
+---
+
+## Already measured, GPU missing? (follow-up run)
+
+If `benchmarks/hardware/<machine>/` for this machine is already on `main` but has no `ram-gpu`
+/ `gpu` rows (or its cards column never shows `hymt2-q4`), start over in a new folder (`gh repo clone CooLSavaSs/glyphbridge glyphbridge-sweep2`) with Python 3.12 (steps 1-3), **delete
+`benchmarks/hardware/<machine>/` in that folder first** (the sweep skips settings already in
+its results file, so the old rows would stop the CPU phases from running again), then steps
+4-7 as written. The new results replace the old ones on a `bench/...` branch.
