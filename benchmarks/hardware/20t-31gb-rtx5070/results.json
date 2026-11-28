@@ -11,10 +11,10 @@
    }
   ],
   "os": "Windows 11",
-  "python": "3.14.7",
+  "python": "3.12.10",
   "id": "20t-31gb-rtx5070",
-  "commit": "8fc945c",
-  "date": "2026-11-28",
+  "commit": "a03d883",
+  "date": "2026-11-29",
   "per_lang": 2,
   "os_reserve_gb": 2.0
  },
@@ -27,28 +27,30 @@
    "gpu_layers": null,
    "budget_mb": 2048,
    "cap": "workingset",
-   "ram_used_by_other_programs_gb": 12.8,
+   "ram_used_by_other_programs_gb": 15.4,
    "sentences": 42,
    "errors": 0,
-   "first_s": 11.8,
-   "per_sentence_s": 4.61,
-   "total_s": 200.6,
+   "first_s": 2.8,
+   "per_sentence_s": 21.46,
+   "total_s": 882.6,
    "peak_ram_mb": 2048,
    "peak_vram_mb": null,
-   "chrf_mixed": 61.2,
-   "chrf_one_to_many": 60.7,
-   "chrf_all": 61.0,
+   "chrf_mixed": 59.4,
+   "chrf_one_to_many": 56.3,
+   "chrf_all": 58.1,
    "detected_ok": "24/26",
    "cards": [
+    "gemma-q4",
+    "hymt2-q4",
     "madlad-int8",
     "opus"
    ],
    "refusals": 0,
    "per_lang": {
     "mixed:de": {
-     "chrf": 70.7,
+     "chrf": 72.0,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     },
     "mixed:fr": {
@@ -58,44 +60,46 @@
      ]
     },
     "mixed:es": {
-     "chrf": 65.2,
+     "chrf": 68.3,
      "cards": [
+      "hymt2-q4",
       "madlad-int8"
      ]
     },
     "mixed:ru": {
-     "chrf": 75.3,
+     "chrf": 67.7,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     },
     "mixed:uk": {
-     "chrf": 68.7,
+     "chrf": 73.9,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     },
     "mixed:ar": {
-     "chrf": 65.0,
+     "chrf": 69.9,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     },
     "mixed:fa": {
-     "chrf": 68.6,
+     "chrf": 61.8,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     },
     "mixed:zh": {
-     "chrf": 50.8,
+     "chrf": 49.8,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     },
     "mixed:ja": {
-     "chrf": 47.2,
+     "chrf": 47.5,
      "cards": [
+      "hymt2-q4",
       "madlad-int8"
      ]
     },
@@ -106,14 +110,15 @@
      ]
     },
     "mixed:hi": {
-     "chrf": 70.5,
+     "chrf": 62.0,
      "cards": [
-      "madlad-int8"
+      "gemma-q4"
      ]
     },
     "mixed:sw": {
-     "chrf": 66.4,
+     "chrf": 57.7,
      "cards": [
+      "gemma-q4",
       "madlad-int8"
      ]
     },
@@ -124,32 +129,34 @@
      ]
     },
     "one-to-many:es": {
-     "chrf": 58.2,
+     "chrf": 61.0,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     },
     "one-to-many:ar": {
-     "chrf": 39.6,
+     "chrf": 38.7,
      "cards": [
+      "gemma-q4",
       "madlad-int8"
      ]
     },
     "one-to-many:zh": {
-     "chrf": 36.3,
+     "chrf": 20.3,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     },
     "one-to-many:hi": {
-     "chrf": 77.3,
+     "chrf": 54.3,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     },
     "one-to-many:sw": {
-     "chrf": 57.8,
+     "chrf": 62.2,
      "cards": [
+      "gemma-q4",
       "madlad-int8"
      ]
     },
@@ -160,15 +167,15 @@
      ]
     },
     "one-to-many:fr": {
-     "chrf": 74.8,
+     "chrf": 64.8,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     },
     "one-to-many:ru": {
-     "chrf": 54.8,
+     "chrf": 52.9,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     }
    },
@@ -182,28 +189,30 @@
    "gpu_layers": null,
    "budget_mb": 4096,
    "cap": "workingset",
-   "ram_used_by_other_programs_gb": 12.4,
+   "ram_used_by_other_programs_gb": 15.7,
    "sentences": 42,
    "errors": 0,
-   "first_s": 9.0,
-   "per_sentence_s": 3.3,
-   "total_s": 144.2,
+   "first_s": 2.7,
+   "per_sentence_s": 5.35,
+   "total_s": 222.3,
    "peak_ram_mb": 4096,
    "peak_vram_mb": null,
-   "chrf_mixed": 61.2,
-   "chrf_one_to_many": 60.7,
-   "chrf_all": 61.0,
+   "chrf_mixed": 59.8,
+   "chrf_one_to_many": 56.3,
+   "chrf_all": 58.3,
    "detected_ok": "24/26",
    "cards": [
+    "gemma-q4",
+    "hymt2-q4",
     "madlad-int8",
     "opus"
    ],
    "refusals": 0,
    "per_lang": {
     "mixed:de": {
-     "chrf": 70.7,
+     "chrf": 72.0,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     },
     "mixed:fr": {
@@ -213,39 +222,40 @@
      ]
     },
     "mixed:es": {
-     "chrf": 65.2,
+     "chrf": 68.3,
      "cards": [
+      "hymt2-q4",
       "madlad-int8"
      ]
     },
     "mixed:ru": {
-     "chrf": 75.3,
+     "chrf": 67.7,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     },
     "mixed:uk": {
-     "chrf": 68.7,
+     "chrf": 73.9,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     },
     "mixed:ar": {
-     "chrf": 65.0,
+     "chrf": 69.9,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     },
     "mixed:fa": {
-     "chrf": 68.6,
+     "chrf": 65.9,
      "cards": [
-      "madlad-int8"
+      "gemma-q4"
      ]
     },
     "mixed:zh": {
-     "chrf": 50.8,
+     "chrf": 49.8,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     },
     "mixed:ja": {
@@ -261,14 +271,15 @@
      ]
     },
     "mixed:hi": {
-     "chrf": 70.5,
+     "chrf": 62.0,
      "cards": [
-      "madlad-int8"
+      "gemma-q4"
      ]
     },
     "mixed:sw": {
-     "chrf": 66.4,
+     "chrf": 57.7,
      "cards": [
+      "gemma-q4",
       "madlad-int8"
      ]
     },
@@ -279,32 +290,34 @@
      ]
     },
     "one-to-many:es": {
-     "chrf": 58.2,
+     "chrf": 61.0,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     },
     "one-to-many:ar": {
-     "chrf": 39.6,
+     "chrf": 38.7,
      "cards": [
+      "gemma-q4",
       "madlad-int8"
      ]
     },
     "one-to-many:zh": {
-     "chrf": 36.3,
+     "chrf": 20.3,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     },
     "one-to-many:hi": {
-     "chrf": 77.3,
+     "chrf": 54.3,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     },
     "one-to-many:sw": {
-     "chrf": 57.8,
+     "chrf": 62.2,
      "cards": [
+      "gemma-q4",
       "madlad-int8"
      ]
     },
@@ -315,15 +328,15 @@
      ]
     },
     "one-to-many:fr": {
-     "chrf": 74.8,
+     "chrf": 64.8,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     },
     "one-to-many:ru": {
-     "chrf": 54.8,
+     "chrf": 52.9,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     }
    },
@@ -337,28 +350,30 @@
    "gpu_layers": null,
    "budget_mb": 6144,
    "cap": "workingset",
-   "ram_used_by_other_programs_gb": 12.3,
+   "ram_used_by_other_programs_gb": 15.7,
    "sentences": 42,
    "errors": 0,
-   "first_s": 8.3,
-   "per_sentence_s": 3.18,
-   "total_s": 138.9,
-   "peak_ram_mb": 5233,
+   "first_s": 2.8,
+   "per_sentence_s": 5.15,
+   "total_s": 214.0,
+   "peak_ram_mb": 5602,
    "peak_vram_mb": null,
-   "chrf_mixed": 61.2,
-   "chrf_one_to_many": 60.7,
-   "chrf_all": 61.0,
+   "chrf_mixed": 59.8,
+   "chrf_one_to_many": 56.3,
+   "chrf_all": 58.3,
    "detected_ok": "24/26",
    "cards": [
+    "gemma-q4",
+    "hymt2-q4",
     "madlad-int8",
     "opus"
    ],
    "refusals": 0,
    "per_lang": {
     "mixed:de": {
-     "chrf": 70.7,
+     "chrf": 72.0,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     },
     "mixed:fr": {
@@ -368,39 +383,40 @@
      ]
     },
     "mixed:es": {
-     "chrf": 65.2,
+     "chrf": 68.3,
      "cards": [
+      "hymt2-q4",
       "madlad-int8"
      ]
     },
     "mixed:ru": {
-     "chrf": 75.3,
+     "chrf": 67.7,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     },
     "mixed:uk": {
-     "chrf": 68.7,
+     "chrf": 73.9,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     },
     "mixed:ar": {
-     "chrf": 65.0,
+     "chrf": 69.9,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     },
     "mixed:fa": {
-     "chrf": 68.6,
+     "chrf": 65.9,
      "cards": [
-      "madlad-int8"
+      "gemma-q4"
      ]
     },
     "mixed:zh": {
-     "chrf": 50.8,
+     "chrf": 49.8,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     },
     "mixed:ja": {
@@ -416,14 +432,15 @@
      ]
     },
     "mixed:hi": {
-     "chrf": 70.5,
+     "chrf": 62.0,
      "cards": [
-      "madlad-int8"
+      "gemma-q4"
      ]
     },
     "mixed:sw": {
-     "chrf": 66.4,
+     "chrf": 57.7,
      "cards": [
+      "gemma-q4",
       "madlad-int8"
      ]
     },
@@ -434,32 +451,34 @@
      ]
     },
     "one-to-many:es": {
-     "chrf": 58.2,
+     "chrf": 61.0,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     },
     "one-to-many:ar": {
-     "chrf": 39.6,
+     "chrf": 38.7,
      "cards": [
+      "gemma-q4",
       "madlad-int8"
      ]
     },
     "one-to-many:zh": {
-     "chrf": 36.3,
+     "chrf": 20.3,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     },
     "one-to-many:hi": {
-     "chrf": 77.3,
+     "chrf": 54.3,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     },
     "one-to-many:sw": {
-     "chrf": 57.8,
+     "chrf": 62.2,
      "cards": [
+      "gemma-q4",
       "madlad-int8"
      ]
     },
@@ -470,15 +489,15 @@
      ]
     },
     "one-to-many:fr": {
-     "chrf": 74.8,
+     "chrf": 64.8,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     },
     "one-to-many:ru": {
-     "chrf": 54.8,
+     "chrf": 52.9,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     }
    },
@@ -492,28 +511,30 @@
    "gpu_layers": null,
    "budget_mb": 8192,
    "cap": "workingset",
-   "ram_used_by_other_programs_gb": 12.3,
+   "ram_used_by_other_programs_gb": 15.6,
    "sentences": 42,
    "errors": 0,
-   "first_s": 8.6,
-   "per_sentence_s": 3.12,
-   "total_s": 136.6,
-   "peak_ram_mb": 4695,
+   "first_s": 2.8,
+   "per_sentence_s": 5.03,
+   "total_s": 209.3,
+   "peak_ram_mb": 7288,
    "peak_vram_mb": null,
-   "chrf_mixed": 61.2,
-   "chrf_one_to_many": 60.7,
-   "chrf_all": 61.0,
+   "chrf_mixed": 59.8,
+   "chrf_one_to_many": 56.3,
+   "chrf_all": 58.3,
    "detected_ok": "24/26",
    "cards": [
+    "gemma-q4",
+    "hymt2-q4",
     "madlad-int8",
     "opus"
    ],
    "refusals": 0,
    "per_lang": {
     "mixed:de": {
-     "chrf": 70.7,
+     "chrf": 72.0,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     },
     "mixed:fr": {
@@ -523,39 +544,40 @@
      ]
     },
     "mixed:es": {
-     "chrf": 65.2,
+     "chrf": 68.3,
      "cards": [
+      "hymt2-q4",
       "madlad-int8"
      ]
     },
     "mixed:ru": {
-     "chrf": 75.3,
+     "chrf": 67.7,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     },
     "mixed:uk": {
-     "chrf": 68.7,
+     "chrf": 73.9,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     },
     "mixed:ar": {
-     "chrf": 65.0,
+     "chrf": 69.9,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     },
     "mixed:fa": {
-     "chrf": 68.6,
+     "chrf": 65.9,
      "cards": [
-      "madlad-int8"
+      "gemma-q4"
      ]
     },
     "mixed:zh": {
-     "chrf": 50.8,
+     "chrf": 49.8,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     },
     "mixed:ja": {
@@ -571,14 +593,15 @@
      ]
     },
     "mixed:hi": {
-     "chrf": 70.5,
+     "chrf": 62.0,
      "cards": [
-      "madlad-int8"
+      "gemma-q4"
      ]
     },
     "mixed:sw": {
-     "chrf": 66.4,
+     "chrf": 57.7,
      "cards": [
+      "gemma-q4",
       "madlad-int8"
      ]
     },
@@ -589,32 +612,34 @@
      ]
     },
     "one-to-many:es": {
-     "chrf": 58.2,
+     "chrf": 61.0,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     },
     "one-to-many:ar": {
-     "chrf": 39.6,
+     "chrf": 38.7,
      "cards": [
+      "gemma-q4",
       "madlad-int8"
      ]
     },
     "one-to-many:zh": {
-     "chrf": 36.3,
+     "chrf": 20.3,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     },
     "one-to-many:hi": {
-     "chrf": 77.3,
+     "chrf": 54.3,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     },
     "one-to-many:sw": {
-     "chrf": 57.8,
+     "chrf": 62.2,
      "cards": [
+      "gemma-q4",
       "madlad-int8"
      ]
     },
@@ -625,15 +650,15 @@
      ]
     },
     "one-to-many:fr": {
-     "chrf": 74.8,
+     "chrf": 64.8,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     },
     "one-to-many:ru": {
-     "chrf": 54.8,
+     "chrf": 52.9,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     }
    },
@@ -647,28 +672,30 @@
    "gpu_layers": null,
    "budget_mb": 10240,
    "cap": "workingset",
-   "ram_used_by_other_programs_gb": 12.1,
+   "ram_used_by_other_programs_gb": 15.5,
    "sentences": 42,
    "errors": 0,
-   "first_s": 8.6,
-   "per_sentence_s": 3.13,
-   "total_s": 137.1,
-   "peak_ram_mb": 5053,
+   "first_s": 2.8,
+   "per_sentence_s": 4.97,
+   "total_s": 206.7,
+   "peak_ram_mb": 7282,
    "peak_vram_mb": null,
-   "chrf_mixed": 61.2,
-   "chrf_one_to_many": 60.7,
-   "chrf_all": 61.0,
+   "chrf_mixed": 59.8,
+   "chrf_one_to_many": 56.3,
+   "chrf_all": 58.3,
    "detected_ok": "24/26",
    "cards": [
+    "gemma-q4",
+    "hymt2-q4",
     "madlad-int8",
     "opus"
    ],
    "refusals": 0,
    "per_lang": {
     "mixed:de": {
-     "chrf": 70.7,
+     "chrf": 72.0,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     },
     "mixed:fr": {
@@ -678,39 +705,40 @@
      ]
     },
     "mixed:es": {
-     "chrf": 65.2,
+     "chrf": 68.3,
      "cards": [
+      "hymt2-q4",
       "madlad-int8"
      ]
     },
     "mixed:ru": {
-     "chrf": 75.3,
+     "chrf": 67.7,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     },
     "mixed:uk": {
-     "chrf": 68.7,
+     "chrf": 73.9,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     },
     "mixed:ar": {
-     "chrf": 65.0,
+     "chrf": 69.9,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     },
     "mixed:fa": {
-     "chrf": 68.6,
+     "chrf": 65.9,
      "cards": [
-      "madlad-int8"
+      "gemma-q4"
      ]
     },
     "mixed:zh": {
-     "chrf": 50.8,
+     "chrf": 49.8,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     },
     "mixed:ja": {
@@ -726,14 +754,15 @@
      ]
     },
     "mixed:hi": {
-     "chrf": 70.5,
+     "chrf": 62.0,
      "cards": [
-      "madlad-int8"
+      "gemma-q4"
      ]
     },
     "mixed:sw": {
-     "chrf": 66.4,
+     "chrf": 57.7,
      "cards": [
+      "gemma-q4",
       "madlad-int8"
      ]
     },
@@ -744,32 +773,34 @@
      ]
     },
     "one-to-many:es": {
-     "chrf": 58.2,
+     "chrf": 61.0,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     },
     "one-to-many:ar": {
-     "chrf": 39.6,
+     "chrf": 38.7,
      "cards": [
+      "gemma-q4",
       "madlad-int8"
      ]
     },
     "one-to-many:zh": {
-     "chrf": 36.3,
+     "chrf": 20.3,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     },
     "one-to-many:hi": {
-     "chrf": 77.3,
+     "chrf": 54.3,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     },
     "one-to-many:sw": {
-     "chrf": 57.8,
+     "chrf": 62.2,
      "cards": [
+      "gemma-q4",
       "madlad-int8"
      ]
     },
@@ -780,15 +811,15 @@
      ]
     },
     "one-to-many:fr": {
-     "chrf": 74.8,
+     "chrf": 64.8,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     },
     "one-to-many:ru": {
-     "chrf": 54.8,
+     "chrf": 52.9,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     }
    },
@@ -802,28 +833,30 @@
    "gpu_layers": null,
    "budget_mb": 12288,
    "cap": "workingset",
-   "ram_used_by_other_programs_gb": 12.2,
+   "ram_used_by_other_programs_gb": 15.2,
    "sentences": 42,
    "errors": 0,
-   "first_s": 8.7,
-   "per_sentence_s": 3.02,
-   "total_s": 132.4,
-   "peak_ram_mb": 4834,
+   "first_s": 2.7,
+   "per_sentence_s": 4.59,
+   "total_s": 190.8,
+   "peak_ram_mb": 9879,
    "peak_vram_mb": null,
-   "chrf_mixed": 61.2,
-   "chrf_one_to_many": 60.7,
-   "chrf_all": 61.0,
+   "chrf_mixed": 59.8,
+   "chrf_one_to_many": 56.4,
+   "chrf_all": 58.3,
    "detected_ok": "24/26",
    "cards": [
+    "gemma-q4",
+    "hymt2-q4",
     "madlad-int8",
     "opus"
    ],
    "refusals": 0,
    "per_lang": {
     "mixed:de": {
-     "chrf": 70.7,
+     "chrf": 72.0,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     },
     "mixed:fr": {
@@ -833,39 +866,40 @@
      ]
     },
     "mixed:es": {
-     "chrf": 65.2,
+     "chrf": 68.3,
      "cards": [
+      "hymt2-q4",
       "madlad-int8"
      ]
     },
     "mixed:ru": {
-     "chrf": 75.3,
+     "chrf": 67.7,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     },
     "mixed:uk": {
-     "chrf": 68.7,
+     "chrf": 73.9,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     },
     "mixed:ar": {
-     "chrf": 65.0,
+     "chrf": 69.9,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     },
     "mixed:fa": {
-     "chrf": 68.6,
+     "chrf": 65.9,
      "cards": [
-      "madlad-int8"
+      "gemma-q4"
      ]
     },
     "mixed:zh": {
-     "chrf": 50.8,
+     "chrf": 49.8,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     },
     "mixed:ja": {
@@ -881,14 +915,15 @@
      ]
     },
     "mixed:hi": {
-     "chrf": 70.5,
+     "chrf": 62.0,
      "cards": [
-      "madlad-int8"
+      "gemma-q4"
      ]
     },
     "mixed:sw": {
-     "chrf": 66.4,
+     "chrf": 57.7,
      "cards": [
+      "gemma-q4",
       "madlad-int8"
      ]
     },
@@ -899,32 +934,34 @@
      ]
     },
     "one-to-many:es": {
-     "chrf": 58.2,
+     "chrf": 61.0,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     },
     "one-to-many:ar": {
-     "chrf": 39.6,
+     "chrf": 38.7,
      "cards": [
+      "gemma-q4",
       "madlad-int8"
      ]
     },
     "one-to-many:zh": {
-     "chrf": 36.3,
+     "chrf": 20.3,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     },
     "one-to-many:hi": {
-     "chrf": 77.3,
+     "chrf": 54.3,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     },
     "one-to-many:sw": {
-     "chrf": 57.8,
+     "chrf": 62.6,
      "cards": [
+      "gemma-q4",
       "madlad-int8"
      ]
     },
@@ -935,15 +972,15 @@
      ]
     },
     "one-to-many:fr": {
-     "chrf": 74.8,
+     "chrf": 64.8,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     },
     "one-to-many:ru": {
-     "chrf": 54.8,
+     "chrf": 52.9,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     }
    },
@@ -957,28 +994,30 @@
    "gpu_layers": null,
    "budget_mb": 14336,
    "cap": "workingset",
-   "ram_used_by_other_programs_gb": 12.2,
+   "ram_used_by_other_programs_gb": 11.8,
    "sentences": 42,
    "errors": 0,
-   "first_s": 8.4,
-   "per_sentence_s": 3.07,
-   "total_s": 134.2,
-   "peak_ram_mb": 5110,
+   "first_s": 2.7,
+   "per_sentence_s": 3.54,
+   "total_s": 147.8,
+   "peak_ram_mb": 11815,
    "peak_vram_mb": null,
-   "chrf_mixed": 61.2,
-   "chrf_one_to_many": 60.7,
-   "chrf_all": 61.0,
+   "chrf_mixed": 59.8,
+   "chrf_one_to_many": 56.7,
+   "chrf_all": 58.5,
    "detected_ok": "24/26",
    "cards": [
+    "gemma-q4",
+    "hymt2-q4",
     "madlad-int8",
     "opus"
    ],
    "refusals": 0,
    "per_lang": {
     "mixed:de": {
-     "chrf": 70.7,
+     "chrf": 72.0,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     },
     "mixed:fr": {
@@ -988,39 +1027,40 @@
      ]
     },
     "mixed:es": {
-     "chrf": 65.2,
+     "chrf": 68.3,
      "cards": [
+      "hymt2-q4",
       "madlad-int8"
      ]
     },
     "mixed:ru": {
-     "chrf": 75.3,
+     "chrf": 67.7,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     },
     "mixed:uk": {
-     "chrf": 68.7,
+     "chrf": 73.9,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     },
     "mixed:ar": {
-     "chrf": 65.0,
+     "chrf": 69.9,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     },
     "mixed:fa": {
-     "chrf": 68.6,
+     "chrf": 65.9,
      "cards": [
-      "madlad-int8"
+      "gemma-q4"
      ]
     },
     "mixed:zh": {
-     "chrf": 50.8,
+     "chrf": 49.8,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     },
     "mixed:ja": {
@@ -1036,14 +1076,15 @@
      ]
     },
     "mixed:hi": {
-     "chrf": 70.5,
+     "chrf": 62.0,
      "cards": [
-      "madlad-int8"
+      "gemma-q4"
      ]
     },
     "mixed:sw": {
-     "chrf": 66.4,
+     "chrf": 57.7,
      "cards": [
+      "gemma-q4",
       "madlad-int8"
      ]
     },
@@ -1054,32 +1095,34 @@
      ]
     },
     "one-to-many:es": {
-     "chrf": 58.2,
+     "chrf": 61.0,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     },
     "one-to-many:ar": {
-     "chrf": 39.6,
+     "chrf": 38.7,
      "cards": [
+      "gemma-q4",
       "madlad-int8"
      ]
     },
     "one-to-many:zh": {
-     "chrf": 36.3,
+     "chrf": 28.0,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     },
     "one-to-many:hi": {
-     "chrf": 77.3,
+     "chrf": 54.3,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     },
     "one-to-many:sw": {
-     "chrf": 57.8,
+     "chrf": 62.6,
      "cards": [
+      "gemma-q4",
       "madlad-int8"
      ]
     },
@@ -1090,15 +1133,15 @@
      ]
     },
     "one-to-many:fr": {
-     "chrf": 74.8,
+     "chrf": 64.8,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     },
     "one-to-many:ru": {
-     "chrf": 54.8,
+     "chrf": 52.9,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     }
    },
@@ -1112,28 +1155,30 @@
    "gpu_layers": null,
    "budget_mb": 16384,
    "cap": "workingset",
-   "ram_used_by_other_programs_gb": 12.2,
+   "ram_used_by_other_programs_gb": 11.8,
    "sentences": 42,
    "errors": 0,
-   "first_s": 8.7,
-   "per_sentence_s": 2.97,
-   "total_s": 130.6,
-   "peak_ram_mb": 5044,
+   "first_s": 2.6,
+   "per_sentence_s": 3.45,
+   "total_s": 144.2,
+   "peak_ram_mb": 11728,
    "peak_vram_mb": null,
-   "chrf_mixed": 61.2,
-   "chrf_one_to_many": 60.7,
-   "chrf_all": 61.0,
+   "chrf_mixed": 59.8,
+   "chrf_one_to_many": 56.7,
+   "chrf_all": 58.5,
    "detected_ok": "24/26",
    "cards": [
+    "gemma-q4",
+    "hymt2-q4",
     "madlad-int8",
     "opus"
    ],
    "refusals": 0,
    "per_lang": {
     "mixed:de": {
-     "chrf": 70.7,
+     "chrf": 72.0,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     },
     "mixed:fr": {
@@ -1143,39 +1188,40 @@
      ]
     },
     "mixed:es": {
-     "chrf": 65.2,
+     "chrf": 68.3,
      "cards": [
+      "hymt2-q4",
       "madlad-int8"
      ]
     },
     "mixed:ru": {
-     "chrf": 75.3,
+     "chrf": 67.7,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     },
     "mixed:uk": {
-     "chrf": 68.7,
+     "chrf": 73.9,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     },
     "mixed:ar": {
-     "chrf": 65.0,
+     "chrf": 69.9,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     },
     "mixed:fa": {
-     "chrf": 68.6,
+     "chrf": 65.9,
      "cards": [
-      "madlad-int8"
+      "gemma-q4"
      ]
     },
     "mixed:zh": {
-     "chrf": 50.8,
+     "chrf": 49.8,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     },
     "mixed:ja": {
@@ -1191,14 +1237,15 @@
      ]
     },
     "mixed:hi": {
-     "chrf": 70.5,
+     "chrf": 62.0,
      "cards": [
-      "madlad-int8"
+      "gemma-q4"
      ]
     },
     "mixed:sw": {
-     "chrf": 66.4,
+     "chrf": 57.7,
      "cards": [
+      "gemma-q4",
       "madlad-int8"
      ]
     },
@@ -1209,32 +1256,34 @@
      ]
     },
     "one-to-many:es": {
-     "chrf": 58.2,
+     "chrf": 61.0,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     },
     "one-to-many:ar": {
-     "chrf": 39.6,
+     "chrf": 38.7,
      "cards": [
+      "gemma-q4",
       "madlad-int8"
      ]
     },
     "one-to-many:zh": {
-     "chrf": 36.3,
+     "chrf": 28.0,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     },
     "one-to-many:hi": {
-     "chrf": 77.3,
+     "chrf": 54.3,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     },
     "one-to-many:sw": {
-     "chrf": 57.8,
+     "chrf": 62.6,
      "cards": [
+      "gemma-q4",
       "madlad-int8"
      ]
     },
@@ -1245,15 +1294,15 @@
      ]
     },
     "one-to-many:fr": {
-     "chrf": 74.8,
+     "chrf": 64.8,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     },
     "one-to-many:ru": {
-     "chrf": 54.8,
+     "chrf": 52.9,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     }
    },
@@ -1267,28 +1316,30 @@
    "gpu_layers": null,
    "budget_mb": 18432,
    "cap": "workingset",
-   "ram_used_by_other_programs_gb": 12.3,
+   "ram_used_by_other_programs_gb": 11.9,
    "sentences": 42,
    "errors": 0,
-   "first_s": 8.3,
-   "per_sentence_s": 2.89,
-   "total_s": 126.7,
-   "peak_ram_mb": 4893,
+   "first_s": 2.6,
+   "per_sentence_s": 3.44,
+   "total_s": 143.8,
+   "peak_ram_mb": 11695,
    "peak_vram_mb": null,
-   "chrf_mixed": 61.2,
-   "chrf_one_to_many": 60.7,
-   "chrf_all": 61.0,
+   "chrf_mixed": 59.8,
+   "chrf_one_to_many": 56.7,
+   "chrf_all": 58.5,
    "detected_ok": "24/26",
    "cards": [
+    "gemma-q4",
+    "hymt2-q4",
     "madlad-int8",
     "opus"
    ],
    "refusals": 0,
    "per_lang": {
     "mixed:de": {
-     "chrf": 70.7,
+     "chrf": 72.0,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     },
     "mixed:fr": {
@@ -1298,39 +1349,40 @@
      ]
     },
     "mixed:es": {
-     "chrf": 65.2,
+     "chrf": 68.3,
      "cards": [
+      "hymt2-q4",
       "madlad-int8"
      ]
     },
     "mixed:ru": {
-     "chrf": 75.3,
+     "chrf": 67.7,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     },
     "mixed:uk": {
-     "chrf": 68.7,
+     "chrf": 73.9,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     },
     "mixed:ar": {
-     "chrf": 65.0,
+     "chrf": 69.9,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     },
     "mixed:fa": {
-     "chrf": 68.6,
+     "chrf": 65.9,
      "cards": [
-      "madlad-int8"
+      "gemma-q4"
      ]
     },
     "mixed:zh": {
-     "chrf": 50.8,
+     "chrf": 49.8,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     },
     "mixed:ja": {
@@ -1346,14 +1398,15 @@
      ]
     },
     "mixed:hi": {
-     "chrf": 70.5,
+     "chrf": 62.0,
      "cards": [
-      "madlad-int8"
+      "gemma-q4"
      ]
     },
     "mixed:sw": {
-     "chrf": 66.4,
+     "chrf": 57.7,
      "cards": [
+      "gemma-q4",
       "madlad-int8"
      ]
     },
@@ -1364,32 +1417,34 @@
      ]
     },
     "one-to-many:es": {
-     "chrf": 58.2,
+     "chrf": 61.0,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     },
     "one-to-many:ar": {
-     "chrf": 39.6,
+     "chrf": 38.7,
      "cards": [
+      "gemma-q4",
       "madlad-int8"
      ]
     },
     "one-to-many:zh": {
-     "chrf": 36.3,
+     "chrf": 28.0,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     },
     "one-to-many:hi": {
-     "chrf": 77.3,
+     "chrf": 54.3,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     },
     "one-to-many:sw": {
-     "chrf": 57.8,
+     "chrf": 62.6,
      "cards": [
+      "gemma-q4",
       "madlad-int8"
      ]
     },
@@ -1400,15 +1455,15 @@
      ]
     },
     "one-to-many:fr": {
-     "chrf": 74.8,
+     "chrf": 64.8,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     },
     "one-to-many:ru": {
-     "chrf": 54.8,
+     "chrf": 52.9,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     }
    },
@@ -1422,28 +1477,30 @@
    "gpu_layers": null,
    "budget_mb": 20480,
    "cap": "workingset",
-   "ram_used_by_other_programs_gb": 12.3,
+   "ram_used_by_other_programs_gb": 11.7,
    "sentences": 42,
    "errors": 0,
-   "first_s": 8.4,
-   "per_sentence_s": 2.88,
-   "total_s": 126.6,
-   "peak_ram_mb": 4932,
+   "first_s": 2.5,
+   "per_sentence_s": 3.43,
+   "total_s": 143.3,
+   "peak_ram_mb": 11839,
    "peak_vram_mb": null,
-   "chrf_mixed": 61.2,
-   "chrf_one_to_many": 60.7,
-   "chrf_all": 61.0,
+   "chrf_mixed": 59.8,
+   "chrf_one_to_many": 56.7,
+   "chrf_all": 58.5,
    "detected_ok": "24/26",
    "cards": [
+    "gemma-q4",
+    "hymt2-q4",
     "madlad-int8",
     "opus"
    ],
    "refusals": 0,
    "per_lang": {
     "mixed:de": {
-     "chrf": 70.7,
+     "chrf": 72.0,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     },
     "mixed:fr": {
@@ -1453,39 +1510,40 @@
      ]
     },
     "mixed:es": {
-     "chrf": 65.2,
+     "chrf": 68.3,
      "cards": [
+      "hymt2-q4",
       "madlad-int8"
      ]
     },
     "mixed:ru": {
-     "chrf": 75.3,
+     "chrf": 67.7,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     },
     "mixed:uk": {
-     "chrf": 68.7,
+     "chrf": 73.9,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     },
     "mixed:ar": {
-     "chrf": 65.0,
+     "chrf": 69.9,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     },
     "mixed:fa": {
-     "chrf": 68.6,
+     "chrf": 65.9,
      "cards": [
-      "madlad-int8"
+      "gemma-q4"
      ]
     },
     "mixed:zh": {
-     "chrf": 50.8,
+     "chrf": 49.8,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     },
     "mixed:ja": {
@@ -1501,14 +1559,15 @@
      ]
     },
     "mixed:hi": {
-     "chrf": 70.5,
+     "chrf": 62.0,
      "cards": [
-      "madlad-int8"
+      "gemma-q4"
      ]
     },
     "mixed:sw": {
-     "chrf": 66.4,
+     "chrf": 57.7,
      "cards": [
+      "gemma-q4",
       "madlad-int8"
      ]
     },
@@ -1519,32 +1578,34 @@
      ]
     },
     "one-to-many:es": {
-     "chrf": 58.2,
+     "chrf": 61.0,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     },
     "one-to-many:ar": {
-     "chrf": 39.6,
+     "chrf": 38.7,
      "cards": [
+      "gemma-q4",
       "madlad-int8"
      ]
     },
     "one-to-many:zh": {
-     "chrf": 36.3,
+     "chrf": 28.0,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     },
     "one-to-many:hi": {
-     "chrf": 77.3,
+     "chrf": 54.3,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     },
     "one-to-many:sw": {
-     "chrf": 57.8,
+     "chrf": 62.6,
      "cards": [
+      "gemma-q4",
       "madlad-int8"
      ]
     },
@@ -1555,15 +1616,15 @@
      ]
     },
     "one-to-many:fr": {
-     "chrf": 74.8,
+     "chrf": 64.8,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     },
     "one-to-many:ru": {
-     "chrf": 54.8,
+     "chrf": 52.9,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     }
    },
@@ -1577,28 +1638,30 @@
    "gpu_layers": null,
    "budget_mb": 22528,
    "cap": "workingset",
-   "ram_used_by_other_programs_gb": 12.2,
+   "ram_used_by_other_programs_gb": 11.9,
    "sentences": 42,
    "errors": 0,
-   "first_s": 8.5,
-   "per_sentence_s": 2.98,
-   "total_s": 130.6,
-   "peak_ram_mb": 4698,
+   "first_s": 2.6,
+   "per_sentence_s": 3.44,
+   "total_s": 143.6,
+   "peak_ram_mb": 11671,
    "peak_vram_mb": null,
-   "chrf_mixed": 61.2,
-   "chrf_one_to_many": 60.7,
-   "chrf_all": 61.0,
+   "chrf_mixed": 59.8,
+   "chrf_one_to_many": 56.7,
+   "chrf_all": 58.5,
    "detected_ok": "24/26",
    "cards": [
+    "gemma-q4",
+    "hymt2-q4",
     "madlad-int8",
     "opus"
    ],
    "refusals": 0,
    "per_lang": {
     "mixed:de": {
-     "chrf": 70.7,
+     "chrf": 72.0,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     },
     "mixed:fr": {
@@ -1608,39 +1671,40 @@
      ]
     },
     "mixed:es": {
-     "chrf": 65.2,
+     "chrf": 68.3,
      "cards": [
+      "hymt2-q4",
       "madlad-int8"
      ]
     },
     "mixed:ru": {
-     "chrf": 75.3,
+     "chrf": 67.7,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     },
     "mixed:uk": {
-     "chrf": 68.7,
+     "chrf": 73.9,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     },
     "mixed:ar": {
-     "chrf": 65.0,
+     "chrf": 69.9,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     },
     "mixed:fa": {
-     "chrf": 68.6,
+     "chrf": 65.9,
      "cards": [
-      "madlad-int8"
+      "gemma-q4"
      ]
     },
     "mixed:zh": {
-     "chrf": 50.8,
+     "chrf": 49.8,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     },
     "mixed:ja": {
@@ -1656,14 +1720,15 @@
      ]
     },
     "mixed:hi": {
-     "chrf": 70.5,
+     "chrf": 62.0,
      "cards": [
-      "madlad-int8"
+      "gemma-q4"
      ]
     },
     "mixed:sw": {
-     "chrf": 66.4,
+     "chrf": 57.7,
      "cards": [
+      "gemma-q4",
       "madlad-int8"
      ]
     },
@@ -1674,32 +1739,34 @@
      ]
     },
     "one-to-many:es": {
-     "chrf": 58.2,
+     "chrf": 61.0,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     },
     "one-to-many:ar": {
-     "chrf": 39.6,
+     "chrf": 38.7,
      "cards": [
+      "gemma-q4",
       "madlad-int8"
      ]
     },
     "one-to-many:zh": {
-     "chrf": 36.3,
+     "chrf": 28.0,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     },
     "one-to-many:hi": {
-     "chrf": 77.3,
+     "chrf": 54.3,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     },
     "one-to-many:sw": {
-     "chrf": 57.8,
+     "chrf": 62.6,
      "cards": [
+      "gemma-q4",
       "madlad-int8"
      ]
     },
@@ -1710,15 +1777,15 @@
      ]
     },
     "one-to-many:fr": {
-     "chrf": 74.8,
+     "chrf": 64.8,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     },
     "one-to-many:ru": {
-     "chrf": 54.8,
+     "chrf": 52.9,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     }
    },
@@ -1732,28 +1799,30 @@
    "gpu_layers": null,
    "budget_mb": 24576,
    "cap": "workingset",
-   "ram_used_by_other_programs_gb": 11.7,
+   "ram_used_by_other_programs_gb": 11.9,
    "sentences": 42,
    "errors": 0,
-   "first_s": 8.8,
-   "per_sentence_s": 3.17,
-   "total_s": 138.8,
-   "peak_ram_mb": 4728,
+   "first_s": 2.6,
+   "per_sentence_s": 3.44,
+   "total_s": 143.6,
+   "peak_ram_mb": 11614,
    "peak_vram_mb": null,
-   "chrf_mixed": 61.2,
-   "chrf_one_to_many": 60.7,
-   "chrf_all": 61.0,
+   "chrf_mixed": 59.8,
+   "chrf_one_to_many": 56.7,
+   "chrf_all": 58.5,
    "detected_ok": "24/26",
    "cards": [
+    "gemma-q4",
+    "hymt2-q4",
     "madlad-int8",
     "opus"
    ],
    "refusals": 0,
    "per_lang": {
     "mixed:de": {
-     "chrf": 70.7,
+     "chrf": 72.0,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     },
     "mixed:fr": {
@@ -1763,39 +1832,40 @@
      ]
     },
     "mixed:es": {
-     "chrf": 65.2,
+     "chrf": 68.3,
      "cards": [
+      "hymt2-q4",
       "madlad-int8"
      ]
     },
     "mixed:ru": {
-     "chrf": 75.3,
+     "chrf": 67.7,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     },
     "mixed:uk": {
-     "chrf": 68.7,
+     "chrf": 73.9,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     },
     "mixed:ar": {
-     "chrf": 65.0,
+     "chrf": 69.9,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     },
     "mixed:fa": {
-     "chrf": 68.6,
+     "chrf": 65.9,
      "cards": [
-      "madlad-int8"
+      "gemma-q4"
      ]
     },
     "mixed:zh": {
-     "chrf": 50.8,
+     "chrf": 49.8,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     },
     "mixed:ja": {
@@ -1811,14 +1881,15 @@
      ]
     },
     "mixed:hi": {
-     "chrf": 70.5,
+     "chrf": 62.0,
      "cards": [
-      "madlad-int8"
+      "gemma-q4"
      ]
     },
     "mixed:sw": {
-     "chrf": 66.4,
+     "chrf": 57.7,
      "cards": [
+      "gemma-q4",
       "madlad-int8"
      ]
     },
@@ -1829,32 +1900,34 @@
      ]
     },
     "one-to-many:es": {
-     "chrf": 58.2,
+     "chrf": 61.0,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     },
     "one-to-many:ar": {
-     "chrf": 39.6,
+     "chrf": 38.7,
      "cards": [
+      "gemma-q4",
       "madlad-int8"
      ]
     },
     "one-to-many:zh": {
-     "chrf": 36.3,
+     "chrf": 28.0,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     },
     "one-to-many:hi": {
-     "chrf": 77.3,
+     "chrf": 54.3,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     },
     "one-to-many:sw": {
-     "chrf": 57.8,
+     "chrf": 62.6,
      "cards": [
+      "gemma-q4",
       "madlad-int8"
      ]
     },
@@ -1865,15 +1938,15 @@
      ]
     },
     "one-to-many:fr": {
-     "chrf": 74.8,
+     "chrf": 64.8,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     },
     "one-to-many:ru": {
-     "chrf": 54.8,
+     "chrf": 52.9,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     }
    },
@@ -1887,28 +1960,30 @@
    "gpu_layers": null,
    "budget_mb": 26624,
    "cap": "workingset",
-   "ram_used_by_other_programs_gb": 12.2,
+   "ram_used_by_other_programs_gb": 11.9,
    "sentences": 42,
    "errors": 0,
-   "first_s": 8.6,
-   "per_sentence_s": 3.2,
-   "total_s": 139.8,
-   "peak_ram_mb": 4740,
+   "first_s": 2.5,
+   "per_sentence_s": 3.44,
+   "total_s": 143.8,
+   "peak_ram_mb": 11354,
    "peak_vram_mb": null,
-   "chrf_mixed": 61.2,
-   "chrf_one_to_many": 60.7,
-   "chrf_all": 61.0,
+   "chrf_mixed": 59.8,
+   "chrf_one_to_many": 56.7,
+   "chrf_all": 58.5,
    "detected_ok": "24/26",
    "cards": [
+    "gemma-q4",
+    "hymt2-q4",
     "madlad-int8",
     "opus"
    ],
    "refusals": 0,
    "per_lang": {
     "mixed:de": {
-     "chrf": 70.7,
+     "chrf": 72.0,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     },
     "mixed:fr": {
@@ -1918,39 +1993,40 @@
      ]
     },
     "mixed:es": {
-     "chrf": 65.2,
+     "chrf": 68.3,
      "cards": [
+      "hymt2-q4",
       "madlad-int8"
      ]
     },
     "mixed:ru": {
-     "chrf": 75.3,
+     "chrf": 67.7,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     },
     "mixed:uk": {
-     "chrf": 68.7,
+     "chrf": 73.9,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     },
     "mixed:ar": {
-     "chrf": 65.0,
+     "chrf": 69.9,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     },
     "mixed:fa": {
-     "chrf": 68.6,
+     "chrf": 65.9,
      "cards": [
-      "madlad-int8"
+      "gemma-q4"
      ]
     },
     "mixed:zh": {
-     "chrf": 50.8,
+     "chrf": 49.8,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     },
     "mixed:ja": {
@@ -1966,14 +2042,15 @@
      ]
     },
     "mixed:hi": {
-     "chrf": 70.5,
+     "chrf": 62.0,
      "cards": [
-      "madlad-int8"
+      "gemma-q4"
      ]
     },
     "mixed:sw": {
-     "chrf": 66.4,
+     "chrf": 57.7,
      "cards": [
+      "gemma-q4",
       "madlad-int8"
      ]
     },
@@ -1984,32 +2061,34 @@
      ]
     },
     "one-to-many:es": {
-     "chrf": 58.2,
+     "chrf": 61.0,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     },
     "one-to-many:ar": {
-     "chrf": 39.6,
+     "chrf": 38.7,
      "cards": [
+      "gemma-q4",
       "madlad-int8"
      ]
     },
     "one-to-many:zh": {
-     "chrf": 36.3,
+     "chrf": 28.0,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     },
     "one-to-many:hi": {
-     "chrf": 77.3,
+     "chrf": 54.3,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     },
     "one-to-many:sw": {
-     "chrf": 57.8,
+     "chrf": 62.6,
      "cards": [
+      "gemma-q4",
       "madlad-int8"
      ]
     },
@@ -2020,15 +2099,15 @@
      ]
     },
     "one-to-many:fr": {
-     "chrf": 74.8,
+     "chrf": 64.8,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     },
     "one-to-many:ru": {
-     "chrf": 54.8,
+     "chrf": 52.9,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     }
    },
@@ -2042,28 +2121,30 @@
    "gpu_layers": null,
    "budget_mb": 28672,
    "cap": "workingset",
-   "ram_used_by_other_programs_gb": 12.4,
+   "ram_used_by_other_programs_gb": 12.0,
    "sentences": 42,
    "errors": 0,
-   "first_s": 8.8,
-   "per_sentence_s": 3.16,
-   "total_s": 138.3,
-   "peak_ram_mb": 5061,
+   "first_s": 2.6,
+   "per_sentence_s": 3.44,
+   "total_s": 143.5,
+   "peak_ram_mb": 11590,
    "peak_vram_mb": null,
-   "chrf_mixed": 61.2,
-   "chrf_one_to_many": 60.7,
-   "chrf_all": 61.0,
+   "chrf_mixed": 59.8,
+   "chrf_one_to_many": 56.7,
+   "chrf_all": 58.5,
    "detected_ok": "24/26",
    "cards": [
+    "gemma-q4",
+    "hymt2-q4",
     "madlad-int8",
     "opus"
    ],
    "refusals": 0,
    "per_lang": {
     "mixed:de": {
-     "chrf": 70.7,
+     "chrf": 72.0,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     },
     "mixed:fr": {
@@ -2073,39 +2154,40 @@
      ]
     },
     "mixed:es": {
-     "chrf": 65.2,
+     "chrf": 68.3,
      "cards": [
+      "hymt2-q4",
       "madlad-int8"
      ]
     },
     "mixed:ru": {
-     "chrf": 75.3,
+     "chrf": 67.7,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     },
     "mixed:uk": {
-     "chrf": 68.7,
+     "chrf": 73.9,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     },
     "mixed:ar": {
-     "chrf": 65.0,
+     "chrf": 69.9,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     },
     "mixed:fa": {
-     "chrf": 68.6,
+     "chrf": 65.9,
      "cards": [
-      "madlad-int8"
+      "gemma-q4"
      ]
     },
     "mixed:zh": {
-     "chrf": 50.8,
+     "chrf": 49.8,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     },
     "mixed:ja": {
@@ -2121,14 +2203,15 @@
      ]
     },
     "mixed:hi": {
-     "chrf": 70.5,
+     "chrf": 62.0,
      "cards": [
-      "madlad-int8"
+      "gemma-q4"
      ]
     },
     "mixed:sw": {
-     "chrf": 66.4,
+     "chrf": 57.7,
      "cards": [
+      "gemma-q4",
       "madlad-int8"
      ]
     },
@@ -2139,32 +2222,34 @@
      ]
     },
     "one-to-many:es": {
-     "chrf": 58.2,
+     "chrf": 61.0,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     },
     "one-to-many:ar": {
-     "chrf": 39.6,
+     "chrf": 38.7,
      "cards": [
+      "gemma-q4",
       "madlad-int8"
      ]
     },
     "one-to-many:zh": {
-     "chrf": 36.3,
+     "chrf": 28.0,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     },
     "one-to-many:hi": {
-     "chrf": 77.3,
+     "chrf": 54.3,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     },
     "one-to-many:sw": {
-     "chrf": 57.8,
+     "chrf": 62.6,
      "cards": [
+      "gemma-q4",
       "madlad-int8"
      ]
     },
@@ -2175,15 +2260,15 @@
      ]
     },
     "one-to-many:fr": {
-     "chrf": 74.8,
+     "chrf": 64.8,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     },
     "one-to-many:ru": {
-     "chrf": 54.8,
+     "chrf": 52.9,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     }
    },
@@ -2196,28 +2281,30 @@
    "device": "cpu",
    "gpu_layers": null,
    "cap": "none",
-   "ram_used_by_other_programs_gb": 12.5,
+   "ram_used_by_other_programs_gb": 12.0,
    "sentences": 42,
    "errors": 0,
-   "first_s": 14.3,
-   "per_sentence_s": 7.25,
-   "total_s": 311.6,
-   "peak_ram_mb": 5121,
+   "first_s": 4.3,
+   "per_sentence_s": 8.39,
+   "total_s": 348.4,
+   "peak_ram_mb": 11921,
    "peak_vram_mb": null,
-   "chrf_mixed": 61.6,
-   "chrf_one_to_many": 60.7,
-   "chrf_all": 61.2,
+   "chrf_mixed": 60.2,
+   "chrf_one_to_many": 56.7,
+   "chrf_all": 58.7,
    "detected_ok": "24/26",
    "cards": [
+    "gemma-q4",
+    "hymt2-q4",
     "madlad-int8",
     "opus"
    ],
    "refusals": 0,
    "per_lang": {
     "mixed:de": {
-     "chrf": 70.7,
+     "chrf": 72.0,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     },
     "mixed:fr": {
@@ -2227,39 +2314,40 @@
      ]
     },
     "mixed:es": {
-     "chrf": 65.2,
+     "chrf": 68.3,
      "cards": [
+      "hymt2-q4",
       "madlad-int8"
      ]
     },
     "mixed:ru": {
-     "chrf": 75.3,
+     "chrf": 67.7,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     },
     "mixed:uk": {
-     "chrf": 68.7,
+     "chrf": 73.9,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     },
     "mixed:ar": {
-     "chrf": 65.0,
+     "chrf": 69.9,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     },
     "mixed:fa": {
-     "chrf": 68.6,
+     "chrf": 65.9,
      "cards": [
-      "madlad-int8"
+      "gemma-q4"
      ]
     },
     "mixed:zh": {
-     "chrf": 50.8,
+     "chrf": 49.8,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     },
     "mixed:ja": {
@@ -2275,14 +2363,15 @@
      ]
     },
     "mixed:hi": {
-     "chrf": 70.5,
+     "chrf": 62.0,
      "cards": [
-      "madlad-int8"
+      "gemma-q4"
      ]
     },
     "mixed:sw": {
-     "chrf": 66.4,
+     "chrf": 57.7,
      "cards": [
+      "gemma-q4",
       "madlad-int8"
      ]
     },
@@ -2293,32 +2382,34 @@
      ]
     },
     "one-to-many:es": {
-     "chrf": 58.2,
+     "chrf": 61.0,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     },
     "one-to-many:ar": {
-     "chrf": 39.6,
+     "chrf": 38.7,
      "cards": [
+      "gemma-q4",
       "madlad-int8"
      ]
     },
     "one-to-many:zh": {
-     "chrf": 36.3,
+     "chrf": 28.0,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     },
     "one-to-many:hi": {
-     "chrf": 77.3,
+     "chrf": 54.3,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     },
     "one-to-many:sw": {
-     "chrf": 57.8,
+     "chrf": 62.6,
      "cards": [
+      "gemma-q4",
       "madlad-int8"
      ]
     },
@@ -2329,15 +2420,15 @@
      ]
     },
     "one-to-many:fr": {
-     "chrf": 74.8,
+     "chrf": 64.8,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     },
     "one-to-many:ru": {
-     "chrf": 54.8,
+     "chrf": 52.9,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     }
    },
@@ -2350,28 +2441,30 @@
    "device": "cpu",
    "gpu_layers": null,
    "cap": "none",
-   "ram_used_by_other_programs_gb": 23.8,
+   "ram_used_by_other_programs_gb": 12.7,
    "sentences": 42,
    "errors": 0,
-   "first_s": 15.4,
-   "per_sentence_s": 7.01,
-   "total_s": 302.9,
-   "peak_ram_mb": 5424,
+   "first_s": 3.9,
+   "per_sentence_s": 5.28,
+   "total_s": 220.6,
+   "peak_ram_mb": 11684,
    "peak_vram_mb": null,
-   "chrf_mixed": 61.6,
-   "chrf_one_to_many": 60.7,
-   "chrf_all": 61.2,
+   "chrf_mixed": 60.2,
+   "chrf_one_to_many": 56.7,
+   "chrf_all": 58.7,
    "detected_ok": "24/26",
    "cards": [
+    "gemma-q4",
+    "hymt2-q4",
     "madlad-int8",
     "opus"
    ],
    "refusals": 0,
    "per_lang": {
     "mixed:de": {
-     "chrf": 70.7,
+     "chrf": 72.0,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     },
     "mixed:fr": {
@@ -2381,39 +2474,40 @@
      ]
     },
     "mixed:es": {
-     "chrf": 65.2,
+     "chrf": 68.3,
      "cards": [
+      "hymt2-q4",
       "madlad-int8"
      ]
     },
     "mixed:ru": {
-     "chrf": 75.3,
+     "chrf": 67.7,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     },
     "mixed:uk": {
-     "chrf": 68.7,
+     "chrf": 73.9,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     },
     "mixed:ar": {
-     "chrf": 65.0,
+     "chrf": 69.9,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     },
     "mixed:fa": {
-     "chrf": 68.6,
+     "chrf": 65.9,
      "cards": [
-      "madlad-int8"
+      "gemma-q4"
      ]
     },
     "mixed:zh": {
-     "chrf": 50.8,
+     "chrf": 49.8,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     },
     "mixed:ja": {
@@ -2429,14 +2523,15 @@
      ]
     },
     "mixed:hi": {
-     "chrf": 70.5,
+     "chrf": 62.0,
      "cards": [
-      "madlad-int8"
+      "gemma-q4"
      ]
     },
     "mixed:sw": {
-     "chrf": 66.4,
+     "chrf": 57.7,
      "cards": [
+      "gemma-q4",
       "madlad-int8"
      ]
     },
@@ -2447,32 +2542,34 @@
      ]
     },
     "one-to-many:es": {
-     "chrf": 58.2,
+     "chrf": 61.0,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     },
     "one-to-many:ar": {
-     "chrf": 39.6,
+     "chrf": 38.7,
      "cards": [
+      "gemma-q4",
       "madlad-int8"
      ]
     },
     "one-to-many:zh": {
-     "chrf": 36.3,
+     "chrf": 28.0,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     },
     "one-to-many:hi": {
-     "chrf": 77.3,
+     "chrf": 54.3,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     },
     "one-to-many:sw": {
-     "chrf": 57.8,
+     "chrf": 62.6,
      "cards": [
+      "gemma-q4",
       "madlad-int8"
      ]
     },
@@ -2483,15 +2580,15 @@
      ]
     },
     "one-to-many:fr": {
-     "chrf": 74.8,
+     "chrf": 64.8,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     },
     "one-to-many:ru": {
-     "chrf": 54.8,
+     "chrf": 52.9,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     }
    },
@@ -2504,28 +2601,30 @@
    "device": "cpu",
    "gpu_layers": null,
    "cap": "none",
-   "ram_used_by_other_programs_gb": 23.0,
+   "ram_used_by_other_programs_gb": 12.6,
    "sentences": 42,
    "errors": 0,
-   "first_s": 14.3,
-   "per_sentence_s": 5.78,
-   "total_s": 251.2,
-   "peak_ram_mb": 5413,
+   "first_s": 2.6,
+   "per_sentence_s": 3.84,
+   "total_s": 160.2,
+   "peak_ram_mb": 11844,
    "peak_vram_mb": null,
-   "chrf_mixed": 61.6,
-   "chrf_one_to_many": 60.7,
-   "chrf_all": 61.2,
+   "chrf_mixed": 60.2,
+   "chrf_one_to_many": 56.7,
+   "chrf_all": 58.7,
    "detected_ok": "24/26",
    "cards": [
+    "gemma-q4",
+    "hymt2-q4",
     "madlad-int8",
     "opus"
    ],
    "refusals": 0,
    "per_lang": {
     "mixed:de": {
-     "chrf": 70.7,
+     "chrf": 72.0,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     },
     "mixed:fr": {
@@ -2535,39 +2634,40 @@
      ]
     },
     "mixed:es": {
-     "chrf": 65.2,
+     "chrf": 68.3,
      "cards": [
+      "hymt2-q4",
       "madlad-int8"
      ]
     },
     "mixed:ru": {
-     "chrf": 75.3,
+     "chrf": 67.7,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     },
     "mixed:uk": {
-     "chrf": 68.7,
+     "chrf": 73.9,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     },
     "mixed:ar": {
-     "chrf": 65.0,
+     "chrf": 69.9,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     },
     "mixed:fa": {
-     "chrf": 68.6,
+     "chrf": 65.9,
      "cards": [
-      "madlad-int8"
+      "gemma-q4"
      ]
     },
     "mixed:zh": {
-     "chrf": 50.8,
+     "chrf": 49.8,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     },
     "mixed:ja": {
@@ -2583,14 +2683,15 @@
      ]
     },
     "mixed:hi": {
-     "chrf": 70.5,
+     "chrf": 62.0,
      "cards": [
-      "madlad-int8"
+      "gemma-q4"
      ]
     },
     "mixed:sw": {
-     "chrf": 66.4,
+     "chrf": 57.7,
      "cards": [
+      "gemma-q4",
       "madlad-int8"
      ]
     },
@@ -2601,32 +2702,34 @@
      ]
     },
     "one-to-many:es": {
-     "chrf": 58.2,
+     "chrf": 61.0,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     },
     "one-to-many:ar": {
-     "chrf": 39.6,
+     "chrf": 38.7,
      "cards": [
+      "gemma-q4",
       "madlad-int8"
      ]
     },
     "one-to-many:zh": {
-     "chrf": 36.3,
+     "chrf": 28.0,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     },
     "one-to-many:hi": {
-     "chrf": 77.3,
+     "chrf": 54.3,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     },
     "one-to-many:sw": {
-     "chrf": 57.8,
+     "chrf": 62.6,
      "cards": [
+      "gemma-q4",
       "madlad-int8"
      ]
     },
@@ -2637,15 +2740,15 @@
      ]
     },
     "one-to-many:fr": {
-     "chrf": 74.8,
+     "chrf": 64.8,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     },
     "one-to-many:ru": {
-     "chrf": 54.8,
+     "chrf": 52.9,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     }
    },
@@ -2658,28 +2761,30 @@
    "device": "cpu",
    "gpu_layers": null,
    "cap": "none",
-   "ram_used_by_other_programs_gb": 22.2,
+   "ram_used_by_other_programs_gb": 12.5,
    "sentences": 42,
    "errors": 0,
-   "first_s": 13.3,
-   "per_sentence_s": 4.81,
-   "total_s": 210.7,
-   "peak_ram_mb": 5122,
+   "first_s": 2.5,
+   "per_sentence_s": 3.39,
+   "total_s": 141.7,
+   "peak_ram_mb": 11573,
    "peak_vram_mb": null,
-   "chrf_mixed": 61.6,
-   "chrf_one_to_many": 60.7,
-   "chrf_all": 61.2,
+   "chrf_mixed": 60.2,
+   "chrf_one_to_many": 56.7,
+   "chrf_all": 58.7,
    "detected_ok": "24/26",
    "cards": [
+    "gemma-q4",
+    "hymt2-q4",
     "madlad-int8",
     "opus"
    ],
    "refusals": 0,
    "per_lang": {
     "mixed:de": {
-     "chrf": 70.7,
+     "chrf": 72.0,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     },
     "mixed:fr": {
@@ -2689,39 +2794,40 @@
      ]
     },
     "mixed:es": {
-     "chrf": 65.2,
+     "chrf": 68.3,
      "cards": [
+      "hymt2-q4",
       "madlad-int8"
      ]
     },
     "mixed:ru": {
-     "chrf": 75.3,
+     "chrf": 67.7,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     },
     "mixed:uk": {
-     "chrf": 68.7,
+     "chrf": 73.9,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     },
     "mixed:ar": {
-     "chrf": 65.0,
+     "chrf": 69.9,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     },
     "mixed:fa": {
-     "chrf": 68.6,
+     "chrf": 65.9,
      "cards": [
-      "madlad-int8"
+      "gemma-q4"
      ]
     },
     "mixed:zh": {
-     "chrf": 50.8,
+     "chrf": 49.8,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     },
     "mixed:ja": {
@@ -2737,14 +2843,15 @@
      ]
     },
     "mixed:hi": {
-     "chrf": 70.5,
+     "chrf": 62.0,
      "cards": [
-      "madlad-int8"
+      "gemma-q4"
      ]
     },
     "mixed:sw": {
-     "chrf": 66.4,
+     "chrf": 57.7,
      "cards": [
+      "gemma-q4",
       "madlad-int8"
      ]
     },
@@ -2755,32 +2862,34 @@
      ]
     },
     "one-to-many:es": {
-     "chrf": 58.2,
+     "chrf": 61.0,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     },
     "one-to-many:ar": {
-     "chrf": 39.6,
+     "chrf": 38.7,
      "cards": [
+      "gemma-q4",
       "madlad-int8"
      ]
     },
     "one-to-many:zh": {
-     "chrf": 36.3,
+     "chrf": 28.0,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     },
     "one-to-many:hi": {
-     "chrf": 77.3,
+     "chrf": 54.3,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     },
     "one-to-many:sw": {
-     "chrf": 57.8,
+     "chrf": 62.6,
      "cards": [
+      "gemma-q4",
       "madlad-int8"
      ]
     },
@@ -2791,15 +2900,15 @@
      ]
     },
     "one-to-many:fr": {
-     "chrf": 74.8,
+     "chrf": 64.8,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     },
     "one-to-many:ru": {
-     "chrf": 54.8,
+     "chrf": 52.9,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     }
    },
@@ -2812,28 +2921,30 @@
    "device": "cpu",
    "gpu_layers": null,
    "cap": "none",
-   "ram_used_by_other_programs_gb": 22.5,
+   "ram_used_by_other_programs_gb": 12.5,
    "sentences": 42,
    "errors": 0,
-   "first_s": 10.4,
-   "per_sentence_s": 4.02,
-   "total_s": 175.2,
-   "peak_ram_mb": 5045,
+   "first_s": 2.3,
+   "per_sentence_s": 3.32,
+   "total_s": 138.5,
+   "peak_ram_mb": 11746,
    "peak_vram_mb": null,
-   "chrf_mixed": 61.6,
-   "chrf_one_to_many": 60.7,
-   "chrf_all": 61.2,
+   "chrf_mixed": 60.2,
+   "chrf_one_to_many": 56.7,
+   "chrf_all": 58.7,
    "detected_ok": "24/26",
    "cards": [
+    "gemma-q4",
+    "hymt2-q4",
     "madlad-int8",
     "opus"
    ],
    "refusals": 0,
    "per_lang": {
     "mixed:de": {
-     "chrf": 70.7,
+     "chrf": 72.0,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     },
     "mixed:fr": {
@@ -2843,39 +2954,40 @@
      ]
     },
     "mixed:es": {
-     "chrf": 65.2,
+     "chrf": 68.3,
      "cards": [
+      "hymt2-q4",
       "madlad-int8"
      ]
     },
     "mixed:ru": {
-     "chrf": 75.3,
+     "chrf": 67.7,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     },
     "mixed:uk": {
-     "chrf": 68.7,
+     "chrf": 73.9,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     },
     "mixed:ar": {
-     "chrf": 65.0,
+     "chrf": 69.9,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     },
     "mixed:fa": {
-     "chrf": 68.6,
+     "chrf": 65.9,
      "cards": [
-      "madlad-int8"
+      "gemma-q4"
      ]
     },
     "mixed:zh": {
-     "chrf": 50.8,
+     "chrf": 49.8,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     },
     "mixed:ja": {
@@ -2891,14 +3003,15 @@
      ]
     },
     "mixed:hi": {
-     "chrf": 70.5,
+     "chrf": 62.0,
      "cards": [
-      "madlad-int8"
+      "gemma-q4"
      ]
     },
     "mixed:sw": {
-     "chrf": 66.4,
+     "chrf": 57.7,
      "cards": [
+      "gemma-q4",
       "madlad-int8"
      ]
     },
@@ -2909,32 +3022,34 @@
      ]
     },
     "one-to-many:es": {
-     "chrf": 58.2,
+     "chrf": 61.0,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     },
     "one-to-many:ar": {
-     "chrf": 39.6,
+     "chrf": 38.7,
      "cards": [
+      "gemma-q4",
       "madlad-int8"
      ]
     },
     "one-to-many:zh": {
-     "chrf": 36.3,
+     "chrf": 28.0,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     },
     "one-to-many:hi": {
-     "chrf": 77.3,
+     "chrf": 54.3,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     },
     "one-to-many:sw": {
-     "chrf": 57.8,
+     "chrf": 62.6,
      "cards": [
+      "gemma-q4",
       "madlad-int8"
      ]
     },
@@ -2945,15 +3060,15 @@
      ]
     },
     "one-to-many:fr": {
-     "chrf": 74.8,
+     "chrf": 64.8,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     },
     "one-to-many:ru": {
-     "chrf": 54.8,
+     "chrf": 52.9,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     }
    },
@@ -2966,28 +3081,30 @@
    "device": "cpu",
    "gpu_layers": null,
    "cap": "none",
-   "ram_used_by_other_programs_gb": 21.6,
+   "ram_used_by_other_programs_gb": 12.6,
    "sentences": 42,
    "errors": 0,
-   "first_s": 12.6,
-   "per_sentence_s": 4.5,
-   "total_s": 197.2,
-   "peak_ram_mb": 5265,
+   "first_s": 2.3,
+   "per_sentence_s": 3.36,
+   "total_s": 140.2,
+   "peak_ram_mb": 11544,
    "peak_vram_mb": null,
-   "chrf_mixed": 61.5,
-   "chrf_one_to_many": 60.7,
-   "chrf_all": 61.2,
+   "chrf_mixed": 60.2,
+   "chrf_one_to_many": 56.7,
+   "chrf_all": 58.7,
    "detected_ok": "24/26",
    "cards": [
+    "gemma-q4",
+    "hymt2-q4",
     "madlad-int8",
     "opus"
    ],
    "refusals": 0,
    "per_lang": {
     "mixed:de": {
-     "chrf": 70.7,
+     "chrf": 72.0,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     },
     "mixed:fr": {
@@ -2997,39 +3114,40 @@
      ]
     },
     "mixed:es": {
-     "chrf": 65.2,
+     "chrf": 68.3,
      "cards": [
+      "hymt2-q4",
       "madlad-int8"
      ]
     },
     "mixed:ru": {
-     "chrf": 75.3,
+     "chrf": 67.7,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     },
     "mixed:uk": {
-     "chrf": 68.7,
+     "chrf": 73.9,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     },
     "mixed:ar": {
-     "chrf": 65.0,
+     "chrf": 69.9,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     },
     "mixed:fa": {
-     "chrf": 68.6,
+     "chrf": 65.9,
      "cards": [
-      "madlad-int8"
+      "gemma-q4"
      ]
     },
     "mixed:zh": {
-     "chrf": 50.8,
+     "chrf": 49.8,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     },
     "mixed:ja": {
@@ -3045,14 +3163,15 @@
      ]
     },
     "mixed:hi": {
-     "chrf": 70.5,
+     "chrf": 62.0,
      "cards": [
-      "madlad-int8"
+      "gemma-q4"
      ]
     },
     "mixed:sw": {
-     "chrf": 66.4,
+     "chrf": 57.7,
      "cards": [
+      "gemma-q4",
       "madlad-int8"
      ]
     },
@@ -3063,32 +3182,34 @@
      ]
     },
     "one-to-many:es": {
-     "chrf": 58.2,
+     "chrf": 61.0,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     },
     "one-to-many:ar": {
-     "chrf": 39.6,
+     "chrf": 38.7,
      "cards": [
+      "gemma-q4",
       "madlad-int8"
      ]
     },
     "one-to-many:zh": {
-     "chrf": 36.3,
+     "chrf": 28.0,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     },
     "one-to-many:hi": {
-     "chrf": 77.3,
+     "chrf": 54.3,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     },
     "one-to-many:sw": {
-     "chrf": 57.8,
+     "chrf": 62.6,
      "cards": [
+      "gemma-q4",
       "madlad-int8"
      ]
     },
@@ -3099,19 +3220,2790 @@
      ]
     },
     "one-to-many:fr": {
-     "chrf": 74.8,
+     "chrf": 64.8,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     },
     "one-to-many:ru": {
-     "chrf": 54.8,
+     "chrf": 52.9,
      "cards": [
-      "madlad-int8"
+      "hymt2-q4"
      ]
     }
    },
    "error_sample": null
+  },
+  {
+   "phase": "ram-gpu",
+   "ram_gb": 4,
+   "threads": null,
+   "device": "cuda",
+   "gpu_layers": null,
+   "budget_mb": 2048,
+   "cap": "workingset",
+   "ram_used_by_other_programs_gb": 12.8,
+   "sentences": 42,
+   "errors": 13,
+   "first_s": 2.3,
+   "per_sentence_s": 2.89,
+   "total_s": 121.0,
+   "peak_ram_mb": 2048,
+   "peak_vram_mb": null,
+   "chrf_mixed": 42.1,
+   "chrf_one_to_many": 33.7,
+   "chrf_all": 38.5,
+   "detected_ok": "17/26",
+   "cards": [
+    "gemma-q4",
+    "hymt2-q4",
+    "opus"
+   ],
+   "refusals": 0,
+   "per_lang": {
+    "mixed:de": {
+     "chrf": 72.0,
+     "cards": [
+      "hymt2-q4"
+     ]
+    },
+    "mixed:fr": {
+     "chrf": 0.0,
+     "cards": []
+    },
+    "mixed:es": {
+     "chrf": 19.3,
+     "cards": [
+      "hymt2-q4"
+     ]
+    },
+    "mixed:ru": {
+     "chrf": 66.6,
+     "cards": [
+      "hymt2-q4"
+     ]
+    },
+    "mixed:uk": {
+     "chrf": 73.9,
+     "cards": [
+      "hymt2-q4"
+     ]
+    },
+    "mixed:ar": {
+     "chrf": 69.9,
+     "cards": [
+      "hymt2-q4"
+     ]
+    },
+    "mixed:fa": {
+     "chrf": 61.8,
+     "cards": [
+      "hymt2-q4"
+     ]
+    },
+    "mixed:zh": {
+     "chrf": 49.8,
+     "cards": [
+      "hymt2-q4"
+     ]
+    },
+    "mixed:ja": {
+     "chrf": 18.5,
+     "cards": [
+      "hymt2-q4"
+     ]
+    },
+    "mixed:ko": {
+     "chrf": 0.0,
+     "cards": []
+    },
+    "mixed:hi": {
+     "chrf": 62.0,
+     "cards": [
+      "gemma-q4"
+     ]
+    },
+    "mixed:sw": {
+     "chrf": 37.5,
+     "cards": [
+      "gemma-q4"
+     ]
+    },
+    "mixed:az": {
+     "chrf": 17.6,
+     "cards": [
+      "opus"
+     ]
+    },
+    "one-to-many:es": {
+     "chrf": 0.0,
+     "cards": []
+    },
+    "one-to-many:ar": {
+     "chrf": 0.0,
+     "cards": []
+    },
+    "one-to-many:zh": {
+     "chrf": 28.0,
+     "cards": [
+      "hymt2-q4"
+     ]
+    },
+    "one-to-many:hi": {
+     "chrf": 54.6,
+     "cards": [
+      "hymt2-q4"
+     ]
+    },
+    "one-to-many:sw": {
+     "chrf": 35.7,
+     "cards": [
+      "gemma-q4"
+     ]
+    },
+    "one-to-many:tr": {
+     "chrf": 13.9,
+     "cards": [
+      "opus"
+     ]
+    },
+    "one-to-many:fr": {
+     "chrf": 64.8,
+     "cards": [
+      "hymt2-q4"
+     ]
+    },
+    "one-to-many:ru": {
+     "chrf": 51.5,
+     "cards": [
+      "hymt2-q4"
+     ]
+    }
+   },
+   "error_sample": "cuBLAS failed with status CUBLAS_STATUS_NOT_SUPPORTED"
+  },
+  {
+   "phase": "ram-gpu",
+   "ram_gb": 6,
+   "threads": null,
+   "device": "cuda",
+   "gpu_layers": null,
+   "budget_mb": 4096,
+   "cap": "workingset",
+   "ram_used_by_other_programs_gb": 12.7,
+   "sentences": 42,
+   "errors": 14,
+   "first_s": 2.1,
+   "per_sentence_s": 2.69,
+   "total_s": 112.5,
+   "peak_ram_mb": 4096,
+   "peak_vram_mb": null,
+   "chrf_mixed": 41.5,
+   "chrf_one_to_many": 33.7,
+   "chrf_all": 38.2,
+   "detected_ok": "16/26",
+   "cards": [
+    "gemma-q4",
+    "hymt2-q4",
+    "opus"
+   ],
+   "refusals": 0,
+   "per_lang": {
+    "mixed:de": {
+     "chrf": 72.0,
+     "cards": [
+      "hymt2-q4"
+     ]
+    },
+    "mixed:fr": {
+     "chrf": 0.0,
+     "cards": []
+    },
+    "mixed:es": {
+     "chrf": 19.3,
+     "cards": [
+      "hymt2-q4"
+     ]
+    },
+    "mixed:ru": {
+     "chrf": 66.6,
+     "cards": [
+      "hymt2-q4"
+     ]
+    },
+    "mixed:uk": {
+     "chrf": 73.9,
+     "cards": [
+      "hymt2-q4"
+     ]
+    },
+    "mixed:ar": {
+     "chrf": 69.9,
+     "cards": [
+      "hymt2-q4"
+     ]
+    },
+    "mixed:fa": {
+     "chrf": 65.1,
+     "cards": [
+      "gemma-q4"
+     ]
+    },
+    "mixed:zh": {
+     "chrf": 49.8,
+     "cards": [
+      "hymt2-q4"
+     ]
+    },
+    "mixed:ja": {
+     "chrf": 0.0,
+     "cards": []
+    },
+    "mixed:ko": {
+     "chrf": 0.0,
+     "cards": []
+    },
+    "mixed:hi": {
+     "chrf": 62.0,
+     "cards": [
+      "gemma-q4"
+     ]
+    },
+    "mixed:sw": {
+     "chrf": 37.5,
+     "cards": [
+      "gemma-q4"
+     ]
+    },
+    "mixed:az": {
+     "chrf": 17.6,
+     "cards": [
+      "opus"
+     ]
+    },
+    "one-to-many:es": {
+     "chrf": 0.0,
+     "cards": []
+    },
+    "one-to-many:ar": {
+     "chrf": 0.0,
+     "cards": []
+    },
+    "one-to-many:zh": {
+     "chrf": 28.0,
+     "cards": [
+      "hymt2-q4"
+     ]
+    },
+    "one-to-many:hi": {
+     "chrf": 54.6,
+     "cards": [
+      "hymt2-q4"
+     ]
+    },
+    "one-to-many:sw": {
+     "chrf": 35.7,
+     "cards": [
+      "gemma-q4"
+     ]
+    },
+    "one-to-many:tr": {
+     "chrf": 13.9,
+     "cards": [
+      "opus"
+     ]
+    },
+    "one-to-many:fr": {
+     "chrf": 64.8,
+     "cards": [
+      "hymt2-q4"
+     ]
+    },
+    "one-to-many:ru": {
+     "chrf": 51.5,
+     "cards": [
+      "hymt2-q4"
+     ]
+    }
+   },
+   "error_sample": "cuBLAS failed with status CUBLAS_STATUS_NOT_SUPPORTED"
+  },
+  {
+   "phase": "ram-gpu",
+   "ram_gb": 8,
+   "threads": null,
+   "device": "cuda",
+   "gpu_layers": null,
+   "budget_mb": 6144,
+   "cap": "workingset",
+   "ram_used_by_other_programs_gb": 12.6,
+   "sentences": 42,
+   "errors": 14,
+   "first_s": 2.1,
+   "per_sentence_s": 2.34,
+   "total_s": 98.2,
+   "peak_ram_mb": 4826,
+   "peak_vram_mb": null,
+   "chrf_mixed": 41.5,
+   "chrf_one_to_many": 33.7,
+   "chrf_all": 38.2,
+   "detected_ok": "16/26",
+   "cards": [
+    "gemma-q4",
+    "hymt2-q4",
+    "opus"
+   ],
+   "refusals": 0,
+   "per_lang": {
+    "mixed:de": {
+     "chrf": 72.0,
+     "cards": [
+      "hymt2-q4"
+     ]
+    },
+    "mixed:fr": {
+     "chrf": 0.0,
+     "cards": []
+    },
+    "mixed:es": {
+     "chrf": 19.3,
+     "cards": [
+      "hymt2-q4"
+     ]
+    },
+    "mixed:ru": {
+     "chrf": 66.6,
+     "cards": [
+      "hymt2-q4"
+     ]
+    },
+    "mixed:uk": {
+     "chrf": 73.9,
+     "cards": [
+      "hymt2-q4"
+     ]
+    },
+    "mixed:ar": {
+     "chrf": 69.9,
+     "cards": [
+      "hymt2-q4"
+     ]
+    },
+    "mixed:fa": {
+     "chrf": 65.1,
+     "cards": [
+      "gemma-q4"
+     ]
+    },
+    "mixed:zh": {
+     "chrf": 49.8,
+     "cards": [
+      "hymt2-q4"
+     ]
+    },
+    "mixed:ja": {
+     "chrf": 0.0,
+     "cards": []
+    },
+    "mixed:ko": {
+     "chrf": 0.0,
+     "cards": []
+    },
+    "mixed:hi": {
+     "chrf": 62.0,
+     "cards": [
+      "gemma-q4"
+     ]
+    },
+    "mixed:sw": {
+     "chrf": 37.5,
+     "cards": [
+      "gemma-q4"
+     ]
+    },
+    "mixed:az": {
+     "chrf": 17.6,
+     "cards": [
+      "opus"
+     ]
+    },
+    "one-to-many:es": {
+     "chrf": 0.0,
+     "cards": []
+    },
+    "one-to-many:ar": {
+     "chrf": 0.0,
+     "cards": []
+    },
+    "one-to-many:zh": {
+     "chrf": 28.0,
+     "cards": [
+      "hymt2-q4"
+     ]
+    },
+    "one-to-many:hi": {
+     "chrf": 54.6,
+     "cards": [
+      "hymt2-q4"
+     ]
+    },
+    "one-to-many:sw": {
+     "chrf": 35.7,
+     "cards": [
+      "gemma-q4"
+     ]
+    },
+    "one-to-many:tr": {
+     "chrf": 13.9,
+     "cards": [
+      "opus"
+     ]
+    },
+    "one-to-many:fr": {
+     "chrf": 64.8,
+     "cards": [
+      "hymt2-q4"
+     ]
+    },
+    "one-to-many:ru": {
+     "chrf": 51.5,
+     "cards": [
+      "hymt2-q4"
+     ]
+    }
+   },
+   "error_sample": "cuBLAS failed with status CUBLAS_STATUS_NOT_SUPPORTED"
+  },
+  {
+   "phase": "ram-gpu",
+   "ram_gb": 10,
+   "threads": null,
+   "device": "cuda",
+   "gpu_layers": null,
+   "budget_mb": 8192,
+   "cap": "workingset",
+   "ram_used_by_other_programs_gb": 12.6,
+   "sentences": 42,
+   "errors": 14,
+   "first_s": 2.1,
+   "per_sentence_s": 2.2,
+   "total_s": 92.4,
+   "peak_ram_mb": 5559,
+   "peak_vram_mb": null,
+   "chrf_mixed": 41.5,
+   "chrf_one_to_many": 33.7,
+   "chrf_all": 38.2,
+   "detected_ok": "16/26",
+   "cards": [
+    "gemma-q4",
+    "hymt2-q4",
+    "opus"
+   ],
+   "refusals": 0,
+   "per_lang": {
+    "mixed:de": {
+     "chrf": 72.0,
+     "cards": [
+      "hymt2-q4"
+     ]
+    },
+    "mixed:fr": {
+     "chrf": 0.0,
+     "cards": []
+    },
+    "mixed:es": {
+     "chrf": 19.3,
+     "cards": [
+      "hymt2-q4"
+     ]
+    },
+    "mixed:ru": {
+     "chrf": 66.6,
+     "cards": [
+      "hymt2-q4"
+     ]
+    },
+    "mixed:uk": {
+     "chrf": 73.9,
+     "cards": [
+      "hymt2-q4"
+     ]
+    },
+    "mixed:ar": {
+     "chrf": 69.9,
+     "cards": [
+      "hymt2-q4"
+     ]
+    },
+    "mixed:fa": {
+     "chrf": 65.1,
+     "cards": [
+      "gemma-q4"
+     ]
+    },
+    "mixed:zh": {
+     "chrf": 49.8,
+     "cards": [
+      "hymt2-q4"
+     ]
+    },
+    "mixed:ja": {
+     "chrf": 0.0,
+     "cards": []
+    },
+    "mixed:ko": {
+     "chrf": 0.0,
+     "cards": []
+    },
+    "mixed:hi": {
+     "chrf": 62.0,
+     "cards": [
+      "gemma-q4"
+     ]
+    },
+    "mixed:sw": {
+     "chrf": 37.5,
+     "cards": [
+      "gemma-q4"
+     ]
+    },
+    "mixed:az": {
+     "chrf": 17.6,
+     "cards": [
+      "opus"
+     ]
+    },
+    "one-to-many:es": {
+     "chrf": 0.0,
+     "cards": []
+    },
+    "one-to-many:ar": {
+     "chrf": 0.0,
+     "cards": []
+    },
+    "one-to-many:zh": {
+     "chrf": 28.0,
+     "cards": [
+      "hymt2-q4"
+     ]
+    },
+    "one-to-many:hi": {
+     "chrf": 54.6,
+     "cards": [
+      "hymt2-q4"
+     ]
+    },
+    "one-to-many:sw": {
+     "chrf": 35.7,
+     "cards": [
+      "gemma-q4"
+     ]
+    },
+    "one-to-many:tr": {
+     "chrf": 13.9,
+     "cards": [
+      "opus"
+     ]
+    },
+    "one-to-many:fr": {
+     "chrf": 64.8,
+     "cards": [
+      "hymt2-q4"
+     ]
+    },
+    "one-to-many:ru": {
+     "chrf": 51.5,
+     "cards": [
+      "hymt2-q4"
+     ]
+    }
+   },
+   "error_sample": "cuBLAS failed with status CUBLAS_STATUS_NOT_SUPPORTED"
+  },
+  {
+   "phase": "ram-gpu",
+   "ram_gb": 12,
+   "threads": null,
+   "device": "cuda",
+   "gpu_layers": null,
+   "budget_mb": 10240,
+   "cap": "workingset",
+   "ram_used_by_other_programs_gb": 12.6,
+   "sentences": 42,
+   "errors": 14,
+   "first_s": 2.1,
+   "per_sentence_s": 2.2,
+   "total_s": 92.4,
+   "peak_ram_mb": 5559,
+   "peak_vram_mb": null,
+   "chrf_mixed": 41.5,
+   "chrf_one_to_many": 33.7,
+   "chrf_all": 38.2,
+   "detected_ok": "16/26",
+   "cards": [
+    "gemma-q4",
+    "hymt2-q4",
+    "opus"
+   ],
+   "refusals": 0,
+   "per_lang": {
+    "mixed:de": {
+     "chrf": 72.0,
+     "cards": [
+      "hymt2-q4"
+     ]
+    },
+    "mixed:fr": {
+     "chrf": 0.0,
+     "cards": []
+    },
+    "mixed:es": {
+     "chrf": 19.3,
+     "cards": [
+      "hymt2-q4"
+     ]
+    },
+    "mixed:ru": {
+     "chrf": 66.6,
+     "cards": [
+      "hymt2-q4"
+     ]
+    },
+    "mixed:uk": {
+     "chrf": 73.9,
+     "cards": [
+      "hymt2-q4"
+     ]
+    },
+    "mixed:ar": {
+     "chrf": 69.9,
+     "cards": [
+      "hymt2-q4"
+     ]
+    },
+    "mixed:fa": {
+     "chrf": 65.1,
+     "cards": [
+      "gemma-q4"
+     ]
+    },
+    "mixed:zh": {
+     "chrf": 49.8,
+     "cards": [
+      "hymt2-q4"
+     ]
+    },
+    "mixed:ja": {
+     "chrf": 0.0,
+     "cards": []
+    },
+    "mixed:ko": {
+     "chrf": 0.0,
+     "cards": []
+    },
+    "mixed:hi": {
+     "chrf": 62.0,
+     "cards": [
+      "gemma-q4"
+     ]
+    },
+    "mixed:sw": {
+     "chrf": 37.5,
+     "cards": [
+      "gemma-q4"
+     ]
+    },
+    "mixed:az": {
+     "chrf": 17.6,
+     "cards": [
+      "opus"
+     ]
+    },
+    "one-to-many:es": {
+     "chrf": 0.0,
+     "cards": []
+    },
+    "one-to-many:ar": {
+     "chrf": 0.0,
+     "cards": []
+    },
+    "one-to-many:zh": {
+     "chrf": 28.0,
+     "cards": [
+      "hymt2-q4"
+     ]
+    },
+    "one-to-many:hi": {
+     "chrf": 54.6,
+     "cards": [
+      "hymt2-q4"
+     ]
+    },
+    "one-to-many:sw": {
+     "chrf": 35.7,
+     "cards": [
+      "gemma-q4"
+     ]
+    },
+    "one-to-many:tr": {
+     "chrf": 13.9,
+     "cards": [
+      "opus"
+     ]
+    },
+    "one-to-many:fr": {
+     "chrf": 64.8,
+     "cards": [
+      "hymt2-q4"
+     ]
+    },
+    "one-to-many:ru": {
+     "chrf": 51.5,
+     "cards": [
+      "hymt2-q4"
+     ]
+    }
+   },
+   "error_sample": "cuBLAS failed with status CUBLAS_STATUS_NOT_SUPPORTED"
+  },
+  {
+   "phase": "ram-gpu",
+   "ram_gb": 14,
+   "threads": null,
+   "device": "cuda",
+   "gpu_layers": null,
+   "budget_mb": 12288,
+   "cap": "workingset",
+   "ram_used_by_other_programs_gb": 12.6,
+   "sentences": 42,
+   "errors": 14,
+   "first_s": 2.1,
+   "per_sentence_s": 2.06,
+   "total_s": 86.6,
+   "peak_ram_mb": 7235,
+   "peak_vram_mb": null,
+   "chrf_mixed": 41.5,
+   "chrf_one_to_many": 33.7,
+   "chrf_all": 38.2,
+   "detected_ok": "16/26",
+   "cards": [
+    "gemma-q4",
+    "hymt2-q4",
+    "opus"
+   ],
+   "refusals": 0,
+   "per_lang": {
+    "mixed:de": {
+     "chrf": 72.0,
+     "cards": [
+      "hymt2-q4"
+     ]
+    },
+    "mixed:fr": {
+     "chrf": 0.0,
+     "cards": []
+    },
+    "mixed:es": {
+     "chrf": 19.3,
+     "cards": [
+      "hymt2-q4"
+     ]
+    },
+    "mixed:ru": {
+     "chrf": 66.6,
+     "cards": [
+      "hymt2-q4"
+     ]
+    },
+    "mixed:uk": {
+     "chrf": 73.9,
+     "cards": [
+      "hymt2-q4"
+     ]
+    },
+    "mixed:ar": {
+     "chrf": 69.9,
+     "cards": [
+      "hymt2-q4"
+     ]
+    },
+    "mixed:fa": {
+     "chrf": 65.1,
+     "cards": [
+      "gemma-q4"
+     ]
+    },
+    "mixed:zh": {
+     "chrf": 49.8,
+     "cards": [
+      "hymt2-q4"
+     ]
+    },
+    "mixed:ja": {
+     "chrf": 0.0,
+     "cards": []
+    },
+    "mixed:ko": {
+     "chrf": 0.0,
+     "cards": []
+    },
+    "mixed:hi": {
+     "chrf": 62.0,
+     "cards": [
+      "gemma-q4"
+     ]
+    },
+    "mixed:sw": {
+     "chrf": 37.5,
+     "cards": [
+      "gemma-q4"
+     ]
+    },
+    "mixed:az": {
+     "chrf": 17.6,
+     "cards": [
+      "opus"
+     ]
+    },
+    "one-to-many:es": {
+     "chrf": 0.0,
+     "cards": []
+    },
+    "one-to-many:ar": {
+     "chrf": 0.0,
+     "cards": []
+    },
+    "one-to-many:zh": {
+     "chrf": 28.0,
+     "cards": [
+      "hymt2-q4"
+     ]
+    },
+    "one-to-many:hi": {
+     "chrf": 54.6,
+     "cards": [
+      "hymt2-q4"
+     ]
+    },
+    "one-to-many:sw": {
+     "chrf": 35.7,
+     "cards": [
+      "gemma-q4"
+     ]
+    },
+    "one-to-many:tr": {
+     "chrf": 13.9,
+     "cards": [
+      "opus"
+     ]
+    },
+    "one-to-many:fr": {
+     "chrf": 64.8,
+     "cards": [
+      "hymt2-q4"
+     ]
+    },
+    "one-to-many:ru": {
+     "chrf": 51.5,
+     "cards": [
+      "hymt2-q4"
+     ]
+    }
+   },
+   "error_sample": "cuBLAS failed with status CUBLAS_STATUS_NOT_SUPPORTED"
+  },
+  {
+   "phase": "ram-gpu",
+   "ram_gb": 16,
+   "threads": null,
+   "device": "cuda",
+   "gpu_layers": null,
+   "budget_mb": 14336,
+   "cap": "workingset",
+   "ram_used_by_other_programs_gb": 12.6,
+   "sentences": 42,
+   "errors": 14,
+   "first_s": 2.0,
+   "per_sentence_s": 1.14,
+   "total_s": 48.7,
+   "peak_ram_mb": 8386,
+   "peak_vram_mb": null,
+   "chrf_mixed": 41.7,
+   "chrf_one_to_many": 33.7,
+   "chrf_all": 38.3,
+   "detected_ok": "16/26",
+   "cards": [
+    "gemma-q4",
+    "hymt2-q4",
+    "opus"
+   ],
+   "refusals": 0,
+   "per_lang": {
+    "mixed:de": {
+     "chrf": 72.0,
+     "cards": [
+      "hymt2-q4"
+     ]
+    },
+    "mixed:fr": {
+     "chrf": 0.0,
+     "cards": []
+    },
+    "mixed:es": {
+     "chrf": 19.3,
+     "cards": [
+      "hymt2-q4"
+     ]
+    },
+    "mixed:ru": {
+     "chrf": 67.7,
+     "cards": [
+      "hymt2-q4"
+     ]
+    },
+    "mixed:uk": {
+     "chrf": 73.9,
+     "cards": [
+      "hymt2-q4"
+     ]
+    },
+    "mixed:ar": {
+     "chrf": 69.9,
+     "cards": [
+      "hymt2-q4"
+     ]
+    },
+    "mixed:fa": {
+     "chrf": 65.9,
+     "cards": [
+      "gemma-q4"
+     ]
+    },
+    "mixed:zh": {
+     "chrf": 49.8,
+     "cards": [
+      "hymt2-q4"
+     ]
+    },
+    "mixed:ja": {
+     "chrf": 0.0,
+     "cards": []
+    },
+    "mixed:ko": {
+     "chrf": 0.0,
+     "cards": []
+    },
+    "mixed:hi": {
+     "chrf": 62.0,
+     "cards": [
+      "gemma-q4"
+     ]
+    },
+    "mixed:sw": {
+     "chrf": 37.5,
+     "cards": [
+      "gemma-q4"
+     ]
+    },
+    "mixed:az": {
+     "chrf": 17.6,
+     "cards": [
+      "opus"
+     ]
+    },
+    "one-to-many:es": {
+     "chrf": 0.0,
+     "cards": []
+    },
+    "one-to-many:ar": {
+     "chrf": 0.0,
+     "cards": []
+    },
+    "one-to-many:zh": {
+     "chrf": 28.0,
+     "cards": [
+      "hymt2-q4"
+     ]
+    },
+    "one-to-many:hi": {
+     "chrf": 54.6,
+     "cards": [
+      "hymt2-q4"
+     ]
+    },
+    "one-to-many:sw": {
+     "chrf": 35.7,
+     "cards": [
+      "gemma-q4"
+     ]
+    },
+    "one-to-many:tr": {
+     "chrf": 13.9,
+     "cards": [
+      "opus"
+     ]
+    },
+    "one-to-many:fr": {
+     "chrf": 64.8,
+     "cards": [
+      "hymt2-q4"
+     ]
+    },
+    "one-to-many:ru": {
+     "chrf": 51.5,
+     "cards": [
+      "hymt2-q4"
+     ]
+    }
+   },
+   "error_sample": "cuBLAS failed with status CUBLAS_STATUS_NOT_SUPPORTED"
+  },
+  {
+   "phase": "ram-gpu",
+   "ram_gb": 18,
+   "threads": null,
+   "device": "cuda",
+   "gpu_layers": null,
+   "budget_mb": 16384,
+   "cap": "workingset",
+   "ram_used_by_other_programs_gb": 12.7,
+   "sentences": 42,
+   "errors": 14,
+   "first_s": 2.1,
+   "per_sentence_s": 1.14,
+   "total_s": 48.9,
+   "peak_ram_mb": 8309,
+   "peak_vram_mb": null,
+   "chrf_mixed": 41.7,
+   "chrf_one_to_many": 33.7,
+   "chrf_all": 38.3,
+   "detected_ok": "16/26",
+   "cards": [
+    "gemma-q4",
+    "hymt2-q4",
+    "opus"
+   ],
+   "refusals": 0,
+   "per_lang": {
+    "mixed:de": {
+     "chrf": 72.0,
+     "cards": [
+      "hymt2-q4"
+     ]
+    },
+    "mixed:fr": {
+     "chrf": 0.0,
+     "cards": []
+    },
+    "mixed:es": {
+     "chrf": 19.3,
+     "cards": [
+      "hymt2-q4"
+     ]
+    },
+    "mixed:ru": {
+     "chrf": 67.7,
+     "cards": [
+      "hymt2-q4"
+     ]
+    },
+    "mixed:uk": {
+     "chrf": 73.9,
+     "cards": [
+      "hymt2-q4"
+     ]
+    },
+    "mixed:ar": {
+     "chrf": 69.9,
+     "cards": [
+      "hymt2-q4"
+     ]
+    },
+    "mixed:fa": {
+     "chrf": 65.9,
+     "cards": [
+      "gemma-q4"
+     ]
+    },
+    "mixed:zh": {
+     "chrf": 49.8,
+     "cards": [
+      "hymt2-q4"
+     ]
+    },
+    "mixed:ja": {
+     "chrf": 0.0,
+     "cards": []
+    },
+    "mixed:ko": {
+     "chrf": 0.0,
+     "cards": []
+    },
+    "mixed:hi": {
+     "chrf": 62.0,
+     "cards": [
+      "gemma-q4"
+     ]
+    },
+    "mixed:sw": {
+     "chrf": 37.5,
+     "cards": [
+      "gemma-q4"
+     ]
+    },
+    "mixed:az": {
+     "chrf": 17.6,
+     "cards": [
+      "opus"
+     ]
+    },
+    "one-to-many:es": {
+     "chrf": 0.0,
+     "cards": []
+    },
+    "one-to-many:ar": {
+     "chrf": 0.0,
+     "cards": []
+    },
+    "one-to-many:zh": {
+     "chrf": 28.0,
+     "cards": [
+      "hymt2-q4"
+     ]
+    },
+    "one-to-many:hi": {
+     "chrf": 54.6,
+     "cards": [
+      "hymt2-q4"
+     ]
+    },
+    "one-to-many:sw": {
+     "chrf": 35.7,
+     "cards": [
+      "gemma-q4"
+     ]
+    },
+    "one-to-many:tr": {
+     "chrf": 13.9,
+     "cards": [
+      "opus"
+     ]
+    },
+    "one-to-many:fr": {
+     "chrf": 64.8,
+     "cards": [
+      "hymt2-q4"
+     ]
+    },
+    "one-to-many:ru": {
+     "chrf": 51.5,
+     "cards": [
+      "hymt2-q4"
+     ]
+    }
+   },
+   "error_sample": "cuBLAS failed with status CUBLAS_STATUS_NOT_SUPPORTED"
+  },
+  {
+   "phase": "ram-gpu",
+   "ram_gb": 20,
+   "threads": null,
+   "device": "cuda",
+   "gpu_layers": null,
+   "budget_mb": 18432,
+   "cap": "workingset",
+   "ram_used_by_other_programs_gb": 12.7,
+   "sentences": 42,
+   "errors": 14,
+   "first_s": 2.1,
+   "per_sentence_s": 1.14,
+   "total_s": 49.0,
+   "peak_ram_mb": 8301,
+   "peak_vram_mb": null,
+   "chrf_mixed": 41.7,
+   "chrf_one_to_many": 33.7,
+   "chrf_all": 38.3,
+   "detected_ok": "16/26",
+   "cards": [
+    "gemma-q4",
+    "hymt2-q4",
+    "opus"
+   ],
+   "refusals": 0,
+   "per_lang": {
+    "mixed:de": {
+     "chrf": 72.0,
+     "cards": [
+      "hymt2-q4"
+     ]
+    },
+    "mixed:fr": {
+     "chrf": 0.0,
+     "cards": []
+    },
+    "mixed:es": {
+     "chrf": 19.3,
+     "cards": [
+      "hymt2-q4"
+     ]
+    },
+    "mixed:ru": {
+     "chrf": 67.7,
+     "cards": [
+      "hymt2-q4"
+     ]
+    },
+    "mixed:uk": {
+     "chrf": 73.9,
+     "cards": [
+      "hymt2-q4"
+     ]
+    },
+    "mixed:ar": {
+     "chrf": 69.9,
+     "cards": [
+      "hymt2-q4"
+     ]
+    },
+    "mixed:fa": {
+     "chrf": 65.9,
+     "cards": [
+      "gemma-q4"
+     ]
+    },
+    "mixed:zh": {
+     "chrf": 49.8,
+     "cards": [
+      "hymt2-q4"
+     ]
+    },
+    "mixed:ja": {
+     "chrf": 0.0,
+     "cards": []
+    },
+    "mixed:ko": {
+     "chrf": 0.0,
+     "cards": []
+    },
+    "mixed:hi": {
+     "chrf": 62.0,
+     "cards": [
+      "gemma-q4"
+     ]
+    },
+    "mixed:sw": {
+     "chrf": 37.5,
+     "cards": [
+      "gemma-q4"
+     ]
+    },
+    "mixed:az": {
+     "chrf": 17.6,
+     "cards": [
+      "opus"
+     ]
+    },
+    "one-to-many:es": {
+     "chrf": 0.0,
+     "cards": []
+    },
+    "one-to-many:ar": {
+     "chrf": 0.0,
+     "cards": []
+    },
+    "one-to-many:zh": {
+     "chrf": 28.0,
+     "cards": [
+      "hymt2-q4"
+     ]
+    },
+    "one-to-many:hi": {
+     "chrf": 54.6,
+     "cards": [
+      "hymt2-q4"
+     ]
+    },
+    "one-to-many:sw": {
+     "chrf": 35.7,
+     "cards": [
+      "gemma-q4"
+     ]
+    },
+    "one-to-many:tr": {
+     "chrf": 13.9,
+     "cards": [
+      "opus"
+     ]
+    },
+    "one-to-many:fr": {
+     "chrf": 64.8,
+     "cards": [
+      "hymt2-q4"
+     ]
+    },
+    "one-to-many:ru": {
+     "chrf": 51.5,
+     "cards": [
+      "hymt2-q4"
+     ]
+    }
+   },
+   "error_sample": "cuBLAS failed with status CUBLAS_STATUS_NOT_SUPPORTED"
+  },
+  {
+   "phase": "ram-gpu",
+   "ram_gb": 22,
+   "threads": null,
+   "device": "cuda",
+   "gpu_layers": null,
+   "budget_mb": 20480,
+   "cap": "workingset",
+   "ram_used_by_other_programs_gb": 12.7,
+   "sentences": 42,
+   "errors": 14,
+   "first_s": 2.1,
+   "per_sentence_s": 1.15,
+   "total_s": 49.3,
+   "peak_ram_mb": 8292,
+   "peak_vram_mb": null,
+   "chrf_mixed": 41.7,
+   "chrf_one_to_many": 33.7,
+   "chrf_all": 38.3,
+   "detected_ok": "16/26",
+   "cards": [
+    "gemma-q4",
+    "hymt2-q4",
+    "opus"
+   ],
+   "refusals": 0,
+   "per_lang": {
+    "mixed:de": {
+     "chrf": 72.0,
+     "cards": [
+      "hymt2-q4"
+     ]
+    },
+    "mixed:fr": {
+     "chrf": 0.0,
+     "cards": []
+    },
+    "mixed:es": {
+     "chrf": 19.3,
+     "cards": [
+      "hymt2-q4"
+     ]
+    },
+    "mixed:ru": {
+     "chrf": 67.7,
+     "cards": [
+      "hymt2-q4"
+     ]
+    },
+    "mixed:uk": {
+     "chrf": 73.9,
+     "cards": [
+      "hymt2-q4"
+     ]
+    },
+    "mixed:ar": {
+     "chrf": 69.9,
+     "cards": [
+      "hymt2-q4"
+     ]
+    },
+    "mixed:fa": {
+     "chrf": 65.9,
+     "cards": [
+      "gemma-q4"
+     ]
+    },
+    "mixed:zh": {
+     "chrf": 49.8,
+     "cards": [
+      "hymt2-q4"
+     ]
+    },
+    "mixed:ja": {
+     "chrf": 0.0,
+     "cards": []
+    },
+    "mixed:ko": {
+     "chrf": 0.0,
+     "cards": []
+    },
+    "mixed:hi": {
+     "chrf": 62.0,
+     "cards": [
+      "gemma-q4"
+     ]
+    },
+    "mixed:sw": {
+     "chrf": 37.5,
+     "cards": [
+      "gemma-q4"
+     ]
+    },
+    "mixed:az": {
+     "chrf": 17.6,
+     "cards": [
+      "opus"
+     ]
+    },
+    "one-to-many:es": {
+     "chrf": 0.0,
+     "cards": []
+    },
+    "one-to-many:ar": {
+     "chrf": 0.0,
+     "cards": []
+    },
+    "one-to-many:zh": {
+     "chrf": 28.0,
+     "cards": [
+      "hymt2-q4"
+     ]
+    },
+    "one-to-many:hi": {
+     "chrf": 54.6,
+     "cards": [
+      "hymt2-q4"
+     ]
+    },
+    "one-to-many:sw": {
+     "chrf": 35.7,
+     "cards": [
+      "gemma-q4"
+     ]
+    },
+    "one-to-many:tr": {
+     "chrf": 13.9,
+     "cards": [
+      "opus"
+     ]
+    },
+    "one-to-many:fr": {
+     "chrf": 64.8,
+     "cards": [
+      "hymt2-q4"
+     ]
+    },
+    "one-to-many:ru": {
+     "chrf": 51.5,
+     "cards": [
+      "hymt2-q4"
+     ]
+    }
+   },
+   "error_sample": "cuBLAS failed with status CUBLAS_STATUS_NOT_SUPPORTED"
+  },
+  {
+   "phase": "ram-gpu",
+   "ram_gb": 24,
+   "threads": null,
+   "device": "cuda",
+   "gpu_layers": null,
+   "budget_mb": 22528,
+   "cap": "workingset",
+   "ram_used_by_other_programs_gb": 12.7,
+   "sentences": 42,
+   "errors": 14,
+   "first_s": 2.1,
+   "per_sentence_s": 1.15,
+   "total_s": 49.3,
+   "peak_ram_mb": 8276,
+   "peak_vram_mb": null,
+   "chrf_mixed": 41.7,
+   "chrf_one_to_many": 33.7,
+   "chrf_all": 38.3,
+   "detected_ok": "16/26",
+   "cards": [
+    "gemma-q4",
+    "hymt2-q4",
+    "opus"
+   ],
+   "refusals": 0,
+   "per_lang": {
+    "mixed:de": {
+     "chrf": 72.0,
+     "cards": [
+      "hymt2-q4"
+     ]
+    },
+    "mixed:fr": {
+     "chrf": 0.0,
+     "cards": []
+    },
+    "mixed:es": {
+     "chrf": 19.3,
+     "cards": [
+      "hymt2-q4"
+     ]
+    },
+    "mixed:ru": {
+     "chrf": 67.7,
+     "cards": [
+      "hymt2-q4"
+     ]
+    },
+    "mixed:uk": {
+     "chrf": 73.9,
+     "cards": [
+      "hymt2-q4"
+     ]
+    },
+    "mixed:ar": {
+     "chrf": 69.9,
+     "cards": [
+      "hymt2-q4"
+     ]
+    },
+    "mixed:fa": {
+     "chrf": 65.9,
+     "cards": [
+      "gemma-q4"
+     ]
+    },
+    "mixed:zh": {
+     "chrf": 49.8,
+     "cards": [
+      "hymt2-q4"
+     ]
+    },
+    "mixed:ja": {
+     "chrf": 0.0,
+     "cards": []
+    },
+    "mixed:ko": {
+     "chrf": 0.0,
+     "cards": []
+    },
+    "mixed:hi": {
+     "chrf": 62.0,
+     "cards": [
+      "gemma-q4"
+     ]
+    },
+    "mixed:sw": {
+     "chrf": 37.5,
+     "cards": [
+      "gemma-q4"
+     ]
+    },
+    "mixed:az": {
+     "chrf": 17.6,
+     "cards": [
+      "opus"
+     ]
+    },
+    "one-to-many:es": {
+     "chrf": 0.0,
+     "cards": []
+    },
+    "one-to-many:ar": {
+     "chrf": 0.0,
+     "cards": []
+    },
+    "one-to-many:zh": {
+     "chrf": 28.0,
+     "cards": [
+      "hymt2-q4"
+     ]
+    },
+    "one-to-many:hi": {
+     "chrf": 54.6,
+     "cards": [
+      "hymt2-q4"
+     ]
+    },
+    "one-to-many:sw": {
+     "chrf": 35.7,
+     "cards": [
+      "gemma-q4"
+     ]
+    },
+    "one-to-many:tr": {
+     "chrf": 13.9,
+     "cards": [
+      "opus"
+     ]
+    },
+    "one-to-many:fr": {
+     "chrf": 64.8,
+     "cards": [
+      "hymt2-q4"
+     ]
+    },
+    "one-to-many:ru": {
+     "chrf": 51.5,
+     "cards": [
+      "hymt2-q4"
+     ]
+    }
+   },
+   "error_sample": "cuBLAS failed with status CUBLAS_STATUS_NOT_SUPPORTED"
+  },
+  {
+   "phase": "ram-gpu",
+   "ram_gb": 26,
+   "threads": null,
+   "device": "cuda",
+   "gpu_layers": null,
+   "budget_mb": 24576,
+   "cap": "workingset",
+   "ram_used_by_other_programs_gb": 12.7,
+   "sentences": 42,
+   "errors": 14,
+   "first_s": 2.1,
+   "per_sentence_s": 1.15,
+   "total_s": 49.3,
+   "peak_ram_mb": 8313,
+   "peak_vram_mb": null,
+   "chrf_mixed": 41.7,
+   "chrf_one_to_many": 33.7,
+   "chrf_all": 38.3,
+   "detected_ok": "16/26",
+   "cards": [
+    "gemma-q4",
+    "hymt2-q4",
+    "opus"
+   ],
+   "refusals": 0,
+   "per_lang": {
+    "mixed:de": {
+     "chrf": 72.0,
+     "cards": [
+      "hymt2-q4"
+     ]
+    },
+    "mixed:fr": {
+     "chrf": 0.0,
+     "cards": []
+    },
+    "mixed:es": {
+     "chrf": 19.3,
+     "cards": [
+      "hymt2-q4"
+     ]
+    },
+    "mixed:ru": {
+     "chrf": 67.7,
+     "cards": [
+      "hymt2-q4"
+     ]
+    },
+    "mixed:uk": {
+     "chrf": 73.9,
+     "cards": [
+      "hymt2-q4"
+     ]
+    },
+    "mixed:ar": {
+     "chrf": 69.9,
+     "cards": [
+      "hymt2-q4"
+     ]
+    },
+    "mixed:fa": {
+     "chrf": 65.9,
+     "cards": [
+      "gemma-q4"
+     ]
+    },
+    "mixed:zh": {
+     "chrf": 49.8,
+     "cards": [
+      "hymt2-q4"
+     ]
+    },
+    "mixed:ja": {
+     "chrf": 0.0,
+     "cards": []
+    },
+    "mixed:ko": {
+     "chrf": 0.0,
+     "cards": []
+    },
+    "mixed:hi": {
+     "chrf": 62.0,
+     "cards": [
+      "gemma-q4"
+     ]
+    },
+    "mixed:sw": {
+     "chrf": 37.5,
+     "cards": [
+      "gemma-q4"
+     ]
+    },
+    "mixed:az": {
+     "chrf": 17.6,
+     "cards": [
+      "opus"
+     ]
+    },
+    "one-to-many:es": {
+     "chrf": 0.0,
+     "cards": []
+    },
+    "one-to-many:ar": {
+     "chrf": 0.0,
+     "cards": []
+    },
+    "one-to-many:zh": {
+     "chrf": 28.0,
+     "cards": [
+      "hymt2-q4"
+     ]
+    },
+    "one-to-many:hi": {
+     "chrf": 54.6,
+     "cards": [
+      "hymt2-q4"
+     ]
+    },
+    "one-to-many:sw": {
+     "chrf": 35.7,
+     "cards": [
+      "gemma-q4"
+     ]
+    },
+    "one-to-many:tr": {
+     "chrf": 13.9,
+     "cards": [
+      "opus"
+     ]
+    },
+    "one-to-many:fr": {
+     "chrf": 64.8,
+     "cards": [
+      "hymt2-q4"
+     ]
+    },
+    "one-to-many:ru": {
+     "chrf": 51.5,
+     "cards": [
+      "hymt2-q4"
+     ]
+    }
+   },
+   "error_sample": "cuBLAS failed with status CUBLAS_STATUS_NOT_SUPPORTED"
+  },
+  {
+   "phase": "ram-gpu",
+   "ram_gb": 28,
+   "threads": null,
+   "device": "cuda",
+   "gpu_layers": null,
+   "budget_mb": 26624,
+   "cap": "workingset",
+   "ram_used_by_other_programs_gb": 12.7,
+   "sentences": 42,
+   "errors": 14,
+   "first_s": 2.1,
+   "per_sentence_s": 1.15,
+   "total_s": 49.1,
+   "peak_ram_mb": 8335,
+   "peak_vram_mb": null,
+   "chrf_mixed": 41.7,
+   "chrf_one_to_many": 33.7,
+   "chrf_all": 38.3,
+   "detected_ok": "16/26",
+   "cards": [
+    "gemma-q4",
+    "hymt2-q4",
+    "opus"
+   ],
+   "refusals": 0,
+   "per_lang": {
+    "mixed:de": {
+     "chrf": 72.0,
+     "cards": [
+      "hymt2-q4"
+     ]
+    },
+    "mixed:fr": {
+     "chrf": 0.0,
+     "cards": []
+    },
+    "mixed:es": {
+     "chrf": 19.3,
+     "cards": [
+      "hymt2-q4"
+     ]
+    },
+    "mixed:ru": {
+     "chrf": 67.7,
+     "cards": [
+      "hymt2-q4"
+     ]
+    },
+    "mixed:uk": {
+     "chrf": 73.9,
+     "cards": [
+      "hymt2-q4"
+     ]
+    },
+    "mixed:ar": {
+     "chrf": 69.9,
+     "cards": [
+      "hymt2-q4"
+     ]
+    },
+    "mixed:fa": {
+     "chrf": 65.9,
+     "cards": [
+      "gemma-q4"
+     ]
+    },
+    "mixed:zh": {
+     "chrf": 49.8,
+     "cards": [
+      "hymt2-q4"
+     ]
+    },
+    "mixed:ja": {
+     "chrf": 0.0,
+     "cards": []
+    },
+    "mixed:ko": {
+     "chrf": 0.0,
+     "cards": []
+    },
+    "mixed:hi": {
+     "chrf": 62.0,
+     "cards": [
+      "gemma-q4"
+     ]
+    },
+    "mixed:sw": {
+     "chrf": 37.5,
+     "cards": [
+      "gemma-q4"
+     ]
+    },
+    "mixed:az": {
+     "chrf": 17.6,
+     "cards": [
+      "opus"
+     ]
+    },
+    "one-to-many:es": {
+     "chrf": 0.0,
+     "cards": []
+    },
+    "one-to-many:ar": {
+     "chrf": 0.0,
+     "cards": []
+    },
+    "one-to-many:zh": {
+     "chrf": 28.0,
+     "cards": [
+      "hymt2-q4"
+     ]
+    },
+    "one-to-many:hi": {
+     "chrf": 54.6,
+     "cards": [
+      "hymt2-q4"
+     ]
+    },
+    "one-to-many:sw": {
+     "chrf": 35.7,
+     "cards": [
+      "gemma-q4"
+     ]
+    },
+    "one-to-many:tr": {
+     "chrf": 13.9,
+     "cards": [
+      "opus"
+     ]
+    },
+    "one-to-many:fr": {
+     "chrf": 64.8,
+     "cards": [
+      "hymt2-q4"
+     ]
+    },
+    "one-to-many:ru": {
+     "chrf": 51.5,
+     "cards": [
+      "hymt2-q4"
+     ]
+    }
+   },
+   "error_sample": "cuBLAS failed with status CUBLAS_STATUS_NOT_SUPPORTED"
+  },
+  {
+   "phase": "ram-gpu",
+   "ram_gb": 30,
+   "threads": null,
+   "device": "cuda",
+   "gpu_layers": null,
+   "budget_mb": 28672,
+   "cap": "workingset",
+   "ram_used_by_other_programs_gb": 12.7,
+   "sentences": 42,
+   "errors": 14,
+   "first_s": 2.1,
+   "per_sentence_s": 1.15,
+   "total_s": 49.5,
+   "peak_ram_mb": 8332,
+   "peak_vram_mb": null,
+   "chrf_mixed": 41.7,
+   "chrf_one_to_many": 33.7,
+   "chrf_all": 38.3,
+   "detected_ok": "16/26",
+   "cards": [
+    "gemma-q4",
+    "hymt2-q4",
+    "opus"
+   ],
+   "refusals": 0,
+   "per_lang": {
+    "mixed:de": {
+     "chrf": 72.0,
+     "cards": [
+      "hymt2-q4"
+     ]
+    },
+    "mixed:fr": {
+     "chrf": 0.0,
+     "cards": []
+    },
+    "mixed:es": {
+     "chrf": 19.3,
+     "cards": [
+      "hymt2-q4"
+     ]
+    },
+    "mixed:ru": {
+     "chrf": 67.7,
+     "cards": [
+      "hymt2-q4"
+     ]
+    },
+    "mixed:uk": {
+     "chrf": 73.9,
+     "cards": [
+      "hymt2-q4"
+     ]
+    },
+    "mixed:ar": {
+     "chrf": 69.9,
+     "cards": [
+      "hymt2-q4"
+     ]
+    },
+    "mixed:fa": {
+     "chrf": 65.9,
+     "cards": [
+      "gemma-q4"
+     ]
+    },
+    "mixed:zh": {
+     "chrf": 49.8,
+     "cards": [
+      "hymt2-q4"
+     ]
+    },
+    "mixed:ja": {
+     "chrf": 0.0,
+     "cards": []
+    },
+    "mixed:ko": {
+     "chrf": 0.0,
+     "cards": []
+    },
+    "mixed:hi": {
+     "chrf": 62.0,
+     "cards": [
+      "gemma-q4"
+     ]
+    },
+    "mixed:sw": {
+     "chrf": 37.5,
+     "cards": [
+      "gemma-q4"
+     ]
+    },
+    "mixed:az": {
+     "chrf": 17.6,
+     "cards": [
+      "opus"
+     ]
+    },
+    "one-to-many:es": {
+     "chrf": 0.0,
+     "cards": []
+    },
+    "one-to-many:ar": {
+     "chrf": 0.0,
+     "cards": []
+    },
+    "one-to-many:zh": {
+     "chrf": 28.0,
+     "cards": [
+      "hymt2-q4"
+     ]
+    },
+    "one-to-many:hi": {
+     "chrf": 54.6,
+     "cards": [
+      "hymt2-q4"
+     ]
+    },
+    "one-to-many:sw": {
+     "chrf": 35.7,
+     "cards": [
+      "gemma-q4"
+     ]
+    },
+    "one-to-many:tr": {
+     "chrf": 13.9,
+     "cards": [
+      "opus"
+     ]
+    },
+    "one-to-many:fr": {
+     "chrf": 64.8,
+     "cards": [
+      "hymt2-q4"
+     ]
+    },
+    "one-to-many:ru": {
+     "chrf": 51.5,
+     "cards": [
+      "hymt2-q4"
+     ]
+    }
+   },
+   "error_sample": "cuBLAS failed with status CUBLAS_STATUS_NOT_SUPPORTED"
+  },
+  {
+   "phase": "gpu",
+   "ram_gb": null,
+   "threads": null,
+   "device": "cuda",
+   "gpu_layers": 0,
+   "cap": "none",
+   "ram_used_by_other_programs_gb": 12.8,
+   "sentences": 42,
+   "errors": 14,
+   "first_s": 2.6,
+   "per_sentence_s": 2.27,
+   "total_s": 95.9,
+   "peak_ram_mb": 8696,
+   "peak_vram_mb": null,
+   "chrf_mixed": 41.7,
+   "chrf_one_to_many": 33.2,
+   "chrf_all": 38.1,
+   "detected_ok": "16/26",
+   "cards": [
+    "gemma-q4",
+    "hymt2-q4",
+    "opus"
+   ],
+   "refusals": 0,
+   "per_lang": {
+    "mixed:de": {
+     "chrf": 72.0,
+     "cards": [
+      "hymt2-q4"
+     ]
+    },
+    "mixed:fr": {
+     "chrf": 0.0,
+     "cards": []
+    },
+    "mixed:es": {
+     "chrf": 17.8,
+     "cards": [
+      "hymt2-q4"
+     ]
+    },
+    "mixed:ru": {
+     "chrf": 67.7,
+     "cards": [
+      "hymt2-q4"
+     ]
+    },
+    "mixed:uk": {
+     "chrf": 73.8,
+     "cards": [
+      "hymt2-q4"
+     ]
+    },
+    "mixed:ar": {
+     "chrf": 69.9,
+     "cards": [
+      "hymt2-q4"
+     ]
+    },
+    "mixed:fa": {
+     "chrf": 65.0,
+     "cards": [
+      "gemma-q4"
+     ]
+    },
+    "mixed:zh": {
+     "chrf": 52.5,
+     "cards": [
+      "hymt2-q4"
+     ]
+    },
+    "mixed:ja": {
+     "chrf": 0.0,
+     "cards": []
+    },
+    "mixed:ko": {
+     "chrf": 0.0,
+     "cards": []
+    },
+    "mixed:hi": {
+     "chrf": 62.0,
+     "cards": [
+      "gemma-q4"
+     ]
+    },
+    "mixed:sw": {
+     "chrf": 37.0,
+     "cards": [
+      "gemma-q4"
+     ]
+    },
+    "mixed:az": {
+     "chrf": 17.6,
+     "cards": [
+      "opus"
+     ]
+    },
+    "one-to-many:es": {
+     "chrf": 0.0,
+     "cards": []
+    },
+    "one-to-many:ar": {
+     "chrf": 0.0,
+     "cards": []
+    },
+    "one-to-many:zh": {
+     "chrf": 21.0,
+     "cards": [
+      "hymt2-q4"
+     ]
+    },
+    "one-to-many:hi": {
+     "chrf": 50.8,
+     "cards": [
+      "hymt2-q4"
+     ]
+    },
+    "one-to-many:sw": {
+     "chrf": 34.4,
+     "cards": [
+      "gemma-q4"
+     ]
+    },
+    "one-to-many:tr": {
+     "chrf": 13.9,
+     "cards": [
+      "opus"
+     ]
+    },
+    "one-to-many:fr": {
+     "chrf": 64.8,
+     "cards": [
+      "hymt2-q4"
+     ]
+    },
+    "one-to-many:ru": {
+     "chrf": 53.8,
+     "cards": [
+      "hymt2-q4"
+     ]
+    }
+   },
+   "error_sample": "cuBLAS failed with status CUBLAS_STATUS_NOT_SUPPORTED"
+  },
+  {
+   "phase": "gpu",
+   "ram_gb": null,
+   "threads": null,
+   "device": "cuda",
+   "gpu_layers": 8,
+   "cap": "none",
+   "ram_used_by_other_programs_gb": 12.8,
+   "sentences": 42,
+   "errors": 14,
+   "first_s": 2.6,
+   "per_sentence_s": 1.91,
+   "total_s": 80.8,
+   "peak_ram_mb": 8654,
+   "peak_vram_mb": null,
+   "chrf_mixed": 41.9,
+   "chrf_one_to_many": 33.5,
+   "chrf_all": 38.3,
+   "detected_ok": "16/26",
+   "cards": [
+    "gemma-q4",
+    "hymt2-q4",
+    "opus"
+   ],
+   "refusals": 0,
+   "per_lang": {
+    "mixed:de": {
+     "chrf": 72.0,
+     "cards": [
+      "hymt2-q4"
+     ]
+    },
+    "mixed:fr": {
+     "chrf": 0.0,
+     "cards": []
+    },
+    "mixed:es": {
+     "chrf": 19.3,
+     "cards": [
+      "hymt2-q4"
+     ]
+    },
+    "mixed:ru": {
+     "chrf": 67.7,
+     "cards": [
+      "hymt2-q4"
+     ]
+    },
+    "mixed:uk": {
+     "chrf": 75.2,
+     "cards": [
+      "hymt2-q4"
+     ]
+    },
+    "mixed:ar": {
+     "chrf": 69.9,
+     "cards": [
+      "hymt2-q4"
+     ]
+    },
+    "mixed:fa": {
+     "chrf": 65.1,
+     "cards": [
+      "gemma-q4"
+     ]
+    },
+    "mixed:zh": {
+     "chrf": 52.5,
+     "cards": [
+      "hymt2-q4"
+     ]
+    },
+    "mixed:ja": {
+     "chrf": 0.0,
+     "cards": []
+    },
+    "mixed:ko": {
+     "chrf": 0.0,
+     "cards": []
+    },
+    "mixed:hi": {
+     "chrf": 62.0,
+     "cards": [
+      "gemma-q4"
+     ]
+    },
+    "mixed:sw": {
+     "chrf": 37.5,
+     "cards": [
+      "gemma-q4"
+     ]
+    },
+    "mixed:az": {
+     "chrf": 17.6,
+     "cards": [
+      "opus"
+     ]
+    },
+    "one-to-many:es": {
+     "chrf": 0.0,
+     "cards": []
+    },
+    "one-to-many:ar": {
+     "chrf": 0.0,
+     "cards": []
+    },
+    "one-to-many:zh": {
+     "chrf": 21.0,
+     "cards": [
+      "hymt2-q4"
+     ]
+    },
+    "one-to-many:hi": {
+     "chrf": 54.6,
+     "cards": [
+      "hymt2-q4"
+     ]
+    },
+    "one-to-many:sw": {
+     "chrf": 34.4,
+     "cards": [
+      "gemma-q4"
+     ]
+    },
+    "one-to-many:tr": {
+     "chrf": 13.9,
+     "cards": [
+      "opus"
+     ]
+    },
+    "one-to-many:fr": {
+     "chrf": 64.0,
+     "cards": [
+      "hymt2-q4"
+     ]
+    },
+    "one-to-many:ru": {
+     "chrf": 53.8,
+     "cards": [
+      "hymt2-q4"
+     ]
+    }
+   },
+   "error_sample": "cuBLAS failed with status CUBLAS_STATUS_NOT_SUPPORTED"
+  },
+  {
+   "phase": "gpu",
+   "ram_gb": null,
+   "threads": null,
+   "device": "cuda",
+   "gpu_layers": 16,
+   "cap": "none",
+   "ram_used_by_other_programs_gb": 12.8,
+   "sentences": 42,
+   "errors": 14,
+   "first_s": 2.4,
+   "per_sentence_s": 1.67,
+   "total_s": 70.9,
+   "peak_ram_mb": 8547,
+   "peak_vram_mb": null,
+   "chrf_mixed": 41.8,
+   "chrf_one_to_many": 33.6,
+   "chrf_all": 38.3,
+   "detected_ok": "16/26",
+   "cards": [
+    "gemma-q4",
+    "hymt2-q4",
+    "opus"
+   ],
+   "refusals": 0,
+   "per_lang": {
+    "mixed:de": {
+     "chrf": 72.0,
+     "cards": [
+      "hymt2-q4"
+     ]
+    },
+    "mixed:fr": {
+     "chrf": 0.0,
+     "cards": []
+    },
+    "mixed:es": {
+     "chrf": 19.3,
+     "cards": [
+      "hymt2-q4"
+     ]
+    },
+    "mixed:ru": {
+     "chrf": 67.7,
+     "cards": [
+      "hymt2-q4"
+     ]
+    },
+    "mixed:uk": {
+     "chrf": 73.9,
+     "cards": [
+      "hymt2-q4"
+     ]
+    },
+    "mixed:ar": {
+     "chrf": 69.9,
+     "cards": [
+      "hymt2-q4"
+     ]
+    },
+    "mixed:fa": {
+     "chrf": 65.1,
+     "cards": [
+      "gemma-q4"
+     ]
+    },
+    "mixed:zh": {
+     "chrf": 52.5,
+     "cards": [
+      "hymt2-q4"
+     ]
+    },
+    "mixed:ja": {
+     "chrf": 0.0,
+     "cards": []
+    },
+    "mixed:ko": {
+     "chrf": 0.0,
+     "cards": []
+    },
+    "mixed:hi": {
+     "chrf": 62.0,
+     "cards": [
+      "gemma-q4"
+     ]
+    },
+    "mixed:sw": {
+     "chrf": 37.0,
+     "cards": [
+      "gemma-q4"
+     ]
+    },
+    "mixed:az": {
+     "chrf": 17.6,
+     "cards": [
+      "opus"
+     ]
+    },
+    "one-to-many:es": {
+     "chrf": 0.0,
+     "cards": []
+    },
+    "one-to-many:ar": {
+     "chrf": 0.0,
+     "cards": []
+    },
+    "one-to-many:zh": {
+     "chrf": 21.0,
+     "cards": [
+      "hymt2-q4"
+     ]
+    },
+    "one-to-many:hi": {
+     "chrf": 54.6,
+     "cards": [
+      "hymt2-q4"
+     ]
+    },
+    "one-to-many:sw": {
+     "chrf": 33.6,
+     "cards": [
+      "gemma-q4"
+     ]
+    },
+    "one-to-many:tr": {
+     "chrf": 13.9,
+     "cards": [
+      "opus"
+     ]
+    },
+    "one-to-many:fr": {
+     "chrf": 64.8,
+     "cards": [
+      "hymt2-q4"
+     ]
+    },
+    "one-to-many:ru": {
+     "chrf": 53.8,
+     "cards": [
+      "hymt2-q4"
+     ]
+    }
+   },
+   "error_sample": "cuBLAS failed with status CUBLAS_STATUS_NOT_SUPPORTED"
+  },
+  {
+   "phase": "gpu",
+   "ram_gb": null,
+   "threads": null,
+   "device": "cuda",
+   "gpu_layers": 24,
+   "cap": "none",
+   "ram_used_by_other_programs_gb": 12.8,
+   "sentences": 42,
+   "errors": 14,
+   "first_s": 2.2,
+   "per_sentence_s": 1.44,
+   "total_s": 61.3,
+   "peak_ram_mb": 8480,
+   "peak_vram_mb": null,
+   "chrf_mixed": 41.6,
+   "chrf_one_to_many": 33.7,
+   "chrf_all": 38.2,
+   "detected_ok": "16/26",
+   "cards": [
+    "gemma-q4",
+    "hymt2-q4",
+    "opus"
+   ],
+   "refusals": 0,
+   "per_lang": {
+    "mixed:de": {
+     "chrf": 72.0,
+     "cards": [
+      "hymt2-q4"
+     ]
+    },
+    "mixed:fr": {
+     "chrf": 0.0,
+     "cards": []
+    },
+    "mixed:es": {
+     "chrf": 19.3,
+     "cards": [
+      "hymt2-q4"
+     ]
+    },
+    "mixed:ru": {
+     "chrf": 67.7,
+     "cards": [
+      "hymt2-q4"
+     ]
+    },
+    "mixed:uk": {
+     "chrf": 73.9,
+     "cards": [
+      "hymt2-q4"
+     ]
+    },
+    "mixed:ar": {
+     "chrf": 69.9,
+     "cards": [
+      "hymt2-q4"
+     ]
+    },
+    "mixed:fa": {
+     "chrf": 65.1,
+     "cards": [
+      "gemma-q4"
+     ]
+    },
+    "mixed:zh": {
+     "chrf": 49.8,
+     "cards": [
+      "hymt2-q4"
+     ]
+    },
+    "mixed:ja": {
+     "chrf": 0.0,
+     "cards": []
+    },
+    "mixed:ko": {
+     "chrf": 0.0,
+     "cards": []
+    },
+    "mixed:hi": {
+     "chrf": 62.0,
+     "cards": [
+      "gemma-q4"
+     ]
+    },
+    "mixed:sw": {
+     "chrf": 37.0,
+     "cards": [
+      "gemma-q4"
+     ]
+    },
+    "mixed:az": {
+     "chrf": 17.6,
+     "cards": [
+      "opus"
+     ]
+    },
+    "one-to-many:es": {
+     "chrf": 0.0,
+     "cards": []
+    },
+    "one-to-many:ar": {
+     "chrf": 0.0,
+     "cards": []
+    },
+    "one-to-many:zh": {
+     "chrf": 20.3,
+     "cards": [
+      "hymt2-q4"
+     ]
+    },
+    "one-to-many:hi": {
+     "chrf": 54.6,
+     "cards": [
+      "hymt2-q4"
+     ]
+    },
+    "one-to-many:sw": {
+     "chrf": 35.7,
+     "cards": [
+      "gemma-q4"
+     ]
+    },
+    "one-to-many:tr": {
+     "chrf": 13.9,
+     "cards": [
+      "opus"
+     ]
+    },
+    "one-to-many:fr": {
+     "chrf": 64.8,
+     "cards": [
+      "hymt2-q4"
+     ]
+    },
+    "one-to-many:ru": {
+     "chrf": 53.8,
+     "cards": [
+      "hymt2-q4"
+     ]
+    }
+   },
+   "error_sample": "cuBLAS failed with status CUBLAS_STATUS_NOT_SUPPORTED"
+  },
+  {
+   "phase": "gpu",
+   "ram_gb": null,
+   "threads": null,
+   "device": "cuda",
+   "gpu_layers": -1,
+   "cap": "none",
+   "ram_used_by_other_programs_gb": 12.8,
+   "sentences": 42,
+   "errors": 14,
+   "first_s": 2.1,
+   "per_sentence_s": 1.15,
+   "total_s": 49.2,
+   "peak_ram_mb": 8316,
+   "peak_vram_mb": null,
+   "chrf_mixed": 41.7,
+   "chrf_one_to_many": 33.7,
+   "chrf_all": 38.3,
+   "detected_ok": "16/26",
+   "cards": [
+    "gemma-q4",
+    "hymt2-q4",
+    "opus"
+   ],
+   "refusals": 0,
+   "per_lang": {
+    "mixed:de": {
+     "chrf": 72.0,
+     "cards": [
+      "hymt2-q4"
+     ]
+    },
+    "mixed:fr": {
+     "chrf": 0.0,
+     "cards": []
+    },
+    "mixed:es": {
+     "chrf": 19.3,
+     "cards": [
+      "hymt2-q4"
+     ]
+    },
+    "mixed:ru": {
+     "chrf": 67.7,
+     "cards": [
+      "hymt2-q4"
+     ]
+    },
+    "mixed:uk": {
+     "chrf": 73.9,
+     "cards": [
+      "hymt2-q4"
+     ]
+    },
+    "mixed:ar": {
+     "chrf": 69.9,
+     "cards": [
+      "hymt2-q4"
+     ]
+    },
+    "mixed:fa": {
+     "chrf": 65.9,
+     "cards": [
+      "gemma-q4"
+     ]
+    },
+    "mixed:zh": {
+     "chrf": 49.8,
+     "cards": [
+      "hymt2-q4"
+     ]
+    },
+    "mixed:ja": {
+     "chrf": 0.0,
+     "cards": []
+    },
+    "mixed:ko": {
+     "chrf": 0.0,
+     "cards": []
+    },
+    "mixed:hi": {
+     "chrf": 62.0,
+     "cards": [
+      "gemma-q4"
+     ]
+    },
+    "mixed:sw": {
+     "chrf": 37.5,
+     "cards": [
+      "gemma-q4"
+     ]
+    },
+    "mixed:az": {
+     "chrf": 17.6,
+     "cards": [
+      "opus"
+     ]
+    },
+    "one-to-many:es": {
+     "chrf": 0.0,
+     "cards": []
+    },
+    "one-to-many:ar": {
+     "chrf": 0.0,
+     "cards": []
+    },
+    "one-to-many:zh": {
+     "chrf": 28.0,
+     "cards": [
+      "hymt2-q4"
+     ]
+    },
+    "one-to-many:hi": {
+     "chrf": 54.6,
+     "cards": [
+      "hymt2-q4"
+     ]
+    },
+    "one-to-many:sw": {
+     "chrf": 35.7,
+     "cards": [
+      "gemma-q4"
+     ]
+    },
+    "one-to-many:tr": {
+     "chrf": 13.9,
+     "cards": [
+      "opus"
+     ]
+    },
+    "one-to-many:fr": {
+     "chrf": 64.8,
+     "cards": [
+      "hymt2-q4"
+     ]
+    },
+    "one-to-many:ru": {
+     "chrf": 51.5,
+     "cards": [
+      "hymt2-q4"
+     ]
+    }
+   },
+   "error_sample": "cuBLAS failed with status CUBLAS_STATUS_NOT_SUPPORTED"
   }
  ]
 }
