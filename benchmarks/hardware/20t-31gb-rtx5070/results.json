@@ -1,0 +1,3117 @@
+{
+ "machine": {
+  "cpu": "Intel(R) Core(TM) Ultra 7 265K",
+  "cores_physical": 20,
+  "cores_logical": 20,
+  "ram_gb": 31,
+  "gpus": [
+   {
+    "name": "NVIDIA GeForce RTX 5070",
+    "vram_mb": 12227
+   }
+  ],
+  "os": "Windows 11",
+  "python": "3.14.7",
+  "id": "20t-31gb-rtx5070",
+  "commit": "8fc945c",
+  "date": "2026-11-28",
+  "per_lang": 2,
+  "os_reserve_gb": 2.0
+ },
+ "rows": [
+  {
+   "phase": "ram",
+   "ram_gb": 4,
+   "threads": null,
+   "device": "cpu",
+   "gpu_layers": null,
+   "budget_mb": 2048,
+   "cap": "workingset",
+   "ram_used_by_other_programs_gb": 12.8,
+   "sentences": 42,
+   "errors": 0,
+   "first_s": 11.8,
+   "per_sentence_s": 4.61,
+   "total_s": 200.6,
+   "peak_ram_mb": 2048,
+   "peak_vram_mb": null,
+   "chrf_mixed": 61.2,
+   "chrf_one_to_many": 60.7,
+   "chrf_all": 61.0,
+   "detected_ok": "24/26",
+   "cards": [
+    "madlad-int8",
+    "opus"
+   ],
+   "refusals": 0,
+   "per_lang": {
+    "mixed:de": {
+     "chrf": 70.7,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:fr": {
+     "chrf": 72.7,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:es": {
+     "chrf": 65.2,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:ru": {
+     "chrf": 75.3,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:uk": {
+     "chrf": 68.7,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:ar": {
+     "chrf": 65.0,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:fa": {
+     "chrf": 68.6,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:zh": {
+     "chrf": 50.8,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:ja": {
+     "chrf": 47.2,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:ko": {
+     "chrf": 57.7,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:hi": {
+     "chrf": 70.5,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:sw": {
+     "chrf": 66.4,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:az": {
+     "chrf": 21.2,
+     "cards": [
+      "opus"
+     ]
+    },
+    "one-to-many:es": {
+     "chrf": 58.2,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "one-to-many:ar": {
+     "chrf": 39.6,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "one-to-many:zh": {
+     "chrf": 36.3,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "one-to-many:hi": {
+     "chrf": 77.3,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "one-to-many:sw": {
+     "chrf": 57.8,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "one-to-many:tr": {
+     "chrf": 67.0,
+     "cards": [
+      "opus"
+     ]
+    },
+    "one-to-many:fr": {
+     "chrf": 74.8,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "one-to-many:ru": {
+     "chrf": 54.8,
+     "cards": [
+      "madlad-int8"
+     ]
+    }
+   },
+   "error_sample": null
+  },
+  {
+   "phase": "ram",
+   "ram_gb": 6,
+   "threads": null,
+   "device": "cpu",
+   "gpu_layers": null,
+   "budget_mb": 4096,
+   "cap": "workingset",
+   "ram_used_by_other_programs_gb": 12.4,
+   "sentences": 42,
+   "errors": 0,
+   "first_s": 9.0,
+   "per_sentence_s": 3.3,
+   "total_s": 144.2,
+   "peak_ram_mb": 4096,
+   "peak_vram_mb": null,
+   "chrf_mixed": 61.2,
+   "chrf_one_to_many": 60.7,
+   "chrf_all": 61.0,
+   "detected_ok": "24/26",
+   "cards": [
+    "madlad-int8",
+    "opus"
+   ],
+   "refusals": 0,
+   "per_lang": {
+    "mixed:de": {
+     "chrf": 70.7,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:fr": {
+     "chrf": 72.7,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:es": {
+     "chrf": 65.2,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:ru": {
+     "chrf": 75.3,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:uk": {
+     "chrf": 68.7,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:ar": {
+     "chrf": 65.0,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:fa": {
+     "chrf": 68.6,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:zh": {
+     "chrf": 50.8,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:ja": {
+     "chrf": 47.2,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:ko": {
+     "chrf": 57.7,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:hi": {
+     "chrf": 70.5,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:sw": {
+     "chrf": 66.4,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:az": {
+     "chrf": 21.2,
+     "cards": [
+      "opus"
+     ]
+    },
+    "one-to-many:es": {
+     "chrf": 58.2,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "one-to-many:ar": {
+     "chrf": 39.6,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "one-to-many:zh": {
+     "chrf": 36.3,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "one-to-many:hi": {
+     "chrf": 77.3,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "one-to-many:sw": {
+     "chrf": 57.8,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "one-to-many:tr": {
+     "chrf": 67.0,
+     "cards": [
+      "opus"
+     ]
+    },
+    "one-to-many:fr": {
+     "chrf": 74.8,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "one-to-many:ru": {
+     "chrf": 54.8,
+     "cards": [
+      "madlad-int8"
+     ]
+    }
+   },
+   "error_sample": null
+  },
+  {
+   "phase": "ram",
+   "ram_gb": 8,
+   "threads": null,
+   "device": "cpu",
+   "gpu_layers": null,
+   "budget_mb": 6144,
+   "cap": "workingset",
+   "ram_used_by_other_programs_gb": 12.3,
+   "sentences": 42,
+   "errors": 0,
+   "first_s": 8.3,
+   "per_sentence_s": 3.18,
+   "total_s": 138.9,
+   "peak_ram_mb": 5233,
+   "peak_vram_mb": null,
+   "chrf_mixed": 61.2,
+   "chrf_one_to_many": 60.7,
+   "chrf_all": 61.0,
+   "detected_ok": "24/26",
+   "cards": [
+    "madlad-int8",
+    "opus"
+   ],
+   "refusals": 0,
+   "per_lang": {
+    "mixed:de": {
+     "chrf": 70.7,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:fr": {
+     "chrf": 72.7,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:es": {
+     "chrf": 65.2,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:ru": {
+     "chrf": 75.3,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:uk": {
+     "chrf": 68.7,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:ar": {
+     "chrf": 65.0,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:fa": {
+     "chrf": 68.6,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:zh": {
+     "chrf": 50.8,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:ja": {
+     "chrf": 47.2,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:ko": {
+     "chrf": 57.7,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:hi": {
+     "chrf": 70.5,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:sw": {
+     "chrf": 66.4,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:az": {
+     "chrf": 21.2,
+     "cards": [
+      "opus"
+     ]
+    },
+    "one-to-many:es": {
+     "chrf": 58.2,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "one-to-many:ar": {
+     "chrf": 39.6,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "one-to-many:zh": {
+     "chrf": 36.3,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "one-to-many:hi": {
+     "chrf": 77.3,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "one-to-many:sw": {
+     "chrf": 57.8,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "one-to-many:tr": {
+     "chrf": 67.0,
+     "cards": [
+      "opus"
+     ]
+    },
+    "one-to-many:fr": {
+     "chrf": 74.8,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "one-to-many:ru": {
+     "chrf": 54.8,
+     "cards": [
+      "madlad-int8"
+     ]
+    }
+   },
+   "error_sample": null
+  },
+  {
+   "phase": "ram",
+   "ram_gb": 10,
+   "threads": null,
+   "device": "cpu",
+   "gpu_layers": null,
+   "budget_mb": 8192,
+   "cap": "workingset",
+   "ram_used_by_other_programs_gb": 12.3,
+   "sentences": 42,
+   "errors": 0,
+   "first_s": 8.6,
+   "per_sentence_s": 3.12,
+   "total_s": 136.6,
+   "peak_ram_mb": 4695,
+   "peak_vram_mb": null,
+   "chrf_mixed": 61.2,
+   "chrf_one_to_many": 60.7,
+   "chrf_all": 61.0,
+   "detected_ok": "24/26",
+   "cards": [
+    "madlad-int8",
+    "opus"
+   ],
+   "refusals": 0,
+   "per_lang": {
+    "mixed:de": {
+     "chrf": 70.7,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:fr": {
+     "chrf": 72.7,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:es": {
+     "chrf": 65.2,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:ru": {
+     "chrf": 75.3,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:uk": {
+     "chrf": 68.7,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:ar": {
+     "chrf": 65.0,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:fa": {
+     "chrf": 68.6,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:zh": {
+     "chrf": 50.8,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:ja": {
+     "chrf": 47.2,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:ko": {
+     "chrf": 57.7,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:hi": {
+     "chrf": 70.5,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:sw": {
+     "chrf": 66.4,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:az": {
+     "chrf": 21.2,
+     "cards": [
+      "opus"
+     ]
+    },
+    "one-to-many:es": {
+     "chrf": 58.2,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "one-to-many:ar": {
+     "chrf": 39.6,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "one-to-many:zh": {
+     "chrf": 36.3,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "one-to-many:hi": {
+     "chrf": 77.3,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "one-to-many:sw": {
+     "chrf": 57.8,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "one-to-many:tr": {
+     "chrf": 67.0,
+     "cards": [
+      "opus"
+     ]
+    },
+    "one-to-many:fr": {
+     "chrf": 74.8,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "one-to-many:ru": {
+     "chrf": 54.8,
+     "cards": [
+      "madlad-int8"
+     ]
+    }
+   },
+   "error_sample": null
+  },
+  {
+   "phase": "ram",
+   "ram_gb": 12,
+   "threads": null,
+   "device": "cpu",
+   "gpu_layers": null,
+   "budget_mb": 10240,
+   "cap": "workingset",
+   "ram_used_by_other_programs_gb": 12.1,
+   "sentences": 42,
+   "errors": 0,
+   "first_s": 8.6,
+   "per_sentence_s": 3.13,
+   "total_s": 137.1,
+   "peak_ram_mb": 5053,
+   "peak_vram_mb": null,
+   "chrf_mixed": 61.2,
+   "chrf_one_to_many": 60.7,
+   "chrf_all": 61.0,
+   "detected_ok": "24/26",
+   "cards": [
+    "madlad-int8",
+    "opus"
+   ],
+   "refusals": 0,
+   "per_lang": {
+    "mixed:de": {
+     "chrf": 70.7,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:fr": {
+     "chrf": 72.7,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:es": {
+     "chrf": 65.2,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:ru": {
+     "chrf": 75.3,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:uk": {
+     "chrf": 68.7,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:ar": {
+     "chrf": 65.0,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:fa": {
+     "chrf": 68.6,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:zh": {
+     "chrf": 50.8,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:ja": {
+     "chrf": 47.2,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:ko": {
+     "chrf": 57.7,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:hi": {
+     "chrf": 70.5,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:sw": {
+     "chrf": 66.4,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:az": {
+     "chrf": 21.2,
+     "cards": [
+      "opus"
+     ]
+    },
+    "one-to-many:es": {
+     "chrf": 58.2,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "one-to-many:ar": {
+     "chrf": 39.6,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "one-to-many:zh": {
+     "chrf": 36.3,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "one-to-many:hi": {
+     "chrf": 77.3,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "one-to-many:sw": {
+     "chrf": 57.8,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "one-to-many:tr": {
+     "chrf": 67.0,
+     "cards": [
+      "opus"
+     ]
+    },
+    "one-to-many:fr": {
+     "chrf": 74.8,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "one-to-many:ru": {
+     "chrf": 54.8,
+     "cards": [
+      "madlad-int8"
+     ]
+    }
+   },
+   "error_sample": null
+  },
+  {
+   "phase": "ram",
+   "ram_gb": 14,
+   "threads": null,
+   "device": "cpu",
+   "gpu_layers": null,
+   "budget_mb": 12288,
+   "cap": "workingset",
+   "ram_used_by_other_programs_gb": 12.2,
+   "sentences": 42,
+   "errors": 0,
+   "first_s": 8.7,
+   "per_sentence_s": 3.02,
+   "total_s": 132.4,
+   "peak_ram_mb": 4834,
+   "peak_vram_mb": null,
+   "chrf_mixed": 61.2,
+   "chrf_one_to_many": 60.7,
+   "chrf_all": 61.0,
+   "detected_ok": "24/26",
+   "cards": [
+    "madlad-int8",
+    "opus"
+   ],
+   "refusals": 0,
+   "per_lang": {
+    "mixed:de": {
+     "chrf": 70.7,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:fr": {
+     "chrf": 72.7,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:es": {
+     "chrf": 65.2,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:ru": {
+     "chrf": 75.3,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:uk": {
+     "chrf": 68.7,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:ar": {
+     "chrf": 65.0,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:fa": {
+     "chrf": 68.6,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:zh": {
+     "chrf": 50.8,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:ja": {
+     "chrf": 47.2,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:ko": {
+     "chrf": 57.7,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:hi": {
+     "chrf": 70.5,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:sw": {
+     "chrf": 66.4,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:az": {
+     "chrf": 21.2,
+     "cards": [
+      "opus"
+     ]
+    },
+    "one-to-many:es": {
+     "chrf": 58.2,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "one-to-many:ar": {
+     "chrf": 39.6,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "one-to-many:zh": {
+     "chrf": 36.3,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "one-to-many:hi": {
+     "chrf": 77.3,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "one-to-many:sw": {
+     "chrf": 57.8,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "one-to-many:tr": {
+     "chrf": 67.0,
+     "cards": [
+      "opus"
+     ]
+    },
+    "one-to-many:fr": {
+     "chrf": 74.8,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "one-to-many:ru": {
+     "chrf": 54.8,
+     "cards": [
+      "madlad-int8"
+     ]
+    }
+   },
+   "error_sample": null
+  },
+  {
+   "phase": "ram",
+   "ram_gb": 16,
+   "threads": null,
+   "device": "cpu",
+   "gpu_layers": null,
+   "budget_mb": 14336,
+   "cap": "workingset",
+   "ram_used_by_other_programs_gb": 12.2,
+   "sentences": 42,
+   "errors": 0,
+   "first_s": 8.4,
+   "per_sentence_s": 3.07,
+   "total_s": 134.2,
+   "peak_ram_mb": 5110,
+   "peak_vram_mb": null,
+   "chrf_mixed": 61.2,
+   "chrf_one_to_many": 60.7,
+   "chrf_all": 61.0,
+   "detected_ok": "24/26",
+   "cards": [
+    "madlad-int8",
+    "opus"
+   ],
+   "refusals": 0,
+   "per_lang": {
+    "mixed:de": {
+     "chrf": 70.7,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:fr": {
+     "chrf": 72.7,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:es": {
+     "chrf": 65.2,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:ru": {
+     "chrf": 75.3,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:uk": {
+     "chrf": 68.7,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:ar": {
+     "chrf": 65.0,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:fa": {
+     "chrf": 68.6,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:zh": {
+     "chrf": 50.8,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:ja": {
+     "chrf": 47.2,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:ko": {
+     "chrf": 57.7,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:hi": {
+     "chrf": 70.5,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:sw": {
+     "chrf": 66.4,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:az": {
+     "chrf": 21.2,
+     "cards": [
+      "opus"
+     ]
+    },
+    "one-to-many:es": {
+     "chrf": 58.2,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "one-to-many:ar": {
+     "chrf": 39.6,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "one-to-many:zh": {
+     "chrf": 36.3,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "one-to-many:hi": {
+     "chrf": 77.3,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "one-to-many:sw": {
+     "chrf": 57.8,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "one-to-many:tr": {
+     "chrf": 67.0,
+     "cards": [
+      "opus"
+     ]
+    },
+    "one-to-many:fr": {
+     "chrf": 74.8,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "one-to-many:ru": {
+     "chrf": 54.8,
+     "cards": [
+      "madlad-int8"
+     ]
+    }
+   },
+   "error_sample": null
+  },
+  {
+   "phase": "ram",
+   "ram_gb": 18,
+   "threads": null,
+   "device": "cpu",
+   "gpu_layers": null,
+   "budget_mb": 16384,
+   "cap": "workingset",
+   "ram_used_by_other_programs_gb": 12.2,
+   "sentences": 42,
+   "errors": 0,
+   "first_s": 8.7,
+   "per_sentence_s": 2.97,
+   "total_s": 130.6,
+   "peak_ram_mb": 5044,
+   "peak_vram_mb": null,
+   "chrf_mixed": 61.2,
+   "chrf_one_to_many": 60.7,
+   "chrf_all": 61.0,
+   "detected_ok": "24/26",
+   "cards": [
+    "madlad-int8",
+    "opus"
+   ],
+   "refusals": 0,
+   "per_lang": {
+    "mixed:de": {
+     "chrf": 70.7,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:fr": {
+     "chrf": 72.7,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:es": {
+     "chrf": 65.2,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:ru": {
+     "chrf": 75.3,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:uk": {
+     "chrf": 68.7,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:ar": {
+     "chrf": 65.0,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:fa": {
+     "chrf": 68.6,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:zh": {
+     "chrf": 50.8,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:ja": {
+     "chrf": 47.2,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:ko": {
+     "chrf": 57.7,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:hi": {
+     "chrf": 70.5,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:sw": {
+     "chrf": 66.4,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:az": {
+     "chrf": 21.2,
+     "cards": [
+      "opus"
+     ]
+    },
+    "one-to-many:es": {
+     "chrf": 58.2,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "one-to-many:ar": {
+     "chrf": 39.6,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "one-to-many:zh": {
+     "chrf": 36.3,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "one-to-many:hi": {
+     "chrf": 77.3,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "one-to-many:sw": {
+     "chrf": 57.8,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "one-to-many:tr": {
+     "chrf": 67.0,
+     "cards": [
+      "opus"
+     ]
+    },
+    "one-to-many:fr": {
+     "chrf": 74.8,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "one-to-many:ru": {
+     "chrf": 54.8,
+     "cards": [
+      "madlad-int8"
+     ]
+    }
+   },
+   "error_sample": null
+  },
+  {
+   "phase": "ram",
+   "ram_gb": 20,
+   "threads": null,
+   "device": "cpu",
+   "gpu_layers": null,
+   "budget_mb": 18432,
+   "cap": "workingset",
+   "ram_used_by_other_programs_gb": 12.3,
+   "sentences": 42,
+   "errors": 0,
+   "first_s": 8.3,
+   "per_sentence_s": 2.89,
+   "total_s": 126.7,
+   "peak_ram_mb": 4893,
+   "peak_vram_mb": null,
+   "chrf_mixed": 61.2,
+   "chrf_one_to_many": 60.7,
+   "chrf_all": 61.0,
+   "detected_ok": "24/26",
+   "cards": [
+    "madlad-int8",
+    "opus"
+   ],
+   "refusals": 0,
+   "per_lang": {
+    "mixed:de": {
+     "chrf": 70.7,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:fr": {
+     "chrf": 72.7,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:es": {
+     "chrf": 65.2,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:ru": {
+     "chrf": 75.3,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:uk": {
+     "chrf": 68.7,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:ar": {
+     "chrf": 65.0,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:fa": {
+     "chrf": 68.6,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:zh": {
+     "chrf": 50.8,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:ja": {
+     "chrf": 47.2,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:ko": {
+     "chrf": 57.7,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:hi": {
+     "chrf": 70.5,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:sw": {
+     "chrf": 66.4,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:az": {
+     "chrf": 21.2,
+     "cards": [
+      "opus"
+     ]
+    },
+    "one-to-many:es": {
+     "chrf": 58.2,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "one-to-many:ar": {
+     "chrf": 39.6,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "one-to-many:zh": {
+     "chrf": 36.3,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "one-to-many:hi": {
+     "chrf": 77.3,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "one-to-many:sw": {
+     "chrf": 57.8,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "one-to-many:tr": {
+     "chrf": 67.0,
+     "cards": [
+      "opus"
+     ]
+    },
+    "one-to-many:fr": {
+     "chrf": 74.8,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "one-to-many:ru": {
+     "chrf": 54.8,
+     "cards": [
+      "madlad-int8"
+     ]
+    }
+   },
+   "error_sample": null
+  },
+  {
+   "phase": "ram",
+   "ram_gb": 22,
+   "threads": null,
+   "device": "cpu",
+   "gpu_layers": null,
+   "budget_mb": 20480,
+   "cap": "workingset",
+   "ram_used_by_other_programs_gb": 12.3,
+   "sentences": 42,
+   "errors": 0,
+   "first_s": 8.4,
+   "per_sentence_s": 2.88,
+   "total_s": 126.6,
+   "peak_ram_mb": 4932,
+   "peak_vram_mb": null,
+   "chrf_mixed": 61.2,
+   "chrf_one_to_many": 60.7,
+   "chrf_all": 61.0,
+   "detected_ok": "24/26",
+   "cards": [
+    "madlad-int8",
+    "opus"
+   ],
+   "refusals": 0,
+   "per_lang": {
+    "mixed:de": {
+     "chrf": 70.7,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:fr": {
+     "chrf": 72.7,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:es": {
+     "chrf": 65.2,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:ru": {
+     "chrf": 75.3,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:uk": {
+     "chrf": 68.7,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:ar": {
+     "chrf": 65.0,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:fa": {
+     "chrf": 68.6,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:zh": {
+     "chrf": 50.8,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:ja": {
+     "chrf": 47.2,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:ko": {
+     "chrf": 57.7,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:hi": {
+     "chrf": 70.5,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:sw": {
+     "chrf": 66.4,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:az": {
+     "chrf": 21.2,
+     "cards": [
+      "opus"
+     ]
+    },
+    "one-to-many:es": {
+     "chrf": 58.2,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "one-to-many:ar": {
+     "chrf": 39.6,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "one-to-many:zh": {
+     "chrf": 36.3,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "one-to-many:hi": {
+     "chrf": 77.3,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "one-to-many:sw": {
+     "chrf": 57.8,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "one-to-many:tr": {
+     "chrf": 67.0,
+     "cards": [
+      "opus"
+     ]
+    },
+    "one-to-many:fr": {
+     "chrf": 74.8,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "one-to-many:ru": {
+     "chrf": 54.8,
+     "cards": [
+      "madlad-int8"
+     ]
+    }
+   },
+   "error_sample": null
+  },
+  {
+   "phase": "ram",
+   "ram_gb": 24,
+   "threads": null,
+   "device": "cpu",
+   "gpu_layers": null,
+   "budget_mb": 22528,
+   "cap": "workingset",
+   "ram_used_by_other_programs_gb": 12.2,
+   "sentences": 42,
+   "errors": 0,
+   "first_s": 8.5,
+   "per_sentence_s": 2.98,
+   "total_s": 130.6,
+   "peak_ram_mb": 4698,
+   "peak_vram_mb": null,
+   "chrf_mixed": 61.2,
+   "chrf_one_to_many": 60.7,
+   "chrf_all": 61.0,
+   "detected_ok": "24/26",
+   "cards": [
+    "madlad-int8",
+    "opus"
+   ],
+   "refusals": 0,
+   "per_lang": {
+    "mixed:de": {
+     "chrf": 70.7,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:fr": {
+     "chrf": 72.7,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:es": {
+     "chrf": 65.2,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:ru": {
+     "chrf": 75.3,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:uk": {
+     "chrf": 68.7,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:ar": {
+     "chrf": 65.0,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:fa": {
+     "chrf": 68.6,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:zh": {
+     "chrf": 50.8,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:ja": {
+     "chrf": 47.2,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:ko": {
+     "chrf": 57.7,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:hi": {
+     "chrf": 70.5,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:sw": {
+     "chrf": 66.4,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:az": {
+     "chrf": 21.2,
+     "cards": [
+      "opus"
+     ]
+    },
+    "one-to-many:es": {
+     "chrf": 58.2,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "one-to-many:ar": {
+     "chrf": 39.6,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "one-to-many:zh": {
+     "chrf": 36.3,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "one-to-many:hi": {
+     "chrf": 77.3,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "one-to-many:sw": {
+     "chrf": 57.8,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "one-to-many:tr": {
+     "chrf": 67.0,
+     "cards": [
+      "opus"
+     ]
+    },
+    "one-to-many:fr": {
+     "chrf": 74.8,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "one-to-many:ru": {
+     "chrf": 54.8,
+     "cards": [
+      "madlad-int8"
+     ]
+    }
+   },
+   "error_sample": null
+  },
+  {
+   "phase": "ram",
+   "ram_gb": 26,
+   "threads": null,
+   "device": "cpu",
+   "gpu_layers": null,
+   "budget_mb": 24576,
+   "cap": "workingset",
+   "ram_used_by_other_programs_gb": 11.7,
+   "sentences": 42,
+   "errors": 0,
+   "first_s": 8.8,
+   "per_sentence_s": 3.17,
+   "total_s": 138.8,
+   "peak_ram_mb": 4728,
+   "peak_vram_mb": null,
+   "chrf_mixed": 61.2,
+   "chrf_one_to_many": 60.7,
+   "chrf_all": 61.0,
+   "detected_ok": "24/26",
+   "cards": [
+    "madlad-int8",
+    "opus"
+   ],
+   "refusals": 0,
+   "per_lang": {
+    "mixed:de": {
+     "chrf": 70.7,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:fr": {
+     "chrf": 72.7,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:es": {
+     "chrf": 65.2,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:ru": {
+     "chrf": 75.3,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:uk": {
+     "chrf": 68.7,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:ar": {
+     "chrf": 65.0,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:fa": {
+     "chrf": 68.6,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:zh": {
+     "chrf": 50.8,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:ja": {
+     "chrf": 47.2,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:ko": {
+     "chrf": 57.7,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:hi": {
+     "chrf": 70.5,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:sw": {
+     "chrf": 66.4,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:az": {
+     "chrf": 21.2,
+     "cards": [
+      "opus"
+     ]
+    },
+    "one-to-many:es": {
+     "chrf": 58.2,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "one-to-many:ar": {
+     "chrf": 39.6,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "one-to-many:zh": {
+     "chrf": 36.3,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "one-to-many:hi": {
+     "chrf": 77.3,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "one-to-many:sw": {
+     "chrf": 57.8,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "one-to-many:tr": {
+     "chrf": 67.0,
+     "cards": [
+      "opus"
+     ]
+    },
+    "one-to-many:fr": {
+     "chrf": 74.8,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "one-to-many:ru": {
+     "chrf": 54.8,
+     "cards": [
+      "madlad-int8"
+     ]
+    }
+   },
+   "error_sample": null
+  },
+  {
+   "phase": "ram",
+   "ram_gb": 28,
+   "threads": null,
+   "device": "cpu",
+   "gpu_layers": null,
+   "budget_mb": 26624,
+   "cap": "workingset",
+   "ram_used_by_other_programs_gb": 12.2,
+   "sentences": 42,
+   "errors": 0,
+   "first_s": 8.6,
+   "per_sentence_s": 3.2,
+   "total_s": 139.8,
+   "peak_ram_mb": 4740,
+   "peak_vram_mb": null,
+   "chrf_mixed": 61.2,
+   "chrf_one_to_many": 60.7,
+   "chrf_all": 61.0,
+   "detected_ok": "24/26",
+   "cards": [
+    "madlad-int8",
+    "opus"
+   ],
+   "refusals": 0,
+   "per_lang": {
+    "mixed:de": {
+     "chrf": 70.7,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:fr": {
+     "chrf": 72.7,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:es": {
+     "chrf": 65.2,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:ru": {
+     "chrf": 75.3,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:uk": {
+     "chrf": 68.7,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:ar": {
+     "chrf": 65.0,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:fa": {
+     "chrf": 68.6,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:zh": {
+     "chrf": 50.8,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:ja": {
+     "chrf": 47.2,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:ko": {
+     "chrf": 57.7,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:hi": {
+     "chrf": 70.5,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:sw": {
+     "chrf": 66.4,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:az": {
+     "chrf": 21.2,
+     "cards": [
+      "opus"
+     ]
+    },
+    "one-to-many:es": {
+     "chrf": 58.2,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "one-to-many:ar": {
+     "chrf": 39.6,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "one-to-many:zh": {
+     "chrf": 36.3,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "one-to-many:hi": {
+     "chrf": 77.3,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "one-to-many:sw": {
+     "chrf": 57.8,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "one-to-many:tr": {
+     "chrf": 67.0,
+     "cards": [
+      "opus"
+     ]
+    },
+    "one-to-many:fr": {
+     "chrf": 74.8,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "one-to-many:ru": {
+     "chrf": 54.8,
+     "cards": [
+      "madlad-int8"
+     ]
+    }
+   },
+   "error_sample": null
+  },
+  {
+   "phase": "ram",
+   "ram_gb": 30,
+   "threads": null,
+   "device": "cpu",
+   "gpu_layers": null,
+   "budget_mb": 28672,
+   "cap": "workingset",
+   "ram_used_by_other_programs_gb": 12.4,
+   "sentences": 42,
+   "errors": 0,
+   "first_s": 8.8,
+   "per_sentence_s": 3.16,
+   "total_s": 138.3,
+   "peak_ram_mb": 5061,
+   "peak_vram_mb": null,
+   "chrf_mixed": 61.2,
+   "chrf_one_to_many": 60.7,
+   "chrf_all": 61.0,
+   "detected_ok": "24/26",
+   "cards": [
+    "madlad-int8",
+    "opus"
+   ],
+   "refusals": 0,
+   "per_lang": {
+    "mixed:de": {
+     "chrf": 70.7,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:fr": {
+     "chrf": 72.7,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:es": {
+     "chrf": 65.2,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:ru": {
+     "chrf": 75.3,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:uk": {
+     "chrf": 68.7,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:ar": {
+     "chrf": 65.0,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:fa": {
+     "chrf": 68.6,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:zh": {
+     "chrf": 50.8,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:ja": {
+     "chrf": 47.2,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:ko": {
+     "chrf": 57.7,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:hi": {
+     "chrf": 70.5,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:sw": {
+     "chrf": 66.4,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:az": {
+     "chrf": 21.2,
+     "cards": [
+      "opus"
+     ]
+    },
+    "one-to-many:es": {
+     "chrf": 58.2,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "one-to-many:ar": {
+     "chrf": 39.6,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "one-to-many:zh": {
+     "chrf": 36.3,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "one-to-many:hi": {
+     "chrf": 77.3,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "one-to-many:sw": {
+     "chrf": 57.8,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "one-to-many:tr": {
+     "chrf": 67.0,
+     "cards": [
+      "opus"
+     ]
+    },
+    "one-to-many:fr": {
+     "chrf": 74.8,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "one-to-many:ru": {
+     "chrf": 54.8,
+     "cards": [
+      "madlad-int8"
+     ]
+    }
+   },
+   "error_sample": null
+  },
+  {
+   "phase": "threads",
+   "ram_gb": null,
+   "threads": 1,
+   "device": "cpu",
+   "gpu_layers": null,
+   "cap": "none",
+   "ram_used_by_other_programs_gb": 12.5,
+   "sentences": 42,
+   "errors": 0,
+   "first_s": 14.3,
+   "per_sentence_s": 7.25,
+   "total_s": 311.6,
+   "peak_ram_mb": 5121,
+   "peak_vram_mb": null,
+   "chrf_mixed": 61.6,
+   "chrf_one_to_many": 60.7,
+   "chrf_all": 61.2,
+   "detected_ok": "24/26",
+   "cards": [
+    "madlad-int8",
+    "opus"
+   ],
+   "refusals": 0,
+   "per_lang": {
+    "mixed:de": {
+     "chrf": 70.7,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:fr": {
+     "chrf": 72.7,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:es": {
+     "chrf": 65.2,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:ru": {
+     "chrf": 75.3,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:uk": {
+     "chrf": 68.7,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:ar": {
+     "chrf": 65.0,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:fa": {
+     "chrf": 68.6,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:zh": {
+     "chrf": 50.8,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:ja": {
+     "chrf": 47.2,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:ko": {
+     "chrf": 61.1,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:hi": {
+     "chrf": 70.5,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:sw": {
+     "chrf": 66.4,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:az": {
+     "chrf": 21.2,
+     "cards": [
+      "opus"
+     ]
+    },
+    "one-to-many:es": {
+     "chrf": 58.2,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "one-to-many:ar": {
+     "chrf": 39.6,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "one-to-many:zh": {
+     "chrf": 36.3,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "one-to-many:hi": {
+     "chrf": 77.3,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "one-to-many:sw": {
+     "chrf": 57.8,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "one-to-many:tr": {
+     "chrf": 67.0,
+     "cards": [
+      "opus"
+     ]
+    },
+    "one-to-many:fr": {
+     "chrf": 74.8,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "one-to-many:ru": {
+     "chrf": 54.8,
+     "cards": [
+      "madlad-int8"
+     ]
+    }
+   },
+   "error_sample": null
+  },
+  {
+   "phase": "threads",
+   "ram_gb": null,
+   "threads": 2,
+   "device": "cpu",
+   "gpu_layers": null,
+   "cap": "none",
+   "ram_used_by_other_programs_gb": 23.8,
+   "sentences": 42,
+   "errors": 0,
+   "first_s": 15.4,
+   "per_sentence_s": 7.01,
+   "total_s": 302.9,
+   "peak_ram_mb": 5424,
+   "peak_vram_mb": null,
+   "chrf_mixed": 61.6,
+   "chrf_one_to_many": 60.7,
+   "chrf_all": 61.2,
+   "detected_ok": "24/26",
+   "cards": [
+    "madlad-int8",
+    "opus"
+   ],
+   "refusals": 0,
+   "per_lang": {
+    "mixed:de": {
+     "chrf": 70.7,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:fr": {
+     "chrf": 72.7,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:es": {
+     "chrf": 65.2,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:ru": {
+     "chrf": 75.3,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:uk": {
+     "chrf": 68.7,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:ar": {
+     "chrf": 65.0,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:fa": {
+     "chrf": 68.6,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:zh": {
+     "chrf": 50.8,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:ja": {
+     "chrf": 47.2,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:ko": {
+     "chrf": 61.1,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:hi": {
+     "chrf": 70.5,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:sw": {
+     "chrf": 66.4,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:az": {
+     "chrf": 21.2,
+     "cards": [
+      "opus"
+     ]
+    },
+    "one-to-many:es": {
+     "chrf": 58.2,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "one-to-many:ar": {
+     "chrf": 39.6,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "one-to-many:zh": {
+     "chrf": 36.3,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "one-to-many:hi": {
+     "chrf": 77.3,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "one-to-many:sw": {
+     "chrf": 57.8,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "one-to-many:tr": {
+     "chrf": 67.0,
+     "cards": [
+      "opus"
+     ]
+    },
+    "one-to-many:fr": {
+     "chrf": 74.8,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "one-to-many:ru": {
+     "chrf": 54.8,
+     "cards": [
+      "madlad-int8"
+     ]
+    }
+   },
+   "error_sample": null
+  },
+  {
+   "phase": "threads",
+   "ram_gb": null,
+   "threads": 4,
+   "device": "cpu",
+   "gpu_layers": null,
+   "cap": "none",
+   "ram_used_by_other_programs_gb": 23.0,
+   "sentences": 42,
+   "errors": 0,
+   "first_s": 14.3,
+   "per_sentence_s": 5.78,
+   "total_s": 251.2,
+   "peak_ram_mb": 5413,
+   "peak_vram_mb": null,
+   "chrf_mixed": 61.6,
+   "chrf_one_to_many": 60.7,
+   "chrf_all": 61.2,
+   "detected_ok": "24/26",
+   "cards": [
+    "madlad-int8",
+    "opus"
+   ],
+   "refusals": 0,
+   "per_lang": {
+    "mixed:de": {
+     "chrf": 70.7,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:fr": {
+     "chrf": 72.7,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:es": {
+     "chrf": 65.2,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:ru": {
+     "chrf": 75.3,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:uk": {
+     "chrf": 68.7,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:ar": {
+     "chrf": 65.0,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:fa": {
+     "chrf": 68.6,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:zh": {
+     "chrf": 50.8,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:ja": {
+     "chrf": 47.2,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:ko": {
+     "chrf": 61.1,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:hi": {
+     "chrf": 70.5,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:sw": {
+     "chrf": 66.4,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:az": {
+     "chrf": 21.2,
+     "cards": [
+      "opus"
+     ]
+    },
+    "one-to-many:es": {
+     "chrf": 58.2,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "one-to-many:ar": {
+     "chrf": 39.6,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "one-to-many:zh": {
+     "chrf": 36.3,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "one-to-many:hi": {
+     "chrf": 77.3,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "one-to-many:sw": {
+     "chrf": 57.8,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "one-to-many:tr": {
+     "chrf": 67.0,
+     "cards": [
+      "opus"
+     ]
+    },
+    "one-to-many:fr": {
+     "chrf": 74.8,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "one-to-many:ru": {
+     "chrf": 54.8,
+     "cards": [
+      "madlad-int8"
+     ]
+    }
+   },
+   "error_sample": null
+  },
+  {
+   "phase": "threads",
+   "ram_gb": null,
+   "threads": 8,
+   "device": "cpu",
+   "gpu_layers": null,
+   "cap": "none",
+   "ram_used_by_other_programs_gb": 22.2,
+   "sentences": 42,
+   "errors": 0,
+   "first_s": 13.3,
+   "per_sentence_s": 4.81,
+   "total_s": 210.7,
+   "peak_ram_mb": 5122,
+   "peak_vram_mb": null,
+   "chrf_mixed": 61.6,
+   "chrf_one_to_many": 60.7,
+   "chrf_all": 61.2,
+   "detected_ok": "24/26",
+   "cards": [
+    "madlad-int8",
+    "opus"
+   ],
+   "refusals": 0,
+   "per_lang": {
+    "mixed:de": {
+     "chrf": 70.7,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:fr": {
+     "chrf": 72.7,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:es": {
+     "chrf": 65.2,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:ru": {
+     "chrf": 75.3,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:uk": {
+     "chrf": 68.7,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:ar": {
+     "chrf": 65.0,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:fa": {
+     "chrf": 68.6,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:zh": {
+     "chrf": 50.8,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:ja": {
+     "chrf": 47.2,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:ko": {
+     "chrf": 61.1,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:hi": {
+     "chrf": 70.5,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:sw": {
+     "chrf": 66.4,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:az": {
+     "chrf": 21.2,
+     "cards": [
+      "opus"
+     ]
+    },
+    "one-to-many:es": {
+     "chrf": 58.2,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "one-to-many:ar": {
+     "chrf": 39.6,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "one-to-many:zh": {
+     "chrf": 36.3,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "one-to-many:hi": {
+     "chrf": 77.3,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "one-to-many:sw": {
+     "chrf": 57.8,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "one-to-many:tr": {
+     "chrf": 67.0,
+     "cards": [
+      "opus"
+     ]
+    },
+    "one-to-many:fr": {
+     "chrf": 74.8,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "one-to-many:ru": {
+     "chrf": 54.8,
+     "cards": [
+      "madlad-int8"
+     ]
+    }
+   },
+   "error_sample": null
+  },
+  {
+   "phase": "threads",
+   "ram_gb": null,
+   "threads": 16,
+   "device": "cpu",
+   "gpu_layers": null,
+   "cap": "none",
+   "ram_used_by_other_programs_gb": 22.5,
+   "sentences": 42,
+   "errors": 0,
+   "first_s": 10.4,
+   "per_sentence_s": 4.02,
+   "total_s": 175.2,
+   "peak_ram_mb": 5045,
+   "peak_vram_mb": null,
+   "chrf_mixed": 61.6,
+   "chrf_one_to_many": 60.7,
+   "chrf_all": 61.2,
+   "detected_ok": "24/26",
+   "cards": [
+    "madlad-int8",
+    "opus"
+   ],
+   "refusals": 0,
+   "per_lang": {
+    "mixed:de": {
+     "chrf": 70.7,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:fr": {
+     "chrf": 72.7,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:es": {
+     "chrf": 65.2,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:ru": {
+     "chrf": 75.3,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:uk": {
+     "chrf": 68.7,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:ar": {
+     "chrf": 65.0,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:fa": {
+     "chrf": 68.6,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:zh": {
+     "chrf": 50.8,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:ja": {
+     "chrf": 47.2,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:ko": {
+     "chrf": 61.1,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:hi": {
+     "chrf": 70.5,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:sw": {
+     "chrf": 66.4,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:az": {
+     "chrf": 21.2,
+     "cards": [
+      "opus"
+     ]
+    },
+    "one-to-many:es": {
+     "chrf": 58.2,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "one-to-many:ar": {
+     "chrf": 39.6,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "one-to-many:zh": {
+     "chrf": 36.3,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "one-to-many:hi": {
+     "chrf": 77.3,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "one-to-many:sw": {
+     "chrf": 57.8,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "one-to-many:tr": {
+     "chrf": 67.0,
+     "cards": [
+      "opus"
+     ]
+    },
+    "one-to-many:fr": {
+     "chrf": 74.8,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "one-to-many:ru": {
+     "chrf": 54.8,
+     "cards": [
+      "madlad-int8"
+     ]
+    }
+   },
+   "error_sample": null
+  },
+  {
+   "phase": "threads",
+   "ram_gb": null,
+   "threads": 20,
+   "device": "cpu",
+   "gpu_layers": null,
+   "cap": "none",
+   "ram_used_by_other_programs_gb": 21.6,
+   "sentences": 42,
+   "errors": 0,
+   "first_s": 12.6,
+   "per_sentence_s": 4.5,
+   "total_s": 197.2,
+   "peak_ram_mb": 5265,
+   "peak_vram_mb": null,
+   "chrf_mixed": 61.5,
+   "chrf_one_to_many": 60.7,
+   "chrf_all": 61.2,
+   "detected_ok": "24/26",
+   "cards": [
+    "madlad-int8",
+    "opus"
+   ],
+   "refusals": 0,
+   "per_lang": {
+    "mixed:de": {
+     "chrf": 70.7,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:fr": {
+     "chrf": 72.7,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:es": {
+     "chrf": 65.2,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:ru": {
+     "chrf": 75.3,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:uk": {
+     "chrf": 68.7,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:ar": {
+     "chrf": 65.0,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:fa": {
+     "chrf": 68.6,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:zh": {
+     "chrf": 50.8,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:ja": {
+     "chrf": 47.2,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:ko": {
+     "chrf": 60.8,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:hi": {
+     "chrf": 70.5,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:sw": {
+     "chrf": 66.4,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "mixed:az": {
+     "chrf": 21.2,
+     "cards": [
+      "opus"
+     ]
+    },
+    "one-to-many:es": {
+     "chrf": 58.2,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "one-to-many:ar": {
+     "chrf": 39.6,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "one-to-many:zh": {
+     "chrf": 36.3,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "one-to-many:hi": {
+     "chrf": 77.3,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "one-to-many:sw": {
+     "chrf": 57.8,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "one-to-many:tr": {
+     "chrf": 67.0,
+     "cards": [
+      "opus"
+     ]
+    },
+    "one-to-many:fr": {
+     "chrf": 74.8,
+     "cards": [
+      "madlad-int8"
+     ]
+    },
+    "one-to-many:ru": {
+     "chrf": 54.8,
+     "cards": [
+      "madlad-int8"
+     ]
+    }
+   },
+   "error_sample": null
+  }
+ ]
+}
