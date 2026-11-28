@@ -138,6 +138,21 @@ Run them yourself: `python scripts/golden.py tests/golden/v2/tr-en.tsv` and `pyt
 **Built-in idiom memory** (🔬, `GLYPHBRIDGE_IDIOMS=1`): 40 common Turkish↔English proverbs and idioms (folk sayings, both directions), used before any model; your own memory files override them.
 
 
+### Conversation mode and voices
+
+`glyphbridge talk tr ar` puts two people on one device: speak in either language and pause; the turn is written down (Whisper), translated into the other language and read aloud. The spoken language is detected per turn; when the detector is unsure, people are assumed to take turns.
+
+The voice is the most natural one installed for that language:
+
+| Order | Voices | Languages | Sound | License |
+|---|---|---|---|---|
+| 1 | Piper (`pip install piper-tts`, run as its own program) | about 60 | natural | engine GPL-3.0; each voice has its own license |
+| 2 | Meta MMS-TTS | 1,100+ | clear, less natural | CC-BY-NC-4.0 (non-commercial) |
+| 3 | Windows voices | the installed ones | | Windows |
+| 4 | espeak-ng | 100+ | robotic | GPL-3.0 |
+
+`glyphbridge voices install <lang>` downloads the best voice there is (Piper ~60 MB, MMS ~145 MB). Not covered yet (no usable open voice found): Pashto, Sorani Kurdish (only an unvetted pickle model), Syriac, Sudanese Arabic. Extinct languages (Sumerian, Hittite, Gothic) have no speakers and no recordings, so no voice can be trained; they stay on the text and inscription side.
+
 ### Emotion module: keep the tone
 
 The `emotion` card reads the tone of the source and of every translation (positive, neutral or negative). If a clearly positive sentence comes back clearly negative, or the other way round, the translation is flagged (`tone changed: positive -> negative`) and the next card is tried. Results carry the source tone in `tone`. It is a card like the others: `glyphbridge cards install emotion`, about 0.8 GB RAM, loaded only while checking; `GLYPHBRIDGE_EMOTION=0` turns it off.
@@ -242,6 +257,8 @@ glyphbridge translate --file report.docx --to en                 # -> report.en.
 glyphbridge translate --file photo.jpg --from tr --to en          # OCR -> photo.en.txt
 glyphbridge translate --file talk.mp3 --to en --speak            # speech -> talk.en.txt + talk.en.wav
 glyphbridge listen --from tr --to en                              # live microphone translation
+glyphbridge talk tr ar                                            # two people, two languages, each turn spoken
+glyphbridge voices install tr ar yo                               # natural voices: Piper, else Meta MMS (1,100+ languages)
 glyphbridge languages
 ```
 

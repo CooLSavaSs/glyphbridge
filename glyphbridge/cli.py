@@ -6,6 +6,7 @@
     glyphbridge translate --file photo.jpg --from tr --to en  # OCR, -> photo.en.txt
     glyphbridge translate --file talk.mp3 --to en --speak     # speech -> talk.en.txt + talk.en.wav
     glyphbridge listen --from tr --to en                      # live microphone translation
+    glyphbridge talk tr ar                                    # two people, two languages, spoken
     echo "Hola" | glyphbridge translate --to en --json
     glyphbridge serve --port 8080 --api-key "$GLYPHBRIDGE_API_KEY"
     glyphbridge mcp
@@ -209,6 +210,37 @@ def _cmd_listen(args: argparse.Namespace) -> int:
     return 0
 
 
+def _cmd_talk(args: argparse.Namespace) -> int:
+    from .speech import converse
+    print(f"Conversation {args.a} <-> {args.b}: speak in either language, pause to end a turn. "
+          "Ctrl+C to stop.", file=sys.stderr)
+    try:
+        converse(args.a, args.b, voice=not args.no_voice)
+    except KeyboardInterrupt:
+        pass
+    except (RuntimeError, TranslationError) as exc:
+        print(f"error: {exc}", file=sys.stderr)
+        return 1
+    return 0
+
+
+def _cmd_voices(args: argparse.Namespace) -> int:
+    from . import speech
+    if args.action == "install":
+        for lang in args.langs:
+            try:
+                print(f"\u2713 {lang}: {speech.install_voice(lang)}")
+            except Exception as exc:  # noqa: BLE001
+                print(f"error: {lang}: {exc}", file=sys.stderr)
+                return 1
+        return 0
+    have = sorted(n[:-5] for n in os.listdir(speech.VOICES_DIR)) if os.path.isdir(speech.VOICES_DIR) else []
+    have = [n for n in have if not n.endswith(".onnx")]
+    print("Natural voices (Piper): " + (", ".join(have) if have else "none yet") +
+          "\nInstall: glyphbridge voices install tr ar en   (about 60 MB each; needs: pip install piper-tts)")
+    return 0
+
+
 def _cmd_languages(args: argparse.Namespace) -> int:
     if not getattr(args, "all", False):
         for code, name in SUPPORTED_LANGUAGES.items():
@@ -293,6 +325,17 @@ def build_parser() -> argparse.ArgumentParser:
     li.add_argument("--to", "-t", required=True, help="Target language code")
     li.add_argument("--seconds", type=float, default=5.0, help="Length of each recorded chunk")
     li.set_defaults(func=_cmd_listen)
+
+    tk = sub.add_parser("talk", help="Two-way spoken conversation: each turn is translated and spoken")
+    tk.add_argument("a", help="One person's language, e.g. tr")
+    tk.add_argument("b", help="The other person's language, e.g. ar")
+    tk.add_argument("--no-voice", action="store_true", help="Show the translations as text only")
+    tk.set_defaults(func=_cmd_talk)
+
+    vo = sub.add_parser("voices", help="Natural voices for speech output (Piper): list or install")
+    vo.add_argument("action", nargs="?", choices=["list", "install"])
+    vo.add_argument("langs", nargs="*", help="Language codes, e.g. tr ar en")
+    vo.set_defaults(func=_cmd_voices)
 
     c = sub.add_parser("cards", help="List, install, verify or remove model cards")
     c.add_argument("action", nargs="?", choices=["list", "install", "remove", "verify"])

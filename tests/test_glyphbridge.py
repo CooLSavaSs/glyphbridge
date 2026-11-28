@@ -1580,3 +1580,60 @@ def test_llama_cpu_autofix_leaves_other_errors_alone(monkeypatch):
     monkeypatch.setattr(L, "probe", fake_probe)
     monkeypatch.setattr(L, "download", lambda b: (_ for _ in ()).throw(AssertionError("no download")))
     assert L.fix("card.gguf", say=lambda *_: None) is False
+
+
+def test_talk_translates_each_turn_into_the_other_language(monkeypatch):
+    from glyphbridge import speech, lid
+    said = {"t1.wav": "Merhaba, nasılsınız?", "t2.wav": "مرحبا، أنا بخير", "t3.wav": "Teşekkürler."}
+    langs = {"Merhaba, nasılsınız?": "tr", "مرحبا، أنا بخير": "ar", "Teşekkürler.": None}
+    monkeypatch.setattr(speech, "transcribe", lambda path, source="auto": said[path])
+    monkeypatch.setattr(lid, "detect", lambda text: langs[text])
+    asked = []
+
+    class E:
+        def translate_batch(self, texts, target, source):
+            asked.append((source, target))
+            return [engine_mod.TranslationResult(f"<{target}>{texts[0]}", source, target, 0.9, "fake")]
+    monkeypatch.setattr(speech, "get_engine", lambda: E())
+    spoken = []
+    monkeypatch.setattr(speech, "speak", lambda text, lang, out: spoken.append(lang) or out)
+    monkeypatch.setattr(speech, "play", lambda wav: None)
+    lines = []
+    n = speech.converse("tr", "ar", turns=iter(["t1.wav", None, "t2.wav", "t3.wav"]), emit=lines.append)
+    # undetected third turn: the other person than last time (ar spoke last -> tr)
+    assert n == 3 and asked == [("tr", "ar"), ("ar", "tr"), ("tr", "ar")]
+    assert spoken == ["ar", "tr", "ar"]
+    assert lines[0] == "[tr] Merhaba, nasılsınız?\n[ar] <ar>Merhaba, nasılsınız?"
+
+
+def test_talk_without_a_voice_falls_back_to_text(monkeypatch):
+    from glyphbridge import speech, lid
+    monkeypatch.setattr(speech, "transcribe", lambda path, source="auto": "Hello there, how are you today?")
+    monkeypatch.setattr(lid, "detect", lambda text: "en")
+
+    class E:
+        def translate_batch(self, texts, target, source):
+            return [engine_mod.TranslationResult("Merhaba", source, target, 0.9, "fake")]
+    monkeypatch.setattr(speech, "get_engine", lambda: E())
+    def no_voice(text, lang, out):
+        raise RuntimeError("no voice for 'tr'")
+    monkeypatch.setattr(speech, "speak", no_voice)
+    lines = []
+    assert speech.converse("en", "tr", turns=iter(["a.wav", "b.wav"]), emit=lines.append) == 2
+    assert sum("no speech for tr" in x for x in lines) == 1  # said once, then text only
+
+
+def test_voice_choice_prefers_piper_then_mms(monkeypatch, tmp_path):
+    from glyphbridge import speech
+    for n in ("tr_TR-dfki-medium.onnx", "tr_TR-x-low.onnx", "en_US-a-high.onnx"):
+        (tmp_path / n).write_bytes(b"x")
+        (tmp_path / (n + ".json")).write_text("{}")
+    monkeypatch.setattr(speech, "VOICES_DIR", str(tmp_path))
+    assert speech.piper_voice("tr").endswith("tr_TR-dfki-medium.onnx")
+    assert speech.piper_voice("ar") is None
+    assert speech.iso3_codes("ar") == ["arb", "ara"] and speech.iso3_codes("quz") == ["quz"]
+    tried = []
+    monkeypatch.setattr(speech, "install_mms_voice", lambda lang: tried.append(lang) or "facebook/mms-tts-yor")
+    catalog = {"tr_TR-dfki-medium": {"language": {"family": "tr"}, "quality": "medium", "files": {}}}
+    assert speech.install_voice("tr", catalog=catalog) == "tr_TR-dfki-medium"
+    assert speech.install_voice("yo", catalog=catalog) == "facebook/mms-tts-yor" and tried == ["yo"]
