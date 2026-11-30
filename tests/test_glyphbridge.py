@@ -585,6 +585,19 @@ def test_madlad_int8_calls_ctranslate2_with_valid_arguments():
     assert text == "Hello" and 0 < p <= 1
 
 
+def test_madlad_int8_stays_on_cpu_on_rtx50(monkeypatch):
+    from glyphbridge import backends
+    monkeypatch.delenv("GLYPHBRIDGE_CT2_DEVICE", raising=False)
+    monkeypatch.setattr(backends, "_gpu_compute_major", lambda: 12)
+    assert backends.MadladInt8Backend(backends.ModelCache(budget_mb=1), device="cuda").device == "cpu"
+    monkeypatch.setattr(backends, "_gpu_compute_major", lambda: 8)
+    assert backends.MadladInt8Backend(backends.ModelCache(budget_mb=1), device="cuda").device == "cuda"
+    assert backends.MadladInt8Backend(backends.ModelCache(budget_mb=1), device="cpu").device == "cpu"
+    monkeypatch.setenv("GLYPHBRIDGE_CT2_DEVICE", "cuda")
+    monkeypatch.setattr(backends, "_gpu_compute_major", lambda: 12)
+    assert backends.MadladInt8Backend(backends.ModelCache(budget_mb=1), device="cuda").device == "cuda"
+
+
 def test_consistency_accepts_exonyms_and_accents_but_catches_dropped_names():
     from glyphbridge.checker import consistency
     # False alarms seen in the golden-v1 CI run.
@@ -1494,6 +1507,8 @@ def test_hardware_settings_device_threads_gpu_layers(monkeypatch):
     monkeypatch.setenv("GLYPHBRIDGE_THREADS", "2")
     monkeypatch.setenv("GLYPHBRIDGE_GPU_LAYERS", "16")
     assert backends.device() == "cuda" and backends.cpu_threads(3) == 2 and backends.gpu_layers("cuda") == 16
+    monkeypatch.delenv("GLYPHBRIDGE_CT2_DEVICE", raising=False)
+    monkeypatch.setattr(backends, "_gpu_compute_major", lambda: 8)  # not an RTX 50 (see ct2_device)
     assert all(b.device == "cuda" for b in backends.default_backends())
 
 

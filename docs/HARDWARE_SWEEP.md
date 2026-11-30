@@ -137,6 +137,17 @@ Python, try once to build: set `CMAKE_ARGS=-DGGML_CUDA=on` and run the llama-cpp
 again (needs the CUDA toolkit and a C++ compiler). If the GPU still does not work after that,
 do not spend longer on it: skip to step 6 and describe the error in the pull request.
 
+> **Note — RTX 50 cards (Blackwell, `nvidia-smi --query-gpu=compute_cap` prints 12.x).**
+> These cards are newer than the CUDA 12.4 builds above:
+> - torch: use the `cu128` index instead of `cu124` (cu124 has no Blackwell support).
+> - llama-cpp-python has no CUDA wheel for the pinned version; use the official llama.cpp
+>   release of the same build (`win-cuda-12.4-x64` + its `cudart` zip from
+>   github.com/ggml-org/llama.cpp) through `GLYPHBRIDGE_LLAMA_LIB`, as in the README
+>   section "Older CPUs". The GGUF cards then run on the GPU.
+> - CTranslate2 4.9 cannot run madlad-int8 on these cards (it fails or translates garbage),
+>   so glyphbridge keeps that one card on the CPU there automatically; the other cards use
+>   the GPU. This is expected, not an error: mention it in the pull request.
+
 Then, in the background (same output folder; the CPU rows stay):
 
 ```bash
