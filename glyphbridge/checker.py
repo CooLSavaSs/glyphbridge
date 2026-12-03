@@ -143,14 +143,54 @@ dezember
 """.split())
 
 
+# Sentence ends in many scripts: Latin, Amharic (።), CJK (。！？), Arabic (؟), Devanagari (।).
+_SENT_END = r"(?<=[.!?\u1362\u3002\uff01\uff1f\u061f\u0964])\s*"
+_LOOP_ITEM = re.compile(r"([^\s,،、;.!?]+(?:\s+[^\s,،、;.!?]+){0,2})(?:\s*[,،、]\s*\1){2,}", re.IGNORECASE)
+
+
+def _norm(part: str) -> str:
+    return " ".join(re.sub(r"[^\w\s]", " ", part.lower()).split())
+
+
+def _sentences(text: str) -> List[str]:
+    return [p for p in re.split(_SENT_END, text) if p.strip()]
+
+
 def _repeated(source: str, translation: str) -> str:
     """A sentence the model wrote twice although the source has it once."""
-    parts = [p.strip().lower() for p in re.split(r"(?<=[.!?])\s+", translation) if p.strip()]
-    src = source.lower()
+    parts = [_norm(p) for p in _sentences(translation)]
+    src = _norm(source)
     for i, p in enumerate(parts):
-        if len(p.split()) >= 3 and p in parts[i + 1:] and src.count(p) < 2:
+        if len(p.split()) >= 2 and p in parts[i + 1:] and src.count(p) < 2:
             return p
     return ""
+
+
+def drop_repeats(source: str, translation: str) -> str:
+    """Undo a decoding loop: drop a sentence the model wrote again although the source
+    has it only once, and collapse "word, word, word, ..." runs the source does not have.
+    Text the source itself repeats is kept."""
+    # The source is in another language, so compare the source with itself: if it repeats
+    # a sentence or a "word, word, word" run on purpose, the translation may too.
+    src_parts = [_norm(p) for p in _sentences(source)]
+    if len(set(src_parts)) < len(src_parts) or any(
+            a.endswith(" " + b) for a, b in zip(src_parts, src_parts[1:]) if b):
+        return translation
+    if not _LOOP_ITEM.search(source):
+        translation = _LOOP_ITEM.sub(r"\1", translation)
+    out, seen, prev = [], set(), ""
+    for part in _sentences(translation):
+        key = _norm(part)
+        # Two words, or a non-Latin sentence without spaces (Chinese, Japanese).
+        long_enough = len(key.split()) >= 2 or (len(key) >= 2 and not key.isascii())
+        again = key in seen or (prev.endswith(" " + key) and len(key.split()) >= 2)
+        if key and again and long_enough:
+            continue
+        seen.add(key)
+        prev = key
+        out.append(part.strip())
+    sep = "" if any(c in translation for c in "\u3002\uff01\uff1f") else " "
+    return sep.join(out) if out else translation
 
 
 def _fold(word: str) -> str:

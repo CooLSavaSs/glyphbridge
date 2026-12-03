@@ -28,7 +28,7 @@ import unicodedata
 from . import cards, lid, orthography
 from . import backends as backends_mod
 from .backends import CACHE, Backend, BackendUnavailable, default_backends
-from .checker import Checker, consistency
+from .checker import Checker, consistency, drop_repeats
 from .emotion import Emotion
 from .glossary import Glossary
 from .memory import Memory
@@ -125,6 +125,21 @@ def detect_script(text: str) -> Optional[str]:
         if code:
             counts[code] = counts.get(code, 0) + 1
     return max(counts, key=counts.get) if counts else None
+
+
+def wrong_language(text: str, target: str) -> str:
+    """'wrong language: ckb instead of ku' when the language card is sure the output is a
+    different known language (MADLAD answers Kurdish in Sorani, Quechua in Spanish)."""
+    if sum(ch.isalpha() for ch in text) < MIN_DETECT_LETTERS:
+        return ""
+    try:
+        got = lid.detect_strict(text)
+    except Exception:  # noqa: BLE001 - the check is optional
+        return ""
+    known = set(lid.ISO3_TO_1.values())
+    if got and got != target and got in known and target in known:
+        return f"wrong language: {got} instead of {target}"
+    return ""
 
 
 class Engine:
@@ -303,12 +318,16 @@ class Engine:
                 except BackendUnavailable:
                     continue
                 outs = [orthography.to_usual_script(o, target) for o in outs]  # e.g. Uzbek Cyrillic -> Latin
+                outs = [drop_repeats(texts[i], o) for i, o in zip(pending, outs)]  # decoding loops
                 sims = self.checker.similarity([texts[i] for i in pending], outs)
                 out_tones = self.emotion.labels(outs) if any(tones) else [None] * len(outs)
                 still = []
                 for i, out, prob, sim, out_tone in zip(pending, outs, probs, sims, out_tones):
                     conf = sim if sim is not None else prob
                     found = consistency(texts[i], out, source) + self.glossary.check(texts[i], out, source, target)
+                    wrong = wrong_language(out, target)
+                    if wrong:
+                        found.append(wrong)
                     issues = list(found)
                     flip = self.emotion.flipped(tones[i], out_tone)
                     if flip:
