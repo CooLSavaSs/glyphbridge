@@ -97,6 +97,37 @@ def gpu_layers(dev: str) -> int:
     return -1 if dev == "cuda" else 0
 
 
+def _gpu_compute_major() -> Optional[int]:
+    """Major CUDA compute capability of GPU 0 (12 = RTX 50 / Blackwell), None if unknown."""
+    try:
+        import torch  # type: ignore
+        if torch.cuda.is_available():
+            return int(torch.cuda.get_device_capability(0)[0])
+    except Exception:  # noqa: BLE001 - no torch or no CUDA build
+        pass
+    try:
+        import subprocess
+        out = subprocess.run(["nvidia-smi", "--query-gpu=compute_cap", "--format=csv,noheader"],
+                             capture_output=True, text=True, timeout=10).stdout
+        return int(float(out.split()[0]))
+    except Exception:  # noqa: BLE001 - no nvidia-smi
+        return None
+
+
+def ct2_device(dev: str) -> str:
+    """Device for the CTranslate2 card (madlad-int8). GLYPHBRIDGE_CT2_DEVICE overrides.
+    On RTX 50 GPUs (compute capability 12) CTranslate2 4.9 either fails
+    (CUBLAS_STATUS_NOT_SUPPORTED) or translates garbage, so that card stays on the CPU
+    there while the other cards keep using the GPU."""
+    env = os.environ.get("GLYPHBRIDGE_CT2_DEVICE")
+    if env:
+        return env.strip().lower()
+    if dev != "cuda":
+        return dev
+    major = _gpu_compute_major()
+    return "cpu" if major is not None and major >= 12 else dev
+
+
 class ModelCache:
     """Process-wide cache of loaded cards, sized to the RAM that is free right now.
 
@@ -565,7 +596,7 @@ class MadladInt8Backend(Backend):
     repo, revision = pinned("madlad-int8", "GLYPHBRIDGE_MADLAD_INT8_MODEL")
 
     def __init__(self, cache: ModelCache = CACHE, device: str = "cpu"):
-        self.cache, self.device = cache, device
+        self.cache, self.device = cache, ct2_device(device)
 
     def _load(self):
         def loader():
