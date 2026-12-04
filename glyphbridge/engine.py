@@ -37,6 +37,10 @@ from . import routes as routes_table
 log = logging.getLogger("glyphbridge")
 
 PIVOT = "en"
+# Sentences handed to a model in one call. Beam search keeps beam x batch hypotheses alive at once, so
+# a 100-sentence document in a script that splits into many tokens (Tibetan, Burmese) ran a 16 GB
+# runner out of memory (FLORES runs 47330739990, 47393093591: exit 137). Small groups cap the peak.
+BATCH = max(1, int(os.environ.get("GLYPHBRIDGE_BATCH", "8")))
 
 # Core languages listed by ``glyphbridge languages``. Many more work through MADLAD-400.
 SUPPORTED_LANGUAGES: Dict[str, str] = {
@@ -226,7 +230,8 @@ class Engine:
     def _run_route(self, route, texts: Sequence[str]):
         current, probs = list(texts), [1.0] * len(texts)
         for backend, src, tgt in route:
-            out = backend.translate(current, src, tgt)
+            out = [o for i in range(0, len(current), BATCH)
+                   for o in backend.translate(current[i:i + BATCH], src, tgt)]
             current = [t for t, _ in out]
             probs = [None if p is None or q is None else p * q for p, (_, q) in zip(probs, out)]
         label = " -> ".join(f"{b.name}:{s}-{t}" for b, s, t in route)

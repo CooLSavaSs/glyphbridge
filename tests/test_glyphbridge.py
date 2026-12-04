@@ -1673,3 +1673,19 @@ def test_wrong_output_language_is_flagged(monkeypatch):
     monkeypatch.setattr(lid, "detect_strict", lambda text: "qu")
     assert engine_mod.wrong_language("Hoyqa allin tiempo kachkan kunan punchaw", "qu") == ""
     assert engine_mod.wrong_language("short", "ku") == ""
+
+
+def test_long_batch_reaches_model_in_small_groups():
+    """A 100-sentence document must not reach a beam-search model in one call (exit 137 on 16 GB)."""
+    seen = []
+
+    class Counting(FakeBackend):
+        def translate(self, texts, s, t):
+            seen.append(len(texts))
+            return [(f"T{x}", self.prob) for x in texts]
+
+    texts = [f"cümle {i}" for i in range(20)]
+    rs = Engine(backends=[Counting("opus", {("tr", "en"): {}})], checker=FakeChecker()).translate_batch(
+        texts, target="en", source="tr")
+    assert max(seen) <= engine_mod.BATCH and sum(seen) == 20
+    assert [r.translation for r in rs] == [f"T{x}" for x in texts]
